@@ -1,32 +1,32 @@
 {
  "schema_version": "2.0.0",
- "version": "v2026.11.28",
- "updated_at": "2026-11-28T14:44:03.642Z",
- "generated_at": "2026-11-28T14:44:03.642Z",
- "source": "models.dev@9287abb53f093e1fe5da4c675f398350f0e73faa litellm@89813239c4dadc032818ea0567bb13795ad5ee5c overrides@807b5bff7f2d31f42950671263a9523abf6c80f8",
+ "version": "v2026.11.29",
+ "updated_at": "2026-11-29T14:44:51.109Z",
+ "generated_at": "2026-11-29T14:44:51.109Z",
+ "source": "models.dev@8659b1b8b2624d64afee573af5239f434d236607 litellm@89813239c4dadc032818ea0567bb13795ad5ee5c overrides@d296d824a694ee90387b124666d2e77f1644a393",
  "sources": {
   "models_dev": {
    "name": "models.dev",
    "url": "https://models.dev/api.json",
    "license": "MIT",
-   "fetched_at": "2026-11-28T14:44:03.642Z",
-   "commit": "9287abb53f093e1fe5da4c675f398350f0e73faa",
-   "etag": "W/\"85cbedfbf1813fb12b79bda127121323\"",
-   "sha256": "85cbedfbf1813fb12b79bda127121323d6a7c67a546b920bc76326dd5411e9c3",
-   "bytes": 6857422
+   "fetched_at": "2026-11-29T14:44:51.109Z",
+   "commit": "8659b1b8b2624d64afee573af5239f434d236607",
+   "etag": "W/\"c71572db053c85d321bb828e2400a8c4\"",
+   "sha256": "c71572db053c85d321bb828e2400a8c4e7556f24a72ed121b224e704a6f0eb1d",
+   "bytes": 6899017
   },
   "litellm": {
    "name": "litellm",
    "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
    "license": "MIT",
-   "fetched_at": "2026-11-28T14:44:03.642Z",
+   "fetched_at": "2026-11-29T14:44:51.109Z",
    "commit": "89813239c4dadc032818ea0567bb13795ad5ee5c",
    "etag": "W/\"fb7f6e9fd6e3dc043cce8650592ba94c1de95cc3efe859219aedde8829f95636\"",
    "sha256": "7f5b74ac812e6ca15131fa0853bb9a1dec5084f8a1bd06ff06e0fbc64caf30e0",
    "bytes": 5220016
   },
-  "overrides_commit": "807b5bff7f2d31f42950671263a9523abf6c80f8",
-  "previous_version": "v2026.11.27"
+  "overrides_commit": "d296d824a694ee90387b124666d2e77f1644a393",
+  "previous_version": "v2026.11.28"
  },
  "default_resize_limits": {
   "long_edge_px": 7680,
@@ -6133,9 +6133,10 @@
      "release_date": "2026-10-17",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 1048576,
+     "max_output_tokens": 131072,
      "input_modalities": [
-      "text"
+      "text",
+      "image"
      ],
      "status": "active",
      "reasoning": {
@@ -6147,9 +6148,9 @@
       "switch": true
      },
      "cost": {
-      "input": 2.16,
-      "output": 8.64,
-      "cache_read": 0.0432
+      "input": 1.08,
+      "output": 4.32,
+      "cache_read": 0.0216
      }
     },
     {
@@ -6228,6 +6229,30 @@
       "input": 1.26,
       "output": 3.96,
       "cache_read": 0.234
+     }
+    },
+    {
+     "id": "glm-5.3-cyber-abliterated",
+     "name": "GLM-5.3 Cyber Abliterated",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.9,
+      "output": 1.8,
+      "cache_read": 0.135
      }
     },
     {
@@ -8786,6 +8811,36 @@
      }
     },
     {
+     "id": "claude-fable-5-2",
+     "name": "Claude Fable 5.2",
+     "release_date": "2026-11-09",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8.8,
+      "output": 44,
+      "cache_read": 0.22,
+      "cache_write": 11
+     }
+    },
+    {
      "id": "claude-haiku-4-5",
      "name": "Claude Haiku 4.5 (latest)",
      "release_date": "2025-10-15",
@@ -10455,6 +10510,95 @@
      }
     },
     {
+     "id": "gemini-4-carbon",
+     "name": "Gemini 4 Carbon",
+     "release_date": "2026-11-10",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.2,
+      "output": 11,
+      "cache_read": 0.11
+     }
+    },
+    {
+     "id": "gemini-4-hydrogen",
+     "name": "Gemini 4 Hydrogen",
+     "release_date": "2026-11-12",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075
+     }
+    },
+    {
+     "id": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "release_date": "2026-11-18",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3.3,
+      "output": 16.5,
+      "cache_read": 0.165
+     }
+    },
+    {
      "id": "gemma-4-26b-a4b-it-free",
      "name": "Gemma 4 26B A4B IT (free)",
      "release_date": "2026-04-02",
@@ -10760,6 +10904,25 @@
      }
     },
     {
+     "id": "gpt-4.1",
+     "name": "GPT-4.1",
+     "release_date": "2025-04-14",
+     "tool_call": true,
+     "context_window": 1047576,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 2,
+      "output": 8,
+      "cache_read": 0.5
+     }
+    },
+    {
      "id": "gpt-4.1-mini",
      "name": "GPT-4.1 mini",
      "release_date": "2025-04-14",
@@ -10776,6 +10939,24 @@
       "input": 0.4,
       "output": 1.6,
       "cache_read": 0.1
+     }
+    },
+    {
+     "id": "gpt-4.1-nano",
+     "name": "GPT-4.1 nano",
+     "release_date": "2025-04-14",
+     "tool_call": true,
+     "context_window": 1047576,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.1,
+      "output": 0.4,
+      "cache_read": 0.025
      }
     },
     {
@@ -11485,6 +11666,149 @@
        "high",
        "xhigh",
        "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "context_over_200k": {
+       "input": 4,
+       "output": 15,
+       "cache_read": 0.2,
+       "cache_write": 5
+      },
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.2,
+        "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.1-terra",
+     "name": "GPT-6.1 Terra",
+     "release_date": "2026-10-26",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25,
+      "context_over_200k": {
+       "input": 2,
+       "output": 7.5,
+       "cache_read": 0.1,
+       "cache_write": 2.5
+      },
+      "tiers": [
+       {
+        "input": 2,
+        "output": 7.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.1,
+        "cache_write": 2.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.2-astra",
+     "name": "GPT-6.2 Astra",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.2-sol",
+     "name": "GPT-6.2 Sol",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
       ],
       "switch": false
      },
@@ -19958,6 +20282,27 @@
    },
    "models": [
     {
+     "id": "antdigital/Ling-3.1-flash",
+     "name": "Ling 3.1 Flash",
+     "release_date": "2026-09-29",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.299808,
+      "output": 0.899425,
+      "cache_read": 0.059962
+     }
+    },
+    {
      "id": "deepseek-r1",
      "name": "DeepSeek R1",
      "release_date": "2025-01-01",
@@ -22921,6 +23266,7 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "low",
        "high",
        "max"
       ],
@@ -22971,6 +23317,7 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "low",
        "high",
        "max"
       ],
@@ -23513,6 +23860,7 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "low",
        "high",
        "max"
       ],
@@ -23563,6 +23911,7 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "low",
        "high",
        "max"
       ],
@@ -36994,6 +37343,32 @@
      }
     },
     {
+     "id": "moonshotai/Kimi-K3.1-Pro",
+     "name": "Kimi K3.1 Pro",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 327680,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3.2967,
+      "output": 10.989,
+      "cache_read": 0.98901
+     }
+    },
+    {
      "id": "openai/gpt-oss-120b",
      "name": "GPT-OSS-120B",
      "release_date": "2025-08-05",
@@ -41054,6 +41429,34 @@
       "output": 8,
       "cache_read": 0.9
      }
+    },
+    {
+     "id": "deepseek-v4.1-flash",
+     "name": "DeepSeek V4.1 Flash",
+     "release_date": "2026-09-10",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.15,
+      "output": 0.6,
+      "reasoning": 0.6,
+      "cache_read": 0.003
+     }
     }
    ]
   },
@@ -41784,7 +42187,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -52602,6 +53005,27 @@
      }
     },
     {
+     "id": "qwen3-14b",
+     "name": "Qwen3 14B",
+     "release_date": "2025-04-28",
+     "tool_call": true,
+     "context_window": 40960,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.12,
+      "output": 0.24
+     }
+    },
+    {
      "id": "qwen3-235b-a22b-instruct",
      "name": "Qwen3 235B-A22B Instruct 2507",
      "release_date": "2025-07-21",
@@ -59746,6 +60170,33 @@
      "disputed": true
     },
     {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+     "name": "DeepSeek V4.1 Flash 1017",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.29,
+      "output": 1.2,
+      "cache_read": 0.007
+     }
+    },
+    {
      "id": "google/gemma-4-31b-it",
      "name": "Gemma 4 31B IT",
      "release_date": "2026-04-02",
@@ -59875,6 +60326,28 @@
      }
     },
     {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+     "name": "Nemotron 3.5 Super VL 120B A12B",
+     "release_date": "2026-10-15",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.1,
+      "output": 0.4,
+      "cache_read": 0.08
+     }
+    },
+    {
      "id": "openai/gpt-oss-120b",
      "name": "GPT OSS 120B",
      "release_date": "2025-08-05",
@@ -59917,6 +60390,32 @@
       "cache_read": 0.11
      },
      "disputed": true
+    },
+    {
+     "id": "zai-org/GLM-5.3",
+     "name": "GLM-5.3",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26
+     }
     },
     {
      "id": "zai/GLM-5.1",
@@ -63193,6 +63692,23 @@
      }
     },
     {
+     "id": "microsoft/phi-4",
+     "name": "Phi-4",
+     "release_date": "2024-12-12",
+     "tool_call": false,
+     "context_window": 16384,
+     "max_output_tokens": 16384,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.07,
+      "output": 0.14
+     },
+     "disputed": true
+    },
+    {
      "id": "MiniMaxAI/MiniMax-M2.5",
      "name": "MiniMax M2.5",
      "release_date": "2026-02-12",
@@ -63671,6 +64187,44 @@
       "input": 0.03,
       "output": 0.14,
       "cache_read": 0.015
+     },
+     "disputed": true
+    },
+    {
+     "id": "Qwen/Qwen2.5-72B-Instruct",
+     "name": "Qwen2.5 72B Instruct",
+     "release_date": "2024-09-19",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 8192,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.36,
+      "output": 0.4
+     },
+     "disputed": true
+    },
+    {
+     "id": "Qwen/Qwen3-14B",
+     "name": "Qwen3 14B",
+     "release_date": "2025-04-28",
+     "tool_call": true,
+     "context_window": 40960,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.12,
+      "output": 0.24
      },
      "disputed": true
     },
@@ -82726,6 +83280,22 @@
      }
     },
     {
+     "id": "phi-4",
+     "name": "Phi-4",
+     "release_date": "2024-12-12",
+     "tool_call": false,
+     "context_window": 16384,
+     "max_output_tokens": 16384,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.07,
+      "output": 0.14
+     }
+    },
+    {
      "id": "pixtral-large-2502",
      "name": "Pixtral Large (25.02)",
      "release_date": "2025-04-08",
@@ -83314,6 +83884,22 @@
       "text"
      ],
      "status": "retired"
+    },
+    {
+     "id": "qwen2.5-72b-instruct",
+     "name": "Qwen2.5 72B Instruct",
+     "release_date": "2024-09-19",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 8192,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.36,
+      "output": 0.4
+     }
     },
     {
      "id": "qwen2.5-7b-instruct",
@@ -92707,6 +93293,32 @@
    },
    "models": [
     {
+     "id": "nvidia/nemotron-3.5-super-vl",
+     "name": "Nemotron 3.5 Super VL 120B A12B",
+     "release_date": "2026-10-15",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 235929,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.15,
+      "output": 0.45,
+      "cache_read": 0.015
+     }
+    },
+    {
      "id": "qwen/qwen3.8-27b",
      "name": "Qwen3.8 27B",
      "release_date": "2026-08-14",
@@ -96107,9 +96719,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.112,
-      "output": 0.224,
-      "cache_read": 0.022
+      "input": 0.091,
+      "output": 0.182,
+      "cache_read": 0.0182
      }
     },
     {
@@ -103037,6 +103649,27 @@
    },
    "models": [
     {
+     "id": "Aleph-Alpha/Kolibri-1",
+     "name": "Kolibri 1",
+     "release_date": "2026-10-03",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     }
+    },
+    {
      "id": "Qwen/Qwen3.6-35B-A3B-FP8",
      "name": "Qwen3.6 35B A3B FP8",
      "release_date": "2026-04-17",
@@ -103078,6 +103711,47 @@
       "input": 0,
       "output": 0,
       "cache_read": 0
+     }
+    },
+    {
+     "id": "zai-org/GLM-5.3",
+     "name": "GLM-5.3",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "zai-org/GLM-5.3-Flash",
+     "name": "GLM-5.3-Flash",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
      }
     }
    ]
@@ -104391,7 +105065,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.2,
       "output": 0.4
@@ -104407,7 +105081,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.62,
       "output": 0.62
@@ -104427,6 +105101,23 @@
      "cost": {
       "input": 2.5,
       "output": 5
+     }
+    },
+    {
+     "id": "ByteDance-Seed/UI-TARS-1.5-7B",
+     "name": "UI-TARS 1.5 7B",
+     "release_date": "2025-04-16",
+     "tool_call": false,
+     "context_window": 128000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.1,
+      "output": 0.2
      }
     },
     {
@@ -104460,7 +105151,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -104578,8 +105269,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.09,
-      "output": 0.18
+      "input": 0.07,
+      "output": 0.14
      }
     },
     {
@@ -104849,8 +105540,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.34,
-      "output": 0.1
+      "input": 0.154,
+      "output": 0.258
      }
     },
     {
@@ -104923,7 +105614,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": true
@@ -104964,7 +105655,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": true
@@ -104993,6 +105684,26 @@
      "cost": {
       "input": 0.06,
       "output": 0.18
+     }
+    },
+    {
+     "id": "LiquidAI/LFM2.5-24B-A2B",
+     "name": "LFM2.5 24B A2B",
+     "release_date": "2026-10-13",
+     "tool_call": true,
+     "context_window": 128000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.05,
+      "output": 0.7
      }
     },
     {
@@ -105037,7 +105748,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.027,
       "output": 0.201
@@ -105179,6 +105890,22 @@
      }
     },
     {
+     "id": "microsoft/phi-4",
+     "name": "Phi-4",
+     "release_date": "2024-12-12",
+     "tool_call": false,
+     "context_window": 16384,
+     "max_output_tokens": 16384,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.07,
+      "output": 0.14
+     }
+    },
+    {
      "id": "MiniMaxAI/MiniMax-M1-80k",
      "name": "MiniMax M1 80K",
      "release_date": "2025-06-17",
@@ -105208,7 +105935,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -105228,7 +105955,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -105361,7 +106088,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.57,
       "output": 2.3
@@ -105377,7 +106104,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.6,
       "output": 2.5
@@ -105393,7 +106120,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -105528,7 +106255,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.7,
       "output": 0.7
@@ -105674,7 +106401,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": true
@@ -105757,6 +106484,22 @@
      }
     },
     {
+     "id": "Qwen/Qwen2.5-72B-Instruct",
+     "name": "Qwen2.5 72B Instruct",
+     "release_date": "2024-09-19",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 8192,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.36,
+      "output": 0.4
+     }
+    },
+    {
      "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
      "name": "Qwen2.5-Coder-32B-Instruct",
      "release_date": "2024-11-12",
@@ -105787,6 +106530,26 @@
      "cost": {
       "input": 0.8,
       "output": 1
+     }
+    },
+    {
+     "id": "Qwen/Qwen3-14B",
+     "name": "Qwen3 14B",
+     "release_date": "2025-04-28",
+     "tool_call": true,
+     "context_window": 40960,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.1,
+      "output": 0.22
      }
     },
     {
@@ -105835,7 +106598,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -105911,7 +106674,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -105944,7 +106707,7 @@
     },
     {
      "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-     "name": "Qwen3-Coder-480B-A35B-Instruct",
+     "name": "Qwen3-Coder 480B-A35B Instruct",
      "release_date": "2025-07-22",
      "tool_call": true,
      "context_window": 262144,
@@ -106093,6 +106856,23 @@
      }
     },
     {
+     "id": "Qwen/Qwen3-VL-8B-Instruct",
+     "name": "Qwen3 VL 8B Instruct",
+     "release_date": "2025-10-15",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.25,
+      "output": 0.75
+     }
+    },
+    {
      "id": "Qwen/Qwen3.5-122B-A10B",
      "name": "Qwen3.5 122B-A10B",
      "release_date": "2026-02-23",
@@ -106103,7 +106883,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -106198,8 +106978,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.066,
-      "output": 0.097
+      "input": 0.085,
+      "output": 0.125
      }
     },
     {
@@ -106240,8 +107020,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1,
-      "output": 0.89
+      "input": 0.115,
+      "output": 0.861
      }
     },
     {
@@ -106329,7 +107109,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -106412,7 +107192,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -106434,7 +107214,7 @@
       "image",
       "video"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -106458,7 +107238,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -106646,6 +107426,26 @@
      }
     },
     {
+     "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+     "name": "DeepSeek R1T2 Chimera",
+     "release_date": "2025-07-02",
+     "tool_call": false,
+     "context_window": 131072,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 2.625
+     }
+    },
+    {
      "id": "Undi95/ReMM-SLERP-L2-13B",
      "name": "ReMM SLERP 13B",
      "release_date": "2023-07-22",
@@ -106683,7 +107483,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -106709,7 +107509,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -106814,7 +107614,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.035,
       "output": 0.138
@@ -106830,7 +107630,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -106850,7 +107650,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -106871,7 +107671,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -106912,7 +107712,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -106933,7 +107733,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -107013,7 +107813,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -110958,7 +111758,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -110972,6 +111772,36 @@
       "output": 5.3,
       "cache_read": 0.12,
       "cache_write": 1.33
+     }
+    },
+    {
+     "id": "infer/gemini-3.1-pro-preview:official",
+     "name": "Gemini 3.1 Pro Preview (Official API)",
+     "release_date": "2026-02-19",
+     "tool_call": true,
+     "context_window": 199999,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.5,
+      "output": 15,
+      "cache_read": 0.25,
+      "cache_write": 0.46875
      }
     },
     {
@@ -111025,10 +111855,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.5,
-      "output": 12.5,
-      "cache_read": 0.25,
-      "cache_write": 3.125
+      "input": 5,
+      "output": 25,
+      "cache_read": 0.5,
+      "cache_write": 6.25
      }
     },
     {
@@ -116250,7 +117080,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -116264,6 +117094,32 @@
       "output": 0.7485,
       "cache_read": 0.015,
       "cache_write": 0.1497
+     }
+    },
+    {
+     "id": "deepseek-v4.1-flash-1017",
+     "name": "DeepSeek V4.1 Flash 1017",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.0683,
+      "output": 0.273,
+      "cache_read": 0.0014,
+      "cache_write": 0.0683
      }
     },
     {
@@ -125196,7 +126052,7 @@
      "release_date": "2025-07-11",
      "tool_call": true,
      "context_window": 131072,
-     "max_output_tokens": 98304,
+     "max_output_tokens": 131072,
      "input_modalities": [
       "text"
      ],
@@ -125801,7 +126657,7 @@
      "release_date": "2026-06-04",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 235929,
      "input_modalities": [
       "text"
      ],
@@ -128299,7 +129155,7 @@
      "release_date": "2025-08-05",
      "tool_call": true,
      "context_window": 131072,
-     "max_output_tokens": 117964,
+     "max_output_tokens": 65536,
      "input_modalities": [
       "text"
      ],
@@ -129608,7 +130464,7 @@
     {
      "id": "qwen/qwen3-vl-8b-instruct",
      "name": "Qwen: Qwen3 VL 8B Instruct",
-     "release_date": "2025-10-14",
+     "release_date": "2025-10-15",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 235929,
@@ -161668,9 +162524,38 @@
       "switch": false
      },
      "cost": {
-      "input": 0.5,
-      "output": 1.5,
-      "cache_read": 0.125
+      "input": 0.33,
+      "output": 1.3,
+      "cache_read": 0.033
+     }
+    },
+    {
+     "id": "minimax/minimax-m3.1-flash",
+     "name": "MiniMax-M3.1-Flash",
+     "release_date": "2026-10-19",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.075
      }
     },
     {
@@ -166715,6 +167600,23 @@
      }
     },
     {
+     "id": "qwen/qwen3-vl-8b-instruct",
+     "name": "Qwen3-VL 8B Instruct",
+     "release_date": "2025-10-15",
+     "tool_call": false,
+     "context_window": 262144,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.25,
+      "output": 0.75,
+      "cache_read": 0.125
+     }
+    },
+    {
      "id": "qwen/qwen3-vl-flash",
      "name": "Qwen3-VL Flash",
      "release_date": "2025-10-15",
@@ -171559,6 +172461,28 @@
      }
     },
     {
+     "id": "meta-models/Muse-Glimmer-30B",
+     "name": "Muse Glimmer 30B",
+     "release_date": "2026-08-10",
+     "tool_call": true,
+     "context_window": 131072,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.04
+     }
+    },
+    {
      "id": "minimax/minimax-m3",
      "name": "MiniMax-M3",
      "release_date": "2026-06-01",
@@ -171586,7 +172510,7 @@
      "name": "MiniMax-M3.1-Flash",
      "release_date": "2026-10-19",
      "tool_call": true,
-     "context_window": 1048576,
+     "context_window": 1048553,
      "max_output_tokens": 512000,
      "input_modalities": [
       "text",
@@ -171608,6 +172532,75 @@
       "input": 0.15,
       "output": 0.6,
       "cache_read": 0.015
+     }
+    },
+    {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B",
+     "name": "Nemotron 3.5 Lightning 30B A3B",
+     "release_date": "2026-08-11",
+     "tool_call": true,
+     "context_window": 1048552,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.06,
+      "output": 0.16,
+      "cache_read": 0.03
+     }
+    },
+    {
+     "id": "qwen/qwen3.8-27b",
+     "name": "Qwen3.8 27B",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 262134,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.45,
+      "output": 2.5,
+      "cache_read": 0.05
+     }
+    },
+    {
+     "id": "zai-org/glm-5.3",
+     "name": "GLM-5.3",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1048560,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26
      }
     }
    ]
@@ -186492,7 +187485,7 @@
     {
      "id": "qwen/qwen3-14b",
      "name": "Qwen 3 14b",
-     "release_date": "2024-01-01",
+     "release_date": "2025-04-28",
      "tool_call": true,
      "context_window": 41000,
      "max_output_tokens": 32768,
@@ -202441,6 +203434,30 @@
      "status": "retired"
     },
     {
+     "id": "mistralai/mistral-large-4-1t-a52b",
+     "name": "Mistral Large 4",
+     "release_date": "2026-10-05",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0,
+      "output": 0
+     }
+    },
+    {
      "id": "mistralai/mistral-medium-3-instruct",
      "name": "Mistral Medium 3",
      "release_date": "2025-05-07",
@@ -202581,6 +203598,32 @@
        "max"
       ],
       "switch": true
+     },
+     "cost": {
+      "input": 0,
+      "output": 0
+     }
+    },
+    {
+     "id": "moonshotai/kimi-k3.1-pro",
+     "name": "Kimi K3.1 Pro",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
      },
      "cost": {
       "input": 0,
@@ -203365,6 +204408,56 @@
    },
    "models": [
     {
+     "id": "oathbreaker-deepseek-v4.1-flash",
+     "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.4,
+      "output": 1.2,
+      "cache_read": 0.05
+     }
+    },
+    {
+     "id": "oathbreaker-deepseek-v4.1-flash-fast",
+     "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated Fast",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.5,
+      "output": 1.5,
+      "cache_read": 0.05
+     }
+    },
+    {
      "id": "oathbreaker-glm-5.3",
      "name": "Oathbreaker GLM-5.3 Abliterated",
      "release_date": "2026-11-09",
@@ -203385,7 +204478,7 @@
      },
      "cost": {
       "input": 3,
-      "output": 5,
+      "output": 4,
       "cache_read": 0.3
      }
     },
@@ -203409,9 +204502,34 @@
       "switch": false
      },
      "cost": {
-      "input": 0.5,
-      "output": 1.5,
+      "input": 0.4,
+      "output": 1.2,
       "cache_read": 0.05
+     }
+    },
+    {
+     "id": "oathbreaker-kimi-k3.1-pro",
+     "name": "Oathbreaker Kimi K3.1 Pro Abliterated",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 24576,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4.5,
+      "output": 9,
+      "cache_read": 0.45
      }
     }
    ]
@@ -213922,9 +215040,9 @@
       "switch": false
      },
      "cost": {
-      "input": 2,
-      "output": 10,
-      "cache_read": 0.1
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2
      }
     },
     {
@@ -213951,9 +215069,9 @@
       "switch": false
      },
      "cost": {
-      "input": 2,
-      "output": 10,
-      "cache_read": 0.1
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2
      }
     },
     {
@@ -217204,9 +218322,9 @@
       "switch": false
      },
      "cost": {
-      "input": 2,
-      "output": 10,
-      "cache_read": 0.1
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2
      }
     },
     {
@@ -223753,7 +224871,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.57,
       "output": 2.3
@@ -223912,9 +225030,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.2403,
-      "output": 8.4023,
-      "cache_read": 0.2
+      "input": 0.253,
+      "output": 8.8,
+      "cache_read": 0.18
      }
     },
     {
@@ -224254,7 +225372,7 @@
      "release_date": "2026-06-04",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 128000,
      "input_modalities": [
       "text"
      ],
@@ -224269,7 +225387,7 @@
      },
      "cost": {
       "input": 0.5,
-      "output": 2.2,
+      "output": 2.15,
       "cache_read": 0.1
      }
     },
@@ -226408,7 +227526,7 @@
      "release_date": "2025-08-05",
      "tool_call": true,
      "context_window": 131072,
-     "max_output_tokens": 131072,
+     "max_output_tokens": 65536,
      "input_modalities": [
       "text"
      ],
@@ -226422,9 +227540,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.03,
-      "output": 0.13,
-      "cache_read": 0.03
+      "input": 0.075,
+      "output": 0.3,
+      "cache_read": 0.0375
      }
     },
     {
@@ -227472,10 +228590,10 @@
     {
      "id": "qwen/qwen3-vl-8b-instruct",
      "name": "Qwen3 VL 8B Instruct",
-     "release_date": "2025-10-14",
+     "release_date": "2025-10-15",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 235929,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text",
       "image"
@@ -230062,9 +231180,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.62,
-      "output": 2.42,
-      "cache_read": 0.14
+      "input": 0.007,
+      "output": 6.8,
+      "cache_read": 0.006
      }
     },
     {
@@ -230690,9 +231808,12 @@
      "reasoning": {
       "levels": [
        "none",
+       "minimal",
        "low",
        "medium",
-       "high"
+       "high",
+       "xhigh",
+       "max"
       ],
       "switch": false
      },
@@ -249476,6 +250597,36 @@
      }
     },
     {
+     "id": "claude-haiku-4-5@us",
+     "name": "Claude Haiku 4.5 (latest) (US)",
+     "release_date": "2025-10-15",
+     "tool_call": true,
+     "context_window": 200000,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.1,
+      "output": 5.5,
+      "cache_read": 0.11,
+      "cache_write": 1.375
+     }
+    },
+    {
      "id": "claude-haiku-5-5",
      "name": "Claude Haiku 5.5",
      "release_date": "2026-10-07",
@@ -249518,6 +250669,48 @@
      }
     },
     {
+     "id": "claude-haiku-5-5@apac",
+     "name": "Claude Haiku 5.5 (APAC)",
+     "release_date": "2026-10-07",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.11,
+      "output": 0.55,
+      "cache_read": 0.011,
+      "cache_write": 0.1375,
+      "tiers": [
+       {
+        "input": 0.55,
+        "output": 2.75,
+        "tier": {
+         "type": "context",
+         "size": 100000
+        },
+        "cache_read": 0.055,
+        "cache_write": 0.6875
+       }
+      ]
+     }
+    },
+    {
      "id": "claude-haiku-5-5@eu",
      "name": "Claude Haiku 5.5 (EU)",
      "release_date": "2026-10-07",
@@ -249555,6 +250748,48 @@
         },
         "cache_read": 0.06,
         "cache_write": 0.69
+       }
+      ]
+     }
+    },
+    {
+     "id": "claude-haiku-5-5@us",
+     "name": "Claude Haiku 5.5 (US)",
+     "release_date": "2026-10-07",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.11,
+      "output": 0.55,
+      "cache_read": 0.011,
+      "cache_write": 0.1375,
+      "tiers": [
+       {
+        "input": 0.55,
+        "output": 2.75,
+        "tier": {
+         "type": "context",
+         "size": 100000
+        },
+        "cache_read": 0.055,
+        "cache_write": 0.6875
        }
       ]
      }
@@ -249622,6 +250857,36 @@
     {
      "id": "claude-opus-4-5@eu",
      "name": "Claude Opus 4.5 (latest) (EU)",
+     "release_date": "2025-11-24",
+     "tool_call": true,
+     "context_window": 200000,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 5.5,
+      "output": 27.5,
+      "cache_read": 0.55,
+      "cache_write": 6.875
+     }
+    },
+    {
+     "id": "claude-opus-4-5@us",
+     "name": "Claude Opus 4.5 (latest) (US)",
      "release_date": "2025-11-24",
      "tool_call": true,
      "context_window": 200000,
@@ -249800,6 +251065,36 @@
      }
     },
     {
+     "id": "claude-opus-4-8@apac",
+     "name": "Claude Opus 4.8 (APAC)",
+     "release_date": "2026-05-28",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 5.5,
+      "output": 27.5,
+      "cache_read": 0.55,
+      "cache_write": 6.875
+     }
+    },
+    {
      "id": "claude-opus-4-8@eu",
      "name": "Claude Opus 4.8 (EU)",
      "release_date": "2026-05-28",
@@ -249890,6 +251185,36 @@
      }
     },
     {
+     "id": "claude-opus-5-5@apac",
+     "name": "Claude Opus 5.5 (APAC)",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4.4,
+      "output": 22,
+      "cache_read": 0.22,
+      "cache_write": 5.5
+     }
+    },
+    {
      "id": "claude-opus-5-5@eu",
      "name": "Claude Opus 5.5 (EU)",
      "release_date": "2026-09-22",
@@ -249920,8 +251245,98 @@
      }
     },
     {
+     "id": "claude-opus-5-5@us",
+     "name": "Claude Opus 5.5 (US)",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4.4,
+      "output": 22,
+      "cache_read": 0.22,
+      "cache_write": 5.5
+     }
+    },
+    {
+     "id": "claude-opus-5@apac",
+     "name": "Claude Opus 5 (APAC)",
+     "release_date": "2026-07-24",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 5.5,
+      "output": 27.5,
+      "cache_read": 0.55,
+      "cache_write": 6.875
+     }
+    },
+    {
      "id": "claude-opus-5@eu",
      "name": "Claude Opus 5 (EU)",
+     "release_date": "2026-07-24",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 5.5,
+      "output": 27.5,
+      "cache_read": 0.55,
+      "cache_write": 6.875
+     }
+    },
+    {
+     "id": "claude-opus-5@us",
+     "name": "Claude Opus 5 (US)",
      "release_date": "2026-07-24",
      "tool_call": true,
      "context_window": 1000000,
@@ -250023,7 +251438,55 @@
      "cost": {
       "input": 3.3,
       "output": 16.5,
-      "cache_read": 0.3,
+      "cache_read": 0.33,
+      "cache_write": 4.125,
+      "context_over_200k": {
+       "input": 6.6,
+       "output": 24.75,
+       "cache_read": 0.6,
+       "cache_write": 8.25
+      },
+      "tiers": [
+       {
+        "input": 6.6,
+        "output": 24.75,
+        "tier": {
+         "type": "context",
+         "size": 200000
+        },
+        "cache_read": 0.6,
+        "cache_write": 8.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "claude-sonnet-4-5@us",
+     "name": "Claude Sonnet 4.5 (latest) (US)",
+     "release_date": "2025-09-29",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3.3,
+      "output": 16.5,
+      "cache_read": 0.33,
       "cache_write": 4.125,
       "context_over_200k": {
        "input": 6.6,
@@ -250101,7 +251564,37 @@
      "cost": {
       "input": 3.3,
       "output": 16.5,
-      "cache_read": 0.3,
+      "cache_read": 0.33,
+      "cache_write": 4.125
+     }
+    },
+    {
+     "id": "claude-sonnet-4-6@us",
+     "name": "Claude Sonnet 4.6 (US)",
+     "release_date": "2026-02-17",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3.3,
+      "output": 16.5,
+      "cache_read": 0.33,
       "cache_write": 4.125
      }
     },
@@ -250214,6 +251707,36 @@
      }
     },
     {
+     "id": "claude-sonnet-5-5@apac",
+     "name": "Claude Sonnet 5.5 (APAC)",
+     "release_date": "2026-09-28",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.2,
+      "output": 11,
+      "cache_read": 0.11,
+      "cache_write": 2.75
+     }
+    },
+    {
      "id": "claude-sonnet-5-5@eu",
      "name": "Claude Sonnet 5.5 (EU)",
      "release_date": "2026-09-28",
@@ -250244,8 +251767,98 @@
      }
     },
     {
+     "id": "claude-sonnet-5-5@us",
+     "name": "Claude Sonnet 5.5 (US)",
+     "release_date": "2026-09-28",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.2,
+      "output": 11,
+      "cache_read": 0.11,
+      "cache_write": 2.75
+     }
+    },
+    {
+     "id": "claude-sonnet-5@apac",
+     "name": "Claude Sonnet 5 (APAC)",
+     "release_date": "2026-06-30",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.2,
+      "output": 11,
+      "cache_read": 0.22,
+      "cache_write": 2.75
+     }
+    },
+    {
      "id": "claude-sonnet-5@eu",
      "name": "Claude Sonnet 5 (EU)",
+     "release_date": "2026-06-30",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.2,
+      "output": 11,
+      "cache_read": 0.22,
+      "cache_write": 2.75
+     }
+    },
+    {
+     "id": "claude-sonnet-5@us",
+     "name": "Claude Sonnet 5 (US)",
      "release_date": "2026-06-30",
      "tool_call": true,
      "context_window": 1000000,
@@ -250837,7 +252450,8 @@
      },
      "cost": {
       "input": 0.5,
-      "output": 2
+      "output": 3,
+      "cache_read": 0.05
      }
     },
     {
@@ -251801,6 +253415,36 @@
      }
     },
     {
+     "id": "glm-5.3-flash@apac",
+     "name": "GLM-5.3-Flash (APAC)",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.15,
+      "output": 0.5,
+      "cache_read": 0.03
+     }
+    },
+    {
      "id": "glm-5.3-flash@eu",
      "name": "GLM-5.3-Flash (EU)",
      "release_date": "2026-08-26",
@@ -251831,6 +253475,33 @@
      }
     },
     {
+     "id": "glm-5.3@apac",
+     "name": "GLM-5.3 (APAC)",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26
+     }
+    },
+    {
      "id": "glm-5.3@eu",
      "name": "GLM-5.3 (EU)",
      "release_date": "2026-08-14",
@@ -251855,6 +253526,34 @@
       "input": 1.2,
       "output": 4.2,
       "cache_read": 0.26
+     }
+    },
+    {
+     "id": "glm-5.3@us",
+     "name": "GLM-5.3 (US)",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 943718,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26,
+      "cache_write": 1.4
      }
     },
     {
@@ -252217,6 +253916,51 @@
      }
     },
     {
+     "id": "gpt-5.4@us",
+     "name": "GPT-5.4 (US)",
+     "release_date": "2026-03-05",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2.5,
+      "output": 15,
+      "cache_read": 0.25,
+      "context_over_200k": {
+       "input": 5,
+       "output": 22.5,
+       "cache_read": 0.5
+      },
+      "tiers": [
+       {
+        "input": 5,
+        "output": 22.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.5
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-5.5",
      "name": "GPT-5.5",
      "release_date": "2026-04-23",
@@ -252322,6 +254066,54 @@
      }
     },
     {
+     "id": "gpt-5.5@us",
+     "name": "GPT-5.5 (US)",
+     "release_date": "2026-04-23",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 5,
+      "output": 30,
+      "cache_read": 0.5,
+      "cache_write": 5,
+      "context_over_200k": {
+       "input": 10,
+       "output": 45,
+       "cache_read": 1,
+       "cache_write": 10
+      },
+      "tiers": [
+       {
+        "input": 10,
+        "output": 45,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 1,
+        "cache_write": 10
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-5.6-luna",
      "name": "GPT-5.6 Luna",
      "release_date": "2026-07-09",
@@ -252418,6 +254210,54 @@
      }
     },
     {
+     "id": "gpt-5.6-luna@us",
+     "name": "GPT-5.6 Luna (US)",
+     "release_date": "2026-07-09",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.2,
+      "output": 1.2,
+      "cache_read": 0.02,
+      "cache_write": 0.25,
+      "context_over_200k": {
+       "input": 0.4,
+       "output": 1.8,
+       "cache_read": 0.04,
+       "cache_write": 0.5
+      },
+      "tiers": [
+       {
+        "input": 0.4,
+        "output": 1.8,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.04,
+        "cache_write": 0.5
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-5.6-sol",
      "name": "GPT-5.6 Sol",
      "release_date": "2026-07-09",
@@ -252466,6 +254306,54 @@
      }
     },
     {
+     "id": "gpt-5.6-sol@apac",
+     "name": "GPT-5.6 Sol (APAC)",
+     "release_date": "2026-07-09",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4.4,
+      "output": 22,
+      "cache_read": 0.44,
+      "cache_write": 5.5,
+      "context_over_200k": {
+       "input": 8.8,
+       "output": 33,
+       "cache_read": 0.88,
+       "cache_write": 11
+      },
+      "tiers": [
+       {
+        "input": 8.8,
+        "output": 33,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.88,
+        "cache_write": 11
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-5.6-sol@eu",
      "name": "GPT-5.6 Sol (EU)",
      "release_date": "2026-07-09",
@@ -252509,6 +254397,54 @@
         },
         "cache_read": 0.88,
         "cache_write": 11
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-5.6-sol@us",
+     "name": "GPT-5.6 Sol (US)",
+     "release_date": "2026-07-09",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.4,
+      "cache_write": 5,
+      "context_over_200k": {
+       "input": 8,
+       "output": 30,
+       "cache_read": 0.8,
+       "cache_write": 10
+      },
+      "tiers": [
+       {
+        "input": 8,
+        "output": 30,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 10
        }
       ]
      }
@@ -252610,6 +254546,54 @@
      }
     },
     {
+     "id": "gpt-5.6-terra@us",
+     "name": "GPT-5.6 Terra (US)",
+     "release_date": "2026-07-09",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2,
+      "output": 12,
+      "cache_read": 0.2,
+      "cache_write": 2.5,
+      "context_over_200k": {
+       "input": 4,
+       "output": 18,
+       "cache_read": 0.4,
+       "cache_write": 5
+      },
+      "tiers": [
+       {
+        "input": 4,
+        "output": 18,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.4,
+        "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-5@eu",
      "name": "GPT-5 (EU)",
      "release_date": "2025-08-07",
@@ -252640,6 +254624,54 @@
     {
      "id": "gpt-6-astra",
      "name": "GPT-6 Astra",
+     "release_date": "2026-09-04",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 10,
+      "output": 50,
+      "cache_read": 1,
+      "cache_write": 12.5,
+      "context_over_200k": {
+       "input": 20,
+       "output": 75,
+       "cache_read": 2,
+       "cache_write": 25
+      },
+      "tiers": [
+       {
+        "input": 20,
+        "output": 75,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 2,
+        "cache_write": 25
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6-astra@us",
+     "name": "GPT-6 Astra (US)",
      "release_date": "2026-09-04",
      "tool_call": true,
      "context_window": 1050000,
@@ -252782,6 +254814,54 @@
      }
     },
     {
+     "id": "gpt-6-luna@us",
+     "name": "GPT-6 Luna (US)",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125,
+      "context_over_200k": {
+       "input": 0.2,
+       "output": 0.75,
+       "cache_read": 0.02,
+       "cache_write": 0.25
+      },
+      "tiers": [
+       {
+        "input": 0.2,
+        "output": 0.75,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.02,
+        "cache_write": 0.25
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-6-sol",
      "name": "GPT-6 Sol",
      "release_date": "2026-09-22",
@@ -252873,6 +254953,54 @@
         },
         "cache_read": 0.48,
         "cache_write": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6-sol@us",
+     "name": "GPT-6 Sol (US)",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.2,
+      "cache_write": 2.5,
+      "context_over_200k": {
+       "input": 4,
+       "output": 15,
+       "cache_read": 0.4,
+       "cache_write": 5
+      },
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.4,
+        "cache_write": 5
        }
       ]
      }
@@ -252974,6 +255102,54 @@
      }
     },
     {
+     "id": "gpt-6.1-sol@us",
+     "name": "GPT-6.1 Sol (US)",
+     "release_date": "2026-09-29",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "context_over_200k": {
+       "input": 4,
+       "output": 15,
+       "cache_read": 0.2,
+       "cache_write": 5
+      },
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.2,
+        "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-6.1-terra",
      "name": "GPT-6.1 Terra",
      "release_date": "2026-10-26",
@@ -253065,6 +255241,54 @@
         },
         "cache_read": 0.12,
         "cache_write": 3
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.1-terra@us",
+     "name": "GPT-6.1 Terra (US)",
+     "release_date": "2026-10-26",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25,
+      "context_over_200k": {
+       "input": 2,
+       "output": 7.5,
+       "cache_read": 0.1,
+       "cache_write": 2.5
+      },
+      "tiers": [
+       {
+        "input": 2,
+        "output": 7.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.1,
+        "cache_write": 2.5
        }
       ]
      }
@@ -253166,6 +255390,54 @@
      }
     },
     {
+     "id": "gpt-6.2-astra@us",
+     "name": "GPT-6.2 Astra (US)",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-6.2-sol",
      "name": "GPT-6.2 Sol",
      "release_date": "2026-11-17",
@@ -253257,6 +255529,54 @@
         },
         "cache_read": 0.24,
         "cache_write": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.2-sol@us",
+     "name": "GPT-6.2 Sol (US)",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.1,
+      "cache_write": 2.5,
+      "context_over_200k": {
+       "input": 4,
+       "output": 15,
+       "cache_read": 0.2,
+       "cache_write": 5
+      },
+      "tiers": [
+       {
+        "input": 4,
+        "output": 15,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.2,
+        "cache_write": 5
        }
       ]
      }
@@ -253716,14 +256036,14 @@
      "name": "Kimi K2.6 (EU)",
      "release_date": "2026-04-20",
      "tool_call": true,
-     "context_window": 256000,
-     "max_output_tokens": 128000,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
      "input_modalities": [
       "text",
       "image",
       "video"
      ],
-     "status": "retired",
+     "status": "active",
      "reasoning": {
       "levels": [
        "none",
@@ -253735,9 +256055,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.95,
-      "output": 4,
-      "cache_read": 0.95
+      "input": 0.8,
+      "output": 3.5,
+      "cache_read": 0.2
      }
     },
     {
@@ -253888,6 +256208,36 @@
      }
     },
     {
+     "id": "kimi-k3.1-pro-highspeed@us",
+     "name": "Kimi K3.1 Pro Highspeed (US)",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4.4,
+      "output": 22,
+      "cache_read": 0.22,
+      "cache_write": 5.5
+     }
+    },
+    {
      "id": "kimi-k3.1-pro@eu",
      "name": "Kimi K3.1 Pro (EU)",
      "release_date": "2026-10-23",
@@ -253917,6 +256267,35 @@
      }
     },
     {
+     "id": "kimi-k3@apac",
+     "name": "Kimi K3 (APAC)",
+     "release_date": "2026-07-16",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3,
+      "output": 15,
+      "cache_read": 0.3
+     }
+    },
+    {
      "id": "kimi-k3@eu",
      "name": "Kimi K3 (EU)",
      "release_date": "2026-07-16",
@@ -253943,6 +256322,36 @@
       "input": 3,
       "output": 15,
       "cache_read": 0.75
+     }
+    },
+    {
+     "id": "kimi-k3@us",
+     "name": "Kimi K3 (US)",
+     "release_date": "2026-07-16",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3.3,
+      "output": 16.5,
+      "cache_read": 0.33,
+      "cache_write": 4.125
      }
     },
     {
@@ -254193,7 +256602,7 @@
      "cost": {
       "input": 0.14,
       "output": 0.28,
-      "cache_read": 0.0027
+      "cache_read": 0.0028
      }
     },
     {
@@ -254637,7 +257046,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -255050,7 +257459,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -255483,7 +257892,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -255542,7 +257951,7 @@
       "audio",
       "video"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -256352,6 +258761,55 @@
         },
         "cache_read": 0.48,
         "cache_write": 6
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6-luna",
+     "name": "GPT-6 Luna",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.12,
+      "output": 0.6,
+      "cache_read": 0.012,
+      "cache_write": 0.15,
+      "context_over_200k": {
+       "input": 0.24,
+       "output": 0.9,
+       "cache_read": 0.024,
+       "cache_write": 0.3
+      },
+      "tiers": [
+       {
+        "input": 0.24,
+        "output": 0.9,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.024,
+        "cache_write": 0.3
        }
       ]
      }
@@ -258835,6 +261293,98 @@
       "text"
      ],
      "status": "active"
+    },
+    {
+     "id": "qwen3.6-flash",
+     "name": "Qwen3.6 Flash",
+     "release_date": "2026-04-27",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     }
+    },
+    {
+     "id": "qwen3.6-plus",
+     "name": "Qwen3.6 Plus",
+     "release_date": "2026-04-02",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     }
+    },
+    {
+     "id": "qwen3.7-max",
+     "name": "Qwen3.7 Max",
+     "release_date": "2026-05-21",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     }
+    },
+    {
+     "id": "qwen3.7-plus",
+     "name": "Qwen3.7 Plus",
+     "release_date": "2026-06-02",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     }
+    },
+    {
+     "id": "qwen3.8-max",
+     "name": "Qwen3.8 Max",
+     "release_date": "2026-08-03",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium"
+      ],
+      "switch": true
+     }
     },
     {
      "id": "sap-abap-1",
@@ -277484,10 +280034,36 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.07,
       "output": 0.28
+     }
+    },
+    {
+     "id": "qwen/qwen3.8-27b",
+     "name": "Qwen3.8 27B",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.06,
+      "output": 2,
+      "cache_read": 0.03
      }
     }
    ]
@@ -278707,7 +281283,8 @@
      "cost": {
       "input": 0.27,
       "output": 0.95,
-      "cache_read": 0.06
+      "cache_read": 0.06,
+      "cache_write": 0.27
      }
     },
     {
@@ -278730,9 +281307,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.7,
-      "output": 1.95,
-      "cache_read": 0.28
+      "input": 0.39,
+      "output": 1.32,
+      "cache_read": 0.15,
+      "cache_write": 0.39
      }
     },
     {
@@ -278758,7 +281336,8 @@
      "cost": {
       "input": 0.22,
       "output": 0.8,
-      "cache_read": 0.08
+      "cache_read": 0.08,
+      "cache_write": 0.22
      }
     }
    ]
@@ -294867,6 +297446,32 @@
      }
     },
     {
+     "id": "glm-5.4",
+     "name": "GLM-5.4",
+     "release_date": "2026-11-23",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.2,
+      "output": 4.2,
+      "cache_read": 0.3
+     }
+    },
+    {
      "id": "gpt-5-mini",
      "name": "GPT-5 Mini",
      "release_date": "2025-08-07",
@@ -296114,7 +298719,7 @@
      "release_date": "2026-09-11",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 32768,
+     "max_output_tokens": 131072,
      "input_modalities": [
       "text",
       "image",
@@ -296142,7 +298747,7 @@
      "release_date": "2026-07-16",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 1048576,
+     "max_output_tokens": 131072,
      "input_modalities": [
       "text",
       "image",
