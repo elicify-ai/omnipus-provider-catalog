@@ -1,32 +1,32 @@
 {
  "schema_version": "2.0.0",
- "version": "v2026.12.9",
- "updated_at": "2026-12-09T19:39:23.329Z",
- "generated_at": "2026-12-09T19:39:23.329Z",
- "source": "models.dev@f9af8fe16fc29b2cc94fb14e1cde47add2fb38a2 litellm@8054a3cd277ab6e1ae2a9ffa8fe4071a19a8ff65 overrides@92923e57b18cc4444e542eb3e3f732e5ad5beff2",
+ "version": "v2026.12.10",
+ "updated_at": "2026-12-10T21:36:48.608Z",
+ "generated_at": "2026-12-10T21:36:48.608Z",
+ "source": "models.dev@c5e66b52ae1bab184fab508188d2cddd78ac411b litellm@603105b6567697894abe626a511b666ffb204960 overrides@e046b5b248723266ab2c8bd8dc70d56be50b7eda",
  "sources": {
   "models_dev": {
    "name": "models.dev",
    "url": "https://models.dev/api.json",
    "license": "MIT",
-   "fetched_at": "2026-12-09T19:39:23.329Z",
-   "commit": "f9af8fe16fc29b2cc94fb14e1cde47add2fb38a2",
-   "etag": "W/\"8134896cbe6226b484d0833b5b0de431\"",
-   "sha256": "8134896cbe6226b484d0833b5b0de4313fcb1d2eb489368c4fcbd8570faabf89",
-   "bytes": 6905277
+   "fetched_at": "2026-12-10T21:36:48.608Z",
+   "commit": "c5e66b52ae1bab184fab508188d2cddd78ac411b",
+   "etag": "W/\"6270deb88e3c06d095ba43b814dcba35\"",
+   "sha256": "6270deb88e3c06d095ba43b814dcba3527bcc269d3491b7a59a9ac1bfc65752f",
+   "bytes": 6918327
   },
   "litellm": {
    "name": "litellm",
    "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
    "license": "MIT",
-   "fetched_at": "2026-12-09T19:39:23.329Z",
-   "commit": "8054a3cd277ab6e1ae2a9ffa8fe4071a19a8ff65",
-   "etag": "W/\"a5b4deca96b451187307410daad8b8960f2ee184c60e050d3dae6fc90b8b8c9c\"",
-   "sha256": "bc273cdd49e0982e1fd82940b999e94d12f00ec16f4a1bd85051461693094551",
-   "bytes": 5544573
+   "fetched_at": "2026-12-10T21:36:48.608Z",
+   "commit": "603105b6567697894abe626a511b666ffb204960",
+   "etag": "W/\"5378ac948446edb63c330943149a32a98b76fb4df0db4457c0a88d80bc4da8c3\"",
+   "sha256": "85a1170df6ae2dde300c9814a50bc6133dffc5a3330b472c02e7f33eafaf8295",
+   "bytes": 5570339
   },
-  "overrides_commit": "92923e57b18cc4444e542eb3e3f732e5ad5beff2",
-  "previous_version": "v2026.12.8"
+  "overrides_commit": "e046b5b248723266ab2c8bd8dc70d56be50b7eda",
+  "previous_version": "v2026.12.9"
  },
  "default_resize_limits": {
   "long_edge_px": 7680,
@@ -1730,7 +1730,7 @@
     {
      "id": "glm-5-turbo",
      "name": "glm-5-turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -1781,7 +1781,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -1858,7 +1858,7 @@
     {
      "id": "glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -6767,7 +6767,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -6792,7 +6792,7 @@
     {
      "id": "glm-5.2-fast",
      "name": "GLM 5.2 Fast",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -7052,7 +7052,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048575,
      "max_output_tokens": 131072,
@@ -9735,7 +9735,7 @@
     {
      "id": "coding-glm-5.2-free",
      "name": "GLM-5.2 (Coding, free)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -11084,7 +11084,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -11160,7 +11160,7 @@
     {
      "id": "glm-5v-turbo",
      "name": "GLM 5 Vision Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -17368,7 +17368,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -17698,7 +17698,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM 5 Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 131072,
@@ -17747,7 +17747,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM 5V Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -17771,7 +17771,7 @@
     {
      "id": "zhipu/glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -18973,7 +18973,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -20732,7 +20732,7 @@
     {
      "id": "ZHIPU/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -20823,6 +20823,28 @@
       "input": 0.075031,
       "output": 0.225093,
       "cache_read": 0.015006
+     }
+    },
+    {
+     "id": "antdigital/ling-3.2-air",
+     "name": "Ling 3.2 Air",
+     "release_date": "2026-11-24",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.299153,
+      "output": 0.897458,
+      "cache_read": 0.059831
      }
     },
     {
@@ -21223,7 +21245,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -24499,7 +24521,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -25148,7 +25170,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -31038,7 +31060,7 @@
     {
      "id": "zai-org/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 131072,
@@ -37960,7 +37982,6 @@
        "none",
        "low",
        "high",
-       "xhigh",
        "max"
       ],
       "switch": false
@@ -37988,7 +38009,6 @@
        "none",
        "low",
        "high",
-       "xhigh",
        "max"
       ],
       "switch": false
@@ -38034,7 +38054,8 @@
      "max_output_tokens": 1048576,
      "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
      ],
      "status": "active",
      "reasoning": {
@@ -38113,7 +38134,8 @@
      "max_output_tokens": 262144,
      "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
      ],
      "status": "active",
      "reasoning": {
@@ -38140,7 +38162,8 @@
      "max_output_tokens": 1048576,
      "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
      ],
      "status": "active",
      "reasoning": {
@@ -38204,7 +38227,8 @@
      "max_output_tokens": 1048576,
      "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
      ],
      "status": "active",
      "reasoning": {
@@ -38339,7 +38363,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 262144,
@@ -38351,7 +38375,6 @@
      "reasoning": {
       "levels": [
        "none",
-       "low",
        "high",
        "max"
       ],
@@ -38366,7 +38389,7 @@
     {
      "id": "zai-org/GLM-5.2-Fast",
      "name": "GLM 5.2 Fast",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 262144,
@@ -38451,7 +38474,8 @@
      "max_output_tokens": 131072,
      "input_modalities": [
       "text",
-      "image"
+      "image",
+      "video"
      ],
      "status": "active",
      "reasoning": {
@@ -39428,7 +39452,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -40781,7 +40805,7 @@
     {
      "id": "glm-5-2-260617",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -42782,7 +42806,7 @@
     {
      "id": "zai-org/GLM-5.2-Fast",
      "name": "GLM 5.2 Fast",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -42803,7 +42827,7 @@
     {
      "id": "zai-org/GLM-5.2-TEE",
      "name": "GLM 5.2 TEE",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 65535,
@@ -43367,7 +43391,7 @@
     {
      "id": "cline-pass/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -45320,9 +45344,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.07,
-      "output": 0.35,
-      "cache_read": 0.002
+      "input": 0,
+      "output": 0,
+      "cache_read": 0
      }
     },
     {
@@ -50982,7 +51006,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -51006,7 +51030,7 @@
     {
      "id": "zai-org/GLM-5.2-Fast",
      "name": "GLM-5.2-Fast",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -52536,6 +52560,33 @@
       "input": 0.188,
       "output": 0.625,
       "cache_read": 0.038
+     }
+    },
+    {
+     "id": "glm-5.3-flashx",
+     "name": "GLM-5.3-FlashX",
+     "release_date": "2026-09-18",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.37,
+      "output": 1.25,
+      "cache_read": 0.075
      }
     },
     {
@@ -57371,7 +57422,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -62326,7 +62377,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 128000,
@@ -62394,7 +62445,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -62881,7 +62932,7 @@
     {
      "id": "zai/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -63626,7 +63677,8 @@
      "context_window": 1000000,
      "max_output_tokens": 128000,
      "input_modalities": [
-      "text"
+      "text",
+      "image"
      ],
      "status": "active",
      "reasoning": {
@@ -64053,7 +64105,7 @@
     {
      "id": "databricks-glm-5-2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -67514,7 +67566,14 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "none",
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -67732,7 +67791,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 32768,
@@ -68641,7 +68700,7 @@
      "cost": {
       "input": 2,
       "output": 10,
-      "cache_read": 0.2,
+      "cache_read": 0.1,
       "cache_write": 2.5
      }
     },
@@ -68962,7 +69021,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 262144,
@@ -71631,7 +71690,7 @@
     {
      "id": "zai-org/GLM-5.2-FP8",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -72113,9 +72172,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.098,
-      "output": 0.294,
-      "cache_read": 0.00294
+      "input": 0.045,
+      "output": 0.27,
+      "cache_read": 0.003
      }
     },
     {
@@ -76609,9 +76668,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.098,
-      "output": 0.294,
-      "cache_read": 0.00294
+      "input": 0.045,
+      "output": 0.27,
+      "cache_read": 0.003
      }
     },
     {
@@ -78078,7 +78137,7 @@
     {
      "id": "glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -78120,7 +78179,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -78303,7 +78362,7 @@
     {
      "id": "glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -80565,7 +80624,7 @@
      },
      "cost": {
       "input": 0.03,
-      "output": 0.15,
+      "output": 0.17,
       "cache_read": 0.0045
      }
     },
@@ -81283,9 +81342,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.7089,
-      "output": 2.12585,
-      "cache_read": 0.0357
+      "input": 0.834,
+      "output": 2.501,
+      "cache_read": 0.042
      }
     },
     {
@@ -81579,8 +81638,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.6528,
-      "output": 3.263999
+      "input": 0.6513,
+      "output": 3.256502
      }
     },
     {
@@ -82436,8 +82495,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.3264,
-      "output": 0.4352
+      "input": 0.32565,
+      "output": 0.4342
      }
     },
     {
@@ -86688,8 +86747,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.1632,
-      "output": 0.8704
+      "input": 0.162825,
+      "output": 0.8684
      }
     },
     {
@@ -86949,10 +87008,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.06,
-      "output": 0.36,
-      "cache_read": 0.003,
-      "cache_write": 0.075
+      "input": 0.04,
+      "output": 0.3,
+      "cache_read": 0.005
      }
     },
     {
@@ -90504,7 +90562,7 @@
     {
      "id": "glm-5-2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -92397,7 +92455,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 32768,
@@ -92543,7 +92601,8 @@
      "context_window": 1001536,
      "max_output_tokens": 65536,
      "input_modalities": [
-      "text"
+      "text",
+      "image"
      ],
      "status": "active",
      "reasoning": {
@@ -92993,7 +93052,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 524288,
      "max_output_tokens": 131072,
@@ -95911,6 +95970,32 @@
      }
     },
     {
+     "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot",
+     "name": "DeepSeek V4.1 Flash 1017 Flex Spot",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.075,
+      "output": 0.3,
+      "cache_read": 0.0015
+     }
+    },
+    {
      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot",
      "name": "DeepSeek V4.1 Flash 1017 Spot",
      "release_date": "2026-10-17",
@@ -95934,8 +96019,7 @@
       "input": 0.15,
       "output": 0.6,
       "cache_read": 0.003
-     },
-     "disputed": true
+     }
     },
     {
      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast",
@@ -95990,6 +96074,32 @@
      }
     },
     {
+     "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot",
+     "name": "DeepSeek V4.1 Flash 1017 Spot (US)",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.225,
+      "output": 0.9,
+      "cache_read": 0.0045
+     }
+    },
+    {
      "id": "accounts/fireworks/routers/deepseek-v4p1-flash-spot",
      "name": "DeepSeek V4.1 Flash Spot",
      "release_date": "2026-09-10",
@@ -96039,6 +96149,59 @@
       "input": 0.45,
       "output": 1.8,
       "cache_read": 0.009
+     }
+    },
+    {
+     "id": "accounts/fireworks/routers/deepseek-v4p1-flash-us-spot",
+     "name": "DeepSeek V4.1 Flash Spot (US)",
+     "release_date": "2026-09-10",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.225,
+      "output": 0.9,
+      "cache_read": 0.0045
+     }
+    },
+    {
+     "id": "accounts/fireworks/routers/ember-1-spot",
+     "name": "Ember-1 Spot",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.15
      }
     },
     {
@@ -96107,6 +96270,60 @@
      "disputed": true
     },
     {
+     "id": "accounts/fireworks/routers/glm-5p3-flash-flex-spot",
+     "name": "GLM 5.3 Flash Flex Spot",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1048573,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.0375,
+      "output": 0.125,
+      "cache_read": 0.0075
+     },
+     "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/routers/glm-5p3-flash-spot",
+     "name": "GLM 5.3 Flash Spot",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1048573,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.075,
+      "output": 0.25,
+      "cache_read": 0.015
+     },
+     "disputed": true
+    },
+    {
      "id": "accounts/fireworks/routers/glm-5p3-flash-us",
      "name": "GLM 5.3 Flash (US)",
      "release_date": "2026-08-26",
@@ -96130,6 +96347,33 @@
       "input": 0.225,
       "output": 0.75,
       "cache_read": 0.045
+     },
+     "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/routers/glm-5p3-flash-us-spot",
+     "name": "GLM 5.3 Flash Spot (US)",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1048573,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.1125,
+      "output": 0.375,
+      "cache_read": 0.0225
      },
      "disputed": true
     },
@@ -96238,6 +96482,32 @@
      "disputed": true
     },
     {
+     "id": "accounts/fireworks/routers/glm-5p3-us-spot",
+     "name": "GLM 5.3 Spot (US)",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 1048573,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.05,
+      "output": 3.3,
+      "cache_read": 0.195
+     },
+     "disputed": true
+    },
+    {
      "id": "accounts/fireworks/routers/glm-fast-latest",
      "name": "GLM 5.3 Fast (Latest)",
      "release_date": "2026-08-14",
@@ -96315,6 +96585,60 @@
       "cache_read": 0.26
      },
      "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/routers/hy4-flash-spot",
+     "name": "Hy4 flash Spot",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 524288,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.035,
+      "output": 0.1405,
+      "cache_read": 0.0015
+     }
+    },
+    {
+     "id": "accounts/fireworks/routers/inkling-2-mini-spot",
+     "name": "Inkling 2 Mini Spot",
+     "release_date": "2026-11-20",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.075,
+      "output": 0.25,
+      "cache_read": 0.0075
+     }
     },
     {
      "id": "accounts/fireworks/routers/kimi-fast-latest",
@@ -96435,9 +96759,9 @@
       "switch": true
      },
      "cost": {
-      "input": 2.1,
-      "output": 10.5,
-      "cache_read": 0.21
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.15
      },
      "disputed": true
     },
@@ -96466,6 +96790,62 @@
       "input": 4.5,
       "output": 22.5,
       "cache_read": 0.45
+     },
+     "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/routers/kimi-k3-us-spot",
+     "name": "Kimi K3 Spot (US)",
+     "release_date": "2026-07-16",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 2.25,
+      "output": 11.25,
+      "cache_read": 0.225
+     },
+     "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/routers/kimi-k3p1-pro-spot",
+     "name": "Kimi K3.1 Pro Spot",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.1
      },
      "disputed": true
     },
@@ -96526,6 +96906,34 @@
      "disputed": true
     },
     {
+     "id": "accounts/fireworks/routers/kimi-k3p1-pro-us-spot",
+     "name": "Kimi K3.1 Pro Spot (US)",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 1.25,
+      "output": 6.25,
+      "cache_read": 0.125
+     },
+     "disputed": true
+    },
+    {
      "id": "accounts/fireworks/routers/kimi-latest",
      "name": "Kimi Latest (Kimi K3.1 Pro)",
      "release_date": "2026-10-23",
@@ -96580,6 +96988,81 @@
      "disputed": true
     },
     {
+     "id": "accounts/fireworks/routers/muse-spark-open-spot",
+     "name": "Muse Spark Open Spot",
+     "release_date": "2026-10-15",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.625,
+      "output": 2.125,
+      "cache_read": 0.075
+     }
+    },
+    {
+     "id": "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot",
+     "name": "Nemotron 3 Ultra 550B A55B Spot",
+     "release_date": "2026-06-04",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.06
+     },
+     "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot",
+     "name": "Nemotron 3.5 Lightning 30B A3B Spot",
+     "release_date": "2026-08-11",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.025,
+      "output": 0.1,
+      "cache_read": 0.005
+     },
+     "disputed": true
+    },
+    {
      "id": "accounts/fireworks/routers/qwen-max-latest",
      "name": "Qwen Max Latest (Qwen3.8 Max)",
      "release_date": "2026-08-03",
@@ -96604,6 +97087,33 @@
       "input": 2,
       "output": 6,
       "cache_read": 0.25
+     }
+    },
+    {
+     "id": "accounts/fireworks/routers/qwen4-max-spot",
+     "name": "Qwen4 Max Spot",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.75,
+      "output": 2.25,
+      "cache_read": 0.0375
      }
     }
    ]
@@ -97124,7 +97634,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -100355,7 +100865,7 @@
     {
      "id": "zai-org/GLM-5.2-FP8",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -103268,7 +103778,7 @@
     {
      "id": "zai-org/glm-5.2-maas",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 64000,
@@ -104200,7 +104710,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104227,7 +104737,7 @@
     {
      "id": "glm-5.2-caveman",
      "name": "GLM-5.2 Caveman",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104254,7 +104764,7 @@
     {
      "id": "glm-5.2-caveman-lite",
      "name": "GLM-5.2 Caveman Lite",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104281,7 +104791,7 @@
     {
      "id": "glm-5.2-caveman-ultra",
      "name": "GLM-5.2 Caveman Ultra",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104308,7 +104818,7 @@
     {
      "id": "glm-5.2-honey",
      "name": "GLM-5.2 Honey",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104335,7 +104845,7 @@
     {
      "id": "glm-5.2-honey-lite",
      "name": "GLM-5.2 Honey Lite",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104362,7 +104872,7 @@
     {
      "id": "glm-5.2-honey-ultra",
      "name": "GLM-5.2 Honey Ultra",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104389,7 +104899,7 @@
     {
      "id": "glm-5.2-ponytail",
      "name": "GLM-5.2 Ponytail",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104416,7 +104926,7 @@
     {
      "id": "glm-5.2-ponytail-lite",
      "name": "GLM-5.2 Ponytail Lite",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -104443,7 +104953,7 @@
     {
      "id": "glm-5.2-ponytail-ultra",
      "name": "GLM-5.2 Ponytail Ultra",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -107778,7 +108288,7 @@
     {
      "id": "zai-org/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -107932,7 +108442,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -108683,7 +109193,7 @@
      "id": "deepseek-ai/DeepSeek-R1-0528",
      "name": "DeepSeek-R1-0528",
      "release_date": "2025-05-28",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 163840,
      "max_output_tokens": 32768,
      "input_modalities": [
@@ -108720,7 +109230,7 @@
      "id": "deepseek-ai/DeepSeek-V3-0324",
      "name": "DeepSeek V3 0324",
      "release_date": "2025-03-24",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 131072,
      "max_output_tokens": 131072,
      "input_modalities": [
@@ -108795,9 +109305,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.09,
-      "output": 0.18,
-      "cache_read": 0.018
+      "input": 0.07,
+      "output": 0.14,
+      "cache_read": 0.014
      }
     },
     {
@@ -108873,8 +109383,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.75726,
-      "output": 1.5781,
+      "input": 0.72515,
+      "output": 1.5228,
       "cache_read": 0.21
      }
     },
@@ -108899,9 +109409,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.3,
-      "output": 2.6,
-      "cache_read": 0.1
+      "input": 0.55,
+      "output": 2,
+      "cache_read": 0.3
      }
     },
     {
@@ -108926,9 +109436,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0019,
-      "output": 0.5,
-      "cache_read": 0.0019
+      "input": 0.15,
+      "output": 0.2,
+      "cache_read": 0.02
      }
     },
     {
@@ -109028,7 +109538,7 @@
      "id": "google/gemma-3-4b-it",
      "name": "Gemma 3 4B IT",
      "release_date": "2025-03-12",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 131072,
      "max_output_tokens": 131072,
      "input_modalities": [
@@ -109037,9 +109547,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.04,
-      "output": 0.05,
-      "cache_read": 0.02
+      "input": 0.05,
+      "output": 0.1
      }
     },
     {
@@ -109059,9 +109568,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.09,
-      "output": 0.27,
-      "cache_read": 0.049
+      "input": 0.06164,
+      "output": 0.2668,
+      "cache_read": 0.03588
      }
     },
     {
@@ -109326,7 +109835,7 @@
      "id": "meta-llama/Llama-3.2-3B-Instruct",
      "name": "Llama 3.2 3B Instruct",
      "release_date": "2024-09-25",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 131072,
      "max_output_tokens": 131072,
      "input_modalities": [
@@ -109376,7 +109885,7 @@
      "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
      "name": "Llama 4 Scout 17B Instruct",
      "release_date": "2025-04-05",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 327680,
      "max_output_tokens": 16384,
      "input_modalities": [
@@ -109622,9 +110131,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.13125,
-      "output": 0.525,
-      "cache_read": 0.013125
+      "input": 0.12,
+      "output": 0.48,
+      "cache_read": 0.012
      }
     },
     {
@@ -109814,9 +110323,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.5,
-      "output": 7.5,
-      "cache_read": 0.15
+      "input": 0.45,
+      "output": 3.5,
+      "cache_read": 0.3
      }
     },
     {
@@ -109840,9 +110349,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.253,
-      "output": 8.1,
-      "cache_read": 0.18
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.1
      }
     },
     {
@@ -109947,9 +110456,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.5,
-      "output": 2.2,
-      "cache_read": 0.1
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.06
      }
     },
     {
@@ -109968,9 +110477,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.16,
-      "cache_read": 0.01
+      "input": 0.025,
+      "output": 0.1,
+      "cache_read": 0.005
      }
     },
     {
@@ -110110,7 +110619,7 @@
      "id": "Qwen/Qwen2.5-Coder-32B-Instruct",
      "name": "Qwen2.5-Coder-32B-Instruct",
      "release_date": "2024-11-12",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 32768,
      "max_output_tokens": 8192,
      "input_modalities": [
@@ -110126,7 +110635,7 @@
      "id": "Qwen/Qwen2.5-VL-72B-Instruct",
      "name": "Qwen2.5-VL 72B Instruct",
      "release_date": "2025-01-26",
-     "tool_call": true,
+     "tool_call": false,
      "context_window": 128000,
      "max_output_tokens": 8192,
      "input_modalities": [
@@ -110593,9 +111102,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.083,
-      "output": 0.122,
-      "cache_read": 0.075
+      "input": 0.085,
+      "output": 0.125,
+      "cache_read": 0.0765
      }
     },
     {
@@ -110972,9 +111481,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.2,
-      "cache_read": 0.003
+      "input": 0.035,
+      "output": 0.1405,
+      "cache_read": 0.0015
      }
     },
     {
@@ -111024,9 +111533,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1,
-      "output": 4.05,
-      "cache_read": 0.17
+      "input": 1.2,
+      "output": 5,
+      "cache_read": 0.27
      }
     },
     {
@@ -111526,7 +112035,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -111568,8 +112077,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0698,
-      "output": 1.32
+      "input": 0.25,
+      "output": 0.3,
+      "cache_read": 0.14
      }
     },
     {
@@ -111593,7 +112103,7 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0399,
+      "input": 0.0356,
       "output": 0.0784,
       "cache_read": 0.03
      }
@@ -112241,9 +112751,9 @@
      ],
      "status": "active",
      "cost": {
-      "input": 1.52432,
-      "output": 4.79072,
-      "cache_read": 0.283088
+      "input": 1.7,
+      "output": 5,
+      "cache_read": 0.16
      }
     },
     {
@@ -113065,7 +113575,7 @@
     {
      "id": "fireworks/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -114848,7 +115358,7 @@
     {
      "id": "zai/glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -114890,7 +115400,7 @@
     {
      "id": "zai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -115054,7 +115564,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high",
@@ -115189,8 +115699,8 @@
      },
      "cost": {
       "input": 1,
-      "output": 2.6,
-      "cache_read": 0.0903,
+      "output": 1.8,
+      "cache_read": 0.1615,
       "cache_write": 0
      }
     },
@@ -118753,7 +119263,7 @@
     {
      "id": "GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -121534,7 +122044,7 @@
     {
      "id": "zai-org/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -121705,10 +122215,10 @@
       "switch": false
      },
      "cost": {
-      "input": 12,
-      "output": 57.14,
-      "cache_read": 1.2,
-      "cache_write": 14.86
+      "input": 11.67,
+      "output": 55.56,
+      "cache_read": 1.17,
+      "cache_write": 14.44
      }
     },
     {
@@ -121735,10 +122245,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1714,
-      "output": 0.8571,
-      "cache_read": 0.0171,
-      "cache_write": 0.2286
+      "input": 0.1667,
+      "output": 0.8333,
+      "cache_read": 0.0167,
+      "cache_write": 0.2222
      }
     },
     {
@@ -121765,10 +122275,10 @@
       "switch": false
      },
      "cost": {
-      "input": 5.71,
-      "output": 29.71,
-      "cache_read": 0.5714,
-      "cache_write": 7.43
+      "input": 5.56,
+      "output": 28.89,
+      "cache_read": 0.5556,
+      "cache_write": 7.22
      }
     },
     {
@@ -121795,10 +122305,10 @@
       "switch": false
      },
      "cost": {
-      "input": 5.71,
-      "output": 29.71,
-      "cache_read": 0.5714,
-      "cache_write": 7.43
+      "input": 5.56,
+      "output": 28.89,
+      "cache_read": 0.5556,
+      "cache_write": 7.22
      }
     },
     {
@@ -121825,10 +122335,10 @@
       "switch": false
      },
      "cost": {
-      "input": 5.71,
-      "output": 28.57,
-      "cache_read": 2.29,
-      "cache_write": 5.71
+      "input": 5.56,
+      "output": 27.78,
+      "cache_read": 2.22,
+      "cache_write": 5.56
      }
     },
     {
@@ -121855,10 +122365,10 @@
       "switch": false
      },
      "cost": {
-      "input": 4.57,
-      "output": 22.86,
-      "cache_read": 0.4571,
-      "cache_write": 5.71
+      "input": 4.44,
+      "output": 22.22,
+      "cache_read": 0.4444,
+      "cache_write": 5.56
      }
     },
     {
@@ -121884,10 +122394,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.6,
-      "output": 17.71,
-      "cache_read": 0.36,
-      "cache_write": 4.46
+      "input": 3.5,
+      "output": 17.22,
+      "cache_read": 0.35,
+      "cache_write": 4.33
      }
     },
     {
@@ -121914,10 +122424,10 @@
       "switch": false
      },
      "cost": {
-      "input": 1.43,
-      "output": 7.14,
-      "cache_read": 0.5714,
-      "cache_write": 1.71
+      "input": 1.39,
+      "output": 6.94,
+      "cache_read": 0.5556,
+      "cache_write": 1.67
      }
     },
     {
@@ -121944,10 +122454,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 11.43,
-      "cache_read": 0.8571,
-      "cache_write": 2.86
+      "input": 2.22,
+      "output": 11.11,
+      "cache_read": 0.8333,
+      "cache_write": 2.78
      }
     },
     {
@@ -121972,9 +122482,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1857,
-      "output": 0.3429,
-      "cache_read": 0.0054
+      "input": 0.1806,
+      "output": 0.3333,
+      "cache_read": 0.0053
      }
     },
     {
@@ -121997,9 +122507,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1857,
-      "output": 0.3429,
-      "cache_read": 0.0054
+      "input": 0.1806,
+      "output": 0.3333,
+      "cache_read": 0.0053
      }
     },
     {
@@ -122046,9 +122556,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.7143,
-      "output": 2.14,
-      "cache_read": 0.0214
+      "input": 0.6944,
+      "output": 2.08,
+      "cache_read": 0.0208
      }
     },
     {
@@ -122105,7 +122615,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -122136,7 +122646,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -122191,7 +122701,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -122222,7 +122732,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -122262,10 +122772,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.3429,
-      "output": 1.71,
-      "cache_read": 0.0343,
-      "cache_write": 0.0171
+      "input": 0.3333,
+      "output": 1.67,
+      "cache_read": 0.0333,
+      "cache_write": 0.0167
      }
     },
     {
@@ -122282,7 +122792,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -122321,9 +122831,9 @@
       "switch": false
      },
      "cost": {
-      "input": 5.03,
-      "output": 25.14,
-      "cache_read": 0.2514
+      "input": 4.89,
+      "output": 24.44,
+      "cache_read": 0.2444
      }
     },
     {
@@ -122351,9 +122861,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.89,
-      "output": 9.71,
-      "cache_read": 0.0971
+      "input": 1.83,
+      "output": 9.44,
+      "cache_read": 0.0944
      }
     },
     {
@@ -122381,9 +122891,9 @@
       "switch": false
      },
      "cost": {
-      "input": 3.77,
-      "output": 18.86,
-      "cache_read": 0.1886
+      "input": 3.67,
+      "output": 18.33,
+      "cache_read": 0.1833
      }
     },
     {
@@ -122476,7 +122986,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -122511,9 +123021,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.2857,
-      "output": 3.43,
-      "cache_read": 0.0429
+      "input": 0.2778,
+      "output": 3.33,
+      "cache_read": 0.0417
      }
     },
     {
@@ -122538,9 +123048,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1143,
-      "output": 0.3429,
-      "cache_read": 0.0229
+      "input": 0.1111,
+      "output": 0.3333,
+      "cache_read": 0.0222
      }
     },
     {
@@ -122649,10 +123159,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.2,
-      "output": 1.14,
-      "cache_read": 0.02,
-      "cache_write": 0.2571
+      "input": 0.1944,
+      "output": 1.11,
+      "cache_read": 0.0194,
+      "cache_write": 0.25
      }
     },
     {
@@ -122680,10 +123190,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.97,
-      "output": 17.71,
-      "cache_read": 1.19,
-      "cache_write": 3.71
+      "input": 2.89,
+      "output": 17.22,
+      "cache_read": 1.16,
+      "cache_write": 3.61
      }
     },
     {
@@ -122739,10 +123249,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 11.43,
-      "cache_read": 0.2286,
-      "cache_write": 2.86
+      "input": 2.22,
+      "output": 11.11,
+      "cache_read": 0.2222,
+      "cache_write": 2.78
      }
     },
     {
@@ -122770,10 +123280,10 @@
       "switch": false
      },
      "cost": {
-      "input": 1.14,
-      "output": 5.71,
-      "cache_read": 0.0571,
-      "cache_write": 1.43
+      "input": 1.11,
+      "output": 5.56,
+      "cache_read": 0.0556,
+      "cache_write": 1.39
      }
     },
     {
@@ -122800,10 +123310,10 @@
       "switch": false
      },
      "cost": {
-      "input": 9.14,
-      "output": 45.71,
-      "cache_read": 0.4571,
-      "cache_write": 9.14
+      "input": 8.89,
+      "output": 44.44,
+      "cache_read": 0.4444,
+      "cache_write": 8.89
      }
     },
     {
@@ -122830,10 +123340,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 11.43,
-      "cache_read": 0.2286,
-      "cache_write": 2.86
+      "input": 2.22,
+      "output": 11.11,
+      "cache_read": 0.2222,
+      "cache_write": 2.78
      }
     },
     {
@@ -122860,10 +123370,10 @@
       "switch": false
      },
      "cost": {
-      "input": 11.43,
-      "output": 57.14,
-      "cache_read": 1.14,
-      "cache_write": 11.43
+      "input": 11.11,
+      "output": 55.56,
+      "cache_read": 1.11,
+      "cache_write": 11.11
      }
     },
     {
@@ -122891,10 +123401,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1,
-      "output": 0.4857,
-      "cache_read": 0.01,
-      "cache_write": 0.1143
+      "input": 0.0972,
+      "output": 0.4722,
+      "cache_read": 0.0097,
+      "cache_write": 0.1111
      }
     },
     {
@@ -122922,10 +123432,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 11.43,
-      "cache_read": 0.2286,
-      "cache_write": 2.29
+      "input": 2.22,
+      "output": 11.11,
+      "cache_read": 0.2222,
+      "cache_write": 2.22
      }
     },
     {
@@ -122948,9 +123458,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.036,
-      "output": 0.2,
-      "cache_read": 0.0036
+      "input": 0.035,
+      "output": 0.1944,
+      "cache_read": 0.0035
      }
     },
     {
@@ -122973,9 +123483,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.036,
-      "output": 0.1543,
-      "cache_read": 0.0037
+      "input": 0.035,
+      "output": 0.15,
+      "cache_read": 0.0036
      }
     },
     {
@@ -123000,9 +123510,9 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 6.86,
-      "cache_read": 0.3429
+      "input": 2.22,
+      "output": 6.67,
+      "cache_read": 0.3333
      }
     },
     {
@@ -123028,9 +123538,9 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 6.86,
-      "cache_read": 0.3429
+      "input": 2.22,
+      "output": 6.67,
+      "cache_read": 0.3333
      }
     },
     {
@@ -123056,9 +123566,9 @@
       "switch": false
      },
      "cost": {
-      "input": 2.29,
-      "output": 6.86,
-      "cache_read": 0.3429
+      "input": 2.22,
+      "output": 6.67,
+      "cache_read": 0.3333
      }
     },
     {
@@ -123149,9 +123659,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.3429,
-      "output": 1.2,
-      "cache_read": 0.0343
+      "input": 0.3333,
+      "output": 1.17,
+      "cache_read": 0.0333
      }
     },
     {
@@ -123337,9 +123847,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.09,
-      "output": 10.86,
-      "cache_read": 0.1429
+      "input": 1.06,
+      "output": 10.56,
+      "cache_read": 0.1389
      }
     },
     {
@@ -123364,9 +123874,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.8,
-      "output": 8,
-      "cache_read": 0.08
+      "input": 0.7778,
+      "output": 7.78,
+      "cache_read": 0.0778
      }
     },
     {
@@ -123470,6 +123980,30 @@
      }
     },
     {
+     "id": "mimo-v2-6-flash",
+     "name": "MiMo-V2.6-Flash",
+     "release_date": "2026-09-22",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.1667,
+      "output": 0.3333,
+      "cache_read": 0.0039
+     }
+    },
+    {
      "id": "minimax-m2-7",
      "name": "MiniMax-M2.7",
      "release_date": "2026-03-18",
@@ -123558,9 +124092,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1829,
-      "output": 0.7429,
-      "cache_read": 0.0343
+      "input": 0.1778,
+      "output": 0.7222,
+      "cache_read": 0.0333
      }
     },
     {
@@ -123586,9 +124120,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.9143,
-      "output": 3.43,
-      "cache_read": 0.0571
+      "input": 0.8889,
+      "output": 3.33,
+      "cache_read": 0.0556
      }
     },
     {
@@ -123657,9 +124191,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1143,
-      "output": 0.4571,
-      "cache_read": 0.0057
+      "input": 0.1111,
+      "output": 0.4444,
+      "cache_read": 0.0056
      }
     },
     {
@@ -123687,9 +124221,38 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0429,
-      "output": 0.1571,
+      "input": 0.0417,
+      "output": 0.1528,
       "cache_read": 0.0014
+     }
+    },
+    {
+     "id": "muse-ember-1-1:free",
+     "name": "Muse Ember 1.1",
+     "release_date": "2026-12-08",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 524288,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0,
+      "output": 0
      }
     },
     {
@@ -123743,9 +124306,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.14,
-      "output": 4.57,
-      "cache_read": 0.1143
+      "input": 1.11,
+      "output": 4.44,
+      "cache_read": 0.1111
      }
     },
     {
@@ -123773,9 +124336,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1143,
-      "output": 0.2286,
-      "cache_read": 0.0114
+      "input": 0.1111,
+      "output": 0.2222,
+      "cache_read": 0.0111
      }
     },
     {
@@ -123804,9 +124367,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.14,
-      "output": 4.57,
-      "cache_read": 0.1143
+      "input": 1.11,
+      "output": 4.44,
+      "cache_read": 0.1111
      }
     },
     {
@@ -123835,9 +124398,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1143,
-      "output": 0.2286,
-      "cache_read": 0.0114
+      "input": 0.1111,
+      "output": 0.2222,
+      "cache_read": 0.0111
      }
     },
     {
@@ -123865,9 +124428,9 @@
       "switch": false
      },
      "cost": {
-      "input": 4,
-      "output": 20,
-      "cache_read": 0.2
+      "input": 3.89,
+      "output": 19.44,
+      "cache_read": 0.1944
      }
     },
     {
@@ -124000,9 +124563,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0971,
-      "output": 0.48,
-      "cache_read": 0.0097
+      "input": 0.0944,
+      "output": 0.4667,
+      "cache_read": 0.0094
      }
     },
     {
@@ -124049,9 +124612,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.6857,
-      "output": 4.29,
-      "cache_read": 0.0686
+      "input": 0.6667,
+      "output": 4.17,
+      "cache_read": 0.0667
      }
     },
     {
@@ -124151,10 +124714,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.4,
-      "output": 6.86,
-      "cache_read": 0.2971,
-      "cache_write": 2.97
+      "input": 2.33,
+      "output": 6.67,
+      "cache_read": 0.2889,
+      "cache_write": 2.89
      }
     },
     {
@@ -124181,9 +124744,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0943,
-      "output": 0.4857,
-      "cache_read": 0.0191
+      "input": 0.0917,
+      "output": 0.4722,
+      "cache_read": 0.0186
      }
     },
     {
@@ -124290,9 +124853,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.24,
-      "output": 1.37,
-      "cache_read": 0.048
+      "input": 0.2333,
+      "output": 1.33,
+      "cache_read": 0.0467
      }
     },
     {
@@ -124566,9 +125129,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1294,
-      "output": 4.4,
-      "cache_read": 0.13
+      "input": 0.55,
+      "output": 2,
+      "cache_read": 0.3
      }
     },
     {
@@ -125085,7 +125648,7 @@
      "release_date": "2026-08-19",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 131072,
+     "max_output_tokens": 943718,
      "input_modalities": [
       "text",
       "image",
@@ -126992,8 +127555,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.74712,
-      "output": 1.5075,
+      "input": 0.72515,
+      "output": 1.5228,
       "cache_read": 0.21
      }
     },
@@ -127018,9 +127581,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1294,
-      "output": 4.4,
-      "cache_read": 0.13
+      "input": 0.55,
+      "output": 2,
+      "cache_read": 0.3
      }
     },
     {
@@ -128868,7 +129431,7 @@
     {
      "id": "inclusionai/ling-3.2-air",
      "name": "inclusionAI: Ling 3.2 Air",
-     "release_date": "2026-11-25",
+     "release_date": "2026-11-24",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 32768,
@@ -131472,7 +132035,7 @@
      "release_date": "2026-08-11",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 32768,
+     "max_output_tokens": 262144,
      "input_modalities": [
       "text"
      ],
@@ -134301,7 +134864,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -135330,7 +135893,7 @@
      "release_date": "2026-02-15",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 65536,
+     "max_output_tokens": 81920,
      "input_modalities": [
       "text",
       "image",
@@ -135371,9 +135934,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0425,
-      "output": 0.0625,
-      "cache_read": 0.03825
+      "input": 0.041,
+      "output": 0.061,
+      "cache_read": 0.037
      }
     },
     {
@@ -137174,8 +137737,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.2,
+      "input": 0.07,
+      "output": 0.281,
       "cache_read": 0.003
      }
     },
@@ -137291,9 +137854,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1,
-      "output": 4.05,
-      "cache_read": 0.17
+      "input": 1.2,
+      "output": 5,
+      "cache_read": 0.27
      }
     },
     {
@@ -138446,7 +139009,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -138518,7 +139081,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -138543,7 +139106,7 @@
     {
      "id": "z-ai/glm-5.2-fast",
      "name": "Z.ai: GLM 5.2 Fast",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -138794,7 +139357,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -139473,7 +140036,7 @@
     },
     {
      "id": "kimi-for-coding",
-     "name": "kimi-for-coding",
+     "name": "Kimi K2.8 Preview",
      "release_date": "2026-09-11",
      "tool_call": true,
      "context_window": 1048576,
@@ -144359,7 +144922,7 @@
     {
      "id": "glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 131072,
@@ -144416,7 +144979,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -144446,7 +145009,7 @@
     {
      "id": "glm-5.2-fast",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -144556,7 +145119,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.1,
       "output": 0.3,
@@ -144650,7 +145213,7 @@
     {
      "id": "glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 131072,
@@ -147857,7 +148420,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -149581,7 +150144,7 @@
     {
      "id": "alibaba/glm-5.2",
      "name": "GLM-5.2 (Alibaba Cloud)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -153850,7 +154413,7 @@
     {
      "id": "baidu/glm-5.2",
      "name": "GLM-5.2 (Baidu)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -154136,7 +154699,7 @@
     {
      "id": "bytedance/glm-5.2",
      "name": "GLM-5.2 (ByteDance)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1024000,
      "max_output_tokens": 128000,
@@ -154534,7 +155097,7 @@
     {
      "id": "canopywave/glm-5.2",
      "name": "GLM-5.2 (CanopyWave)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 32768,
@@ -155122,6 +155685,40 @@
      }
     },
     {
+     "id": "consensusprotocol/deepseek-v4.1-flash-1017",
+     "name": "DeepSeek V4.1 Flash 1017 (consensusprotocol)",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 393216,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.1,
+      "output": 0.3,
+      "cache_read": 0.01
+     }
+    },
+    {
+     "id": "consensusprotocol/deepseek-v4.1-flash-latest",
+     "name": "DeepSeek V4.1 Flash Latest (consensusprotocol)",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 393216,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.1,
+      "output": 0.3,
+      "cache_read": 0.01
+     }
+    },
+    {
      "id": "consensusprotocol/deepseek-v4.1-flash-uncensored",
      "name": "DeepSeek V4.1 Flash 1017 Uncensored (HeimdaLLM) (consensusprotocol)",
      "release_date": "2026-11-09",
@@ -155212,7 +155809,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.1,
       "output": 0.3,
@@ -157048,7 +157645,7 @@
     {
      "id": "flexai/glm-5.2",
      "name": "GLM-5.2 (flexai)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -159884,7 +160481,7 @@
     {
      "id": "morph/glm-5.2",
      "name": "GLM-5.2 (morph)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 945000,
      "max_output_tokens": 131072,
@@ -160775,7 +161372,7 @@
     {
      "id": "novita/glm-5.2",
      "name": "GLM-5.2 (NovitaAI)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -161841,7 +162438,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -161868,7 +162465,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -161894,7 +162491,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -161921,7 +162518,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high"
@@ -162570,7 +163167,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -163264,7 +163861,7 @@
     {
      "id": "runware/glm-5.2",
      "name": "GLM-5.2 (Runware)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1024000,
      "max_output_tokens": 128000,
@@ -163695,7 +164292,7 @@
     {
      "id": "scx-ai-gp/glm-5.2",
      "name": "GLM-5.2 (SCX.ai)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -163724,7 +164321,7 @@
     {
      "id": "scx-ai-gp/glm-5.2-fast",
      "name": "GLM-5.2 Turbo (SCX.ai)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -164317,7 +164914,7 @@
     {
      "id": "tencent/glm-5-turbo",
      "name": "GLM-5 Turbo (Tencent Cloud)",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 128000,
@@ -164371,7 +164968,7 @@
     {
      "id": "tencent/glm-5.2",
      "name": "GLM-5.2 (Tencent Cloud)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -164479,7 +165076,7 @@
     {
      "id": "tencent/glm-5v-turbo",
      "name": "GLM-5V Turbo (Tencent Cloud)",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 128000,
@@ -166772,7 +167369,7 @@
     {
      "id": "zai/glm-5.2",
      "name": "GLM-5.2 (Z AI)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -175748,7 +176345,7 @@
     {
      "id": "zai/glm-5-turbo",
      "name": "GLM-5 Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 131072,
@@ -175792,7 +176389,7 @@
     {
      "id": "zai/glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -179152,7 +179749,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -180890,7 +181487,7 @@
     {
      "id": "morph-glm52-744b",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 1048576,
@@ -182113,6 +182710,23 @@
       "input": 0.168,
       "output": 0.588,
       "cache_read": 0.0987
+     }
+    },
+    {
+     "id": "alibaba/qwen-audio-3.1-understanding",
+     "name": "Qwen Audio 3.1 Understanding",
+     "release_date": "2026-12-08",
+     "tool_call": false,
+     "context_window": 64000,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "audio"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.9,
+      "output": 0.41
      }
     },
     {
@@ -184548,6 +185162,33 @@
      }
     },
     {
+     "id": "coralbricks/deepseek-v4.1-flash-abliterated",
+     "name": "DeepSeek V4.1 Flash Abliterated (CoralBricks)",
+     "release_date": "2026-12-09",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.29,
+      "output": 0.99,
+      "cache_read": 0.029
+     }
+    },
+    {
      "id": "creekside/qwen4-35b-a3b-uncensored",
      "name": "Qwen4 35B A3B Heretic (Creekside)",
      "release_date": "2026-12-09",
@@ -184591,6 +185232,33 @@
       "text"
      ],
      "status": "retired"
+    },
+    {
+     "id": "dealignai/qwen4-35b-a3b-abliterated",
+     "name": "Qwen4 35B A3B Abliterated (DealignAI)",
+     "release_date": "2026-12-10",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.05,
+      "output": 0.16,
+      "cache_read": 0.0075
+     }
     },
     {
      "id": "deepclaude",
@@ -189465,7 +190133,7 @@
     {
      "id": "inclusionai/ling-3.2-air",
      "name": "Ling 3.2 Air",
-     "release_date": "2026-12-03",
+     "release_date": "2026-11-24",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 32768,
@@ -190093,6 +190761,27 @@
      }
     },
     {
+     "id": "lyber/ergo-abliterated",
+     "name": "Ergo Abliterated",
+     "release_date": "2026-12-10",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.1,
+      "output": 3.33,
+      "cache_read": 0.33
+     }
+    },
+    {
      "id": "lyber/kimi-k3.1-pro-abliterated",
      "name": "Kimi K3.1 Pro Abliterated (Lyber)",
      "release_date": "2026-11-16",
@@ -190235,6 +190924,27 @@
      }
     },
     {
+     "id": "meituan/longcat-2.5",
+     "name": "LongCat 2.5",
+     "release_date": "2026-11-02",
+     "tool_call": false,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.7875,
+      "output": 3.0975,
+      "cache_read": 0.01575
+     }
+    },
+    {
      "id": "meituan/longcat-2.5-preview",
      "name": "LongCat 2.5 Preview",
      "release_date": "2026-09-25",
@@ -190245,7 +190955,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -191731,9 +192441,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.5,
-      "output": 2.6,
-      "cache_read": 0.125
+      "input": 0.662,
+      "output": 2.786,
+      "cache_read": 0.133
      }
     },
     {
@@ -191753,9 +192463,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.5,
-      "output": 2.6,
-      "cache_read": 0.125
+      "input": 0.662,
+      "output": 2.786,
+      "cache_read": 0.133
      }
     },
     {
@@ -192101,7 +192811,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -192127,7 +192837,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -192165,6 +192875,27 @@
       "input": 0.15,
       "output": 0.5,
       "cache_read": 0.03
+     }
+    },
+    {
+     "id": "nodecode/cyber-v1",
+     "name": "Cyber v1 (Nodecode)",
+     "release_date": "2026-12-03",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.33,
+      "output": 1.32,
+      "cache_read": 0.009
      }
     },
     {
@@ -193884,9 +194615,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.03,
-      "output": 0.17,
-      "cache_read": 0.03
+      "input": 0.04,
+      "output": 0.2,
+      "cache_read": 0.04
      }
     },
     {
@@ -195717,6 +196448,24 @@
       "input": 0.5,
       "output": 6,
       "cache_read": 0.25
+     }
+    },
+    {
+     "id": "qwen/qwen3-vl-8b-instruct",
+     "name": "Qwen3 VL 8B Instruct",
+     "release_date": "2025-10-15",
+     "tool_call": true,
+     "context_window": 32768,
+     "max_output_tokens": 8192,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.25,
+      "output": 0.75,
+      "cache_read": 0.12
      }
     },
     {
@@ -197784,6 +198533,38 @@
      }
     },
     {
+     "id": "relace/relace-apply-3",
+     "name": "Relace Apply 3",
+     "release_date": "2025-09-26",
+     "tool_call": false,
+     "context_window": 256000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.85,
+      "output": 1.25
+     }
+    },
+    {
+     "id": "relace/relace-search",
+     "name": "Relace Search",
+     "release_date": "2025-12-08",
+     "tool_call": true,
+     "context_window": 256000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 1,
+      "output": 3
+     }
+    },
+    {
      "id": "ricursiveai/ripple-65b-preview",
      "name": "Ripple 65B Preview",
      "release_date": "2026-11-04",
@@ -198891,7 +199672,7 @@
     {
      "id": "TEE/glm-5.2",
      "name": "GLM 5.2 TEE",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -198916,7 +199697,7 @@
     {
      "id": "TEE/glm-5.2:thinking",
      "name": "GLM 5.2 Thinking TEE",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -200579,7 +201360,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -200628,7 +201409,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -201454,7 +202235,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM 5 Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202800,
      "max_output_tokens": 131072,
@@ -201540,7 +202321,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -201565,7 +202346,7 @@
     {
      "id": "z-ai/glm-5.2:thinking",
      "name": "GLM 5.2 Thinking",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -201923,7 +202704,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM 5V Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202800,
      "max_output_tokens": 131072,
@@ -201946,7 +202727,7 @@
     {
      "id": "z-ai/glm-5v-turbo:thinking",
      "name": "GLM 5V Turbo Thinking",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202800,
      "max_output_tokens": 131072,
@@ -205114,7 +205895,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 1048576,
@@ -205985,7 +206766,7 @@
     {
      "id": "glm-5-2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 65536,
@@ -211306,7 +212087,7 @@
     {
      "id": "zai-org/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -212929,6 +213710,33 @@
      "status": "retired"
     },
     {
+     "id": "thinkingmachines/inkling-2-mini",
+     "name": "Inkling 2 Mini",
+     "release_date": "2026-11-20",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0,
+      "output": 0
+     }
+    },
+    {
      "id": "thinkingmachines/inkling-2-small",
      "name": "Inkling 2 Small",
      "release_date": "2026-11-05",
@@ -213253,10 +214061,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.6,
-      "output": 13,
-      "cache_read": 0.13,
-      "cache_write": 3.25
+      "input": 2.34,
+      "output": 11.7,
+      "cache_read": 0.117,
+      "cache_write": 2.925
      }
     },
     {
@@ -218053,7 +218861,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -218095,7 +218903,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -218225,7 +219033,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -218502,7 +219310,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 976000,
      "max_output_tokens": 131072,
@@ -223622,6 +224430,27 @@
      }
     },
     {
+     "id": "flint-v1.1-free",
+     "name": "Flint 1.1 Free",
+     "release_date": "2026-12-02",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0
+     }
+    },
+    {
      "id": "gemini-3-flash",
      "name": "Gemini 3 Flash",
      "release_date": "2025-12-17",
@@ -224135,7 +224964,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -225716,7 +226545,7 @@
     {
      "id": "ling-2.6-flash-free",
      "name": "Ling 2.6 Flash Free",
-     "release_date": "2026-04-21",
+     "release_date": "2026-04-28",
      "tool_call": true,
      "context_window": 262100,
      "max_output_tokens": 32800,
@@ -225778,7 +226607,7 @@
     {
      "id": "ling-3.0-tiny-free",
      "name": "Ling-3.0-tiny Free",
-     "release_date": "2026-08-06",
+     "release_date": "2026-08-07",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 32768,
@@ -225788,7 +226617,7 @@
      "status": "active",
      "reasoning": {
       "levels": [],
-      "switch": false
+      "switch": true
      },
      "cost": {
       "input": 0,
@@ -226808,7 +227637,7 @@
     {
      "id": "ring-2.6-1t-free",
      "name": "Ring 2.6 1T Free",
-     "release_date": "2026-05-08",
+     "release_date": "2026-05-14",
      "tool_call": true,
      "context_window": 262000,
      "max_output_tokens": 66000,
@@ -226817,7 +227646,10 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "high",
+       "xhigh"
+      ],
       "switch": false
      },
      "cost": {
@@ -227397,7 +228229,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -228637,7 +229469,7 @@
     {
      "id": "step-5",
      "name": "Step 5",
-     "release_date": "2026-11-30",
+     "release_date": "2026-12-01",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 65536,
@@ -228648,7 +229480,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -229076,9 +229914,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1294,
-      "output": 4.4,
-      "cache_read": 0.13
+      "input": 0.1386,
+      "output": 0.4158,
+      "cache_read": 0.00441
      }
     },
     {
@@ -229304,9 +230142,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1453,
-      "output": 12.2894,
-      "cache_read": 0.14
+      "input": 0.192,
+      "output": 15.9,
+      "cache_read": 0.182
      }
     },
     {
@@ -229661,7 +230499,7 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0399,
+      "input": 0.0356,
       "output": 0.0784,
       "cache_read": 0.03
      }
@@ -229699,7 +230537,7 @@
      "release_date": "2026-08-19",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 131072,
+     "max_output_tokens": 943718,
      "input_modalities": [
       "text",
       "image",
@@ -231413,9 +232251,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1294,
-      "output": 4.4,
-      "cache_read": 0.13
+      "input": 0.55,
+      "output": 2,
+      "cache_read": 0.3
      }
     },
     {
@@ -231467,9 +232305,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.02,
-      "output": 0.2,
-      "cache_read": 0.001
+      "input": 0.045,
+      "output": 0.25,
+      "cache_read": 0.0025
      }
     },
     {
@@ -233011,7 +233849,7 @@
     {
      "id": "inclusionai/ling-3.2-air",
      "name": "Ling 3.2 Air",
-     "release_date": "2026-11-25",
+     "release_date": "2026-11-24",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 32768,
@@ -233035,7 +233873,7 @@
      "name": "Ling 3.2 Flash",
      "release_date": "2026-11-05",
      "tool_call": true,
-     "context_window": 262144,
+     "context_window": 1048576,
      "max_output_tokens": 32768,
      "input_modalities": [
       "text",
@@ -235001,9 +235839,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.6,
-      "output": 2.4,
-      "cache_read": 0.12
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.06
      }
     },
     {
@@ -235070,7 +235908,7 @@
      "release_date": "2026-08-11",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 32768,
+     "max_output_tokens": 262144,
      "input_modalities": [
       "text"
      ],
@@ -235080,9 +235918,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.06,
-      "output": 0.16,
-      "cache_read": 0.03
+      "input": 0.025,
+      "output": 0.1,
+      "cache_read": 0.005
      }
     },
     {
@@ -237429,7 +238267,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -238327,7 +239165,7 @@
      "release_date": "2026-02-15",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 65536,
+     "max_output_tokens": 81920,
      "input_modalities": [
       "text",
       "image",
@@ -238339,9 +239177,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.5,
-      "output": 3.6,
-      "cache_read": 0.3
+      "input": 0.45,
+      "output": 3,
+      "cache_read": 0.22
      }
     },
     {
@@ -239930,9 +240768,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1,
-      "output": 4.05,
-      "cache_read": 0.17
+      "input": 1.25,
+      "output": 5.0625,
+      "cache_read": 0.2125
      }
     },
     {
@@ -240986,7 +241824,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -241049,7 +241887,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -241130,9 +241968,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.042,
-      "output": 0.184,
-      "cache_read": 0.041
+      "input": 0.105,
+      "output": 0.34,
+      "cache_read": 0.02
      }
     },
     {
@@ -241271,7 +242109,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -242048,7 +242886,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -244602,6 +245440,37 @@
       "input": 4,
       "output": 20,
       "cache_read": 0.2
+     }
+    },
+    {
+     "id": "google/gemini-4-hydrogen",
+     "name": "Gemini 4 Hydrogen",
+     "release_date": "2026-11-12",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075,
+      "cache_write": 0.08333
      }
     },
     {
@@ -247589,7 +248458,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -251559,7 +252428,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -258353,7 +259222,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -261478,7 +262347,7 @@
     {
      "id": "glm5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 96000,
      "max_output_tokens": 96000,
@@ -264684,7 +265553,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -264738,7 +265607,7 @@
     {
      "id": "glm-5.2@eu",
      "name": "GLM-5.2 (EU)",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -273216,10 +274085,10 @@
       "switch": false
      },
      "cost": {
-      "input": 5.15,
-      "output": 25.75,
-      "cache_read": 0.515,
-      "cache_write": 6.4375
+      "input": 8.755,
+      "output": 43.775,
+      "cache_read": 0.8755,
+      "cache_write": 10.94375
      }
     },
     {
@@ -273246,10 +274115,10 @@
       "switch": false
      },
      "cost": {
-      "input": 5.15,
-      "output": 25.75,
-      "cache_read": 0.12875,
-      "cache_write": 6.4375
+      "input": 8.24,
+      "output": 41.2,
+      "cache_read": 0.206,
+      "cache_write": 10.3
      }
     },
     {
@@ -273276,10 +274145,10 @@
       "switch": false
      },
      "cost": {
-      "input": 4.12,
-      "output": 20.6,
-      "cache_read": 0.103,
-      "cache_write": 5.15
+      "input": 7.004,
+      "output": 35.02,
+      "cache_read": 0.1751,
+      "cache_write": 8.755
      }
     },
     {
@@ -273300,10 +274169,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.6695,
-      "output": 3.3475,
-      "cache_read": 0.06695,
-      "cache_write": 0.836875
+      "input": 0.824,
+      "output": 4.12,
+      "cache_read": 0.0824,
+      "cache_write": 1.03
      }
     },
     {
@@ -273330,20 +274199,20 @@
       "switch": true
      },
      "cost": {
-      "input": 0.07725,
-      "output": 0.38625,
-      "cache_read": 0.007725,
-      "cache_write": 0.0965625,
+      "input": 0.0824,
+      "output": 0.412,
+      "cache_read": 0.00824,
+      "cache_write": 0.103,
       "tiers": [
        {
-        "input": 0.38625,
-        "output": 1.93125,
+        "input": 0.412,
+        "output": 2.06,
         "tier": {
          "type": "context",
          "size": 100000
         },
-        "cache_read": 0.038625,
-        "cache_write": 0.4828125
+        "cache_read": 0.0412,
+        "cache_write": 0.515
        }
       ]
      }
@@ -273372,10 +274241,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.3475,
-      "output": 16.7375,
-      "cache_read": 0.33475,
-      "cache_write": 4.184375
+      "input": 4.3775,
+      "output": 21.8875,
+      "cache_read": 0.43775,
+      "cache_write": 5.471875
      }
     },
     {
@@ -273402,10 +274271,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.3475,
-      "output": 16.7375,
-      "cache_read": 0.33475,
-      "cache_write": 4.184375
+      "input": 4.3775,
+      "output": 21.8875,
+      "cache_read": 0.43775,
+      "cache_write": 5.471875
      }
     },
     {
@@ -273432,10 +274301,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.8625,
-      "output": 19.3125,
-      "cache_read": 0.38625,
-      "cache_write": 4.828125
+      "input": 4.3775,
+      "output": 21.8875,
+      "cache_read": 0.43775,
+      "cache_write": 5.471875
      }
     },
     {
@@ -273462,10 +274331,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.678,
-      "output": 13.39,
-      "cache_read": 0.1339,
-      "cache_write": 3.3475
+      "input": 3.502,
+      "output": 17.51,
+      "cache_read": 0.1751,
+      "cache_write": 4.3775
      }
     },
     {
@@ -273491,10 +274360,10 @@
       "switch": false
      },
      "cost": {
-      "input": 1.545,
-      "output": 7.725,
-      "cache_read": 0.1545,
-      "cache_write": 1.93125
+      "input": 2.472,
+      "output": 12.36,
+      "cache_read": 0.2472,
+      "cache_write": 3.09
      }
     },
     {
@@ -273521,10 +274390,10 @@
       "switch": true
      },
      "cost": {
-      "input": 1.545,
-      "output": 7.725,
-      "cache_read": 0.1545,
-      "cache_write": 1.93125
+      "input": 1.648,
+      "output": 8.24,
+      "cache_read": 0.1648,
+      "cache_write": 2.06
      }
     },
     {
@@ -273551,10 +274420,10 @@
       "switch": false
      },
      "cost": {
-      "input": 1.03,
-      "output": 5.15,
-      "cache_read": 0.0515,
-      "cache_write": 1.2875
+      "input": 1.751,
+      "output": 8.755,
+      "cache_read": 0.08755,
+      "cache_write": 2.18875
      }
     },
     {
@@ -273698,9 +274567,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.927,
-      "output": 2.781,
-      "cache_read": 0.02781
+      "input": 0.9476,
+      "output": 2.8428,
+      "cache_read": 0.028428
      }
     },
     {
@@ -274134,7 +275003,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -274158,7 +275027,7 @@
     {
      "id": "glm-5.2-tee",
      "name": "GLM 5.2 TEE",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 65535,
@@ -275119,8 +275988,8 @@
       "switch": true
      },
      "cost": {
-      "input": 0.204352,
-      "output": 1.22364
+      "input": 0.2196784,
+      "output": 1.315413
      }
     },
     {
@@ -275295,7 +276164,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 256000,
      "max_output_tokens": 16384,
@@ -275777,7 +276646,7 @@
     {
      "id": "GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -276558,7 +277427,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -277818,7 +278687,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1049000,
      "max_output_tokens": 262000,
@@ -277896,7 +278765,7 @@
     {
      "id": "zai-org/GLM-5V-Turbo",
      "name": "zai-org/GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -278978,7 +279847,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1049000,
      "max_output_tokens": 262000,
@@ -281863,7 +282732,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 50000,
@@ -287726,7 +288595,7 @@
     {
      "id": "glm-5-2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -287770,7 +288639,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -288316,7 +289185,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -288664,6 +289533,32 @@
      }
     },
     {
+     "id": "deepseek-v4.1-flash-economy",
+     "name": "DeepSeek V4.1 Flash Economy",
+     "release_date": "2026-09-10",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.119661,
+      "output": 0.478644,
+      "cache_read": 0.002393
+     }
+    },
+    {
      "id": "deepseek/deepseek-flash",
      "name": "DeepSeek V4.1 Flash 1017",
      "release_date": "2026-10-17",
@@ -288717,7 +289612,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -289976,6 +290871,34 @@
      }
     },
     {
+     "id": "qwen/qwen4-35b-a3b",
+     "name": "Qwen4 35B-A3B",
+     "release_date": "2026-12-04",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.06,
+      "output": 0.36,
+      "cache_read": 0.003
+     }
+    },
+    {
      "id": "z-ai/glm-4.7",
      "name": "GLM-4.7",
      "release_date": "2025-12-22",
@@ -290021,7 +290944,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -290065,7 +290988,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -290142,7 +291065,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -290773,7 +291696,11 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
       "switch": true
      },
      "cost": {
@@ -291354,7 +292281,11 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "xhigh"
+      ],
       "switch": true
      },
      "cost": {
@@ -291375,7 +292306,11 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "xhigh"
+      ],
       "switch": true
      },
      "cost": {
@@ -291396,7 +292331,11 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "high",
+       "xhigh"
+      ],
       "switch": true
      },
      "cost": {
@@ -291417,7 +292356,11 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "high",
+       "xhigh"
+      ],
       "switch": true
      },
      "cost": {
@@ -291468,13 +292411,14 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "none",
        "low",
        "medium",
        "high",
        "xhigh",
        "max"
       ],
-      "switch": true
+      "switch": false
      },
      "cost": {
       "input": 0.15,
@@ -291496,13 +292440,14 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "none",
        "low",
        "medium",
        "high",
        "xhigh",
        "max"
       ],
-      "switch": true
+      "switch": false
      },
      "cost": {
       "input": 0.15,
@@ -291524,13 +292469,14 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "none",
        "low",
        "medium",
        "high",
        "xhigh",
        "max"
       ],
-      "switch": true
+      "switch": false
      },
      "cost": {
       "input": 0.3,
@@ -291552,13 +292498,14 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "none",
        "low",
        "medium",
        "high",
        "xhigh",
        "max"
       ],
-      "switch": true
+      "switch": false
      },
      "cost": {
       "input": 0.3,
@@ -291718,8 +292665,12 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": true
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
      },
      "cost": {
       "input": 0.6,
@@ -291739,8 +292690,12 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": true
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
      },
      "cost": {
       "input": 3.78,
@@ -292290,7 +293245,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high",
@@ -292298,12 +293253,12 @@
       ],
       "switch": true
      },
+     "disputed": true,
      "cost": {
       "input": 1.32,
       "output": 3.96,
       "cache_read": 0.13
-     },
-     "disputed": true
+     }
     },
     {
      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
@@ -292802,7 +293757,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -293206,7 +294161,7 @@
       "image",
       "audio"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -293219,12 +294174,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 1,
       "output": 4.05,
       "cache_read": 0.17
-     },
-     "disputed": true
+     }
     },
     {
      "id": "thinkingmachines/Inkling-2-Small",
@@ -293301,7 +294256,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048575,
      "max_output_tokens": 164000,
@@ -293343,9 +294298,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.4,
-      "output": 4.4,
-      "cache_read": 0.26
+      "input": 1.26,
+      "output": 3.96,
+      "cache_read": 0.234
      },
      "disputed": true
     },
@@ -293628,7 +294583,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -294621,7 +295576,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -296556,7 +297511,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -297223,7 +298178,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -298283,7 +299238,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -303753,7 +304708,7 @@
     {
      "id": "z-ai-glm-5-turbo",
      "name": "GLM 5 Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 32768,
@@ -303779,7 +304734,7 @@
     {
      "id": "z-ai-glm-5v-turbo",
      "name": "GLM 5V Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 32768,
@@ -303920,7 +304875,7 @@
     {
      "id": "zai-org-glm-5-2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -312688,7 +313643,7 @@
     {
      "id": "tencent/hy-mt2-lite",
      "name": "Tencent Hy-MT2-Lite",
-     "release_date": "2026-06-12",
+     "release_date": "2026-05-21",
      "tool_call": false,
      "context_window": 8000,
      "max_output_tokens": 4000,
@@ -312704,7 +313659,7 @@
     {
      "id": "tencent/hy-mt2-plus",
      "name": "Tencent Hy-MT2-Plus",
-     "release_date": "2026-06-12",
+     "release_date": "2026-05-21",
      "tool_call": false,
      "context_window": 8000,
      "max_output_tokens": 4000,
@@ -313444,7 +314399,7 @@
     {
      "id": "zai/glm-5-turbo",
      "name": "GLM 5 Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202800,
      "max_output_tokens": 131072,
@@ -313496,7 +314451,7 @@
     {
      "id": "zai/glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -313521,7 +314476,7 @@
     {
      "id": "zai/glm-5.2-fast",
      "name": "GLM 5.2 Fast",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -313714,7 +314669,7 @@
     {
      "id": "zai/glm-5v-turbo",
      "name": "GLM 5V Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 128000,
@@ -316693,7 +317648,7 @@
     {
      "id": "GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -317952,7 +318907,7 @@
     {
      "id": "zai-org/GLM-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 1048576,
@@ -318280,7 +319235,7 @@
     {
      "id": "GLM-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -320870,7 +321825,7 @@
     {
      "id": "glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -320914,7 +321869,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -321081,7 +322036,7 @@
     {
      "id": "glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 200000,
      "max_output_tokens": 128000,
@@ -321151,7 +322106,7 @@
     {
      "id": "glm-5-turbo",
      "name": "GLM-5-Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
@@ -321173,7 +322128,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -321198,7 +322153,7 @@
     {
      "id": "glm-5.2-highspeed",
      "name": "GLM-5.2 Highspeed",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -321505,7 +322460,7 @@
     {
      "id": "zenifra/glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 131072,
@@ -325341,7 +326296,7 @@
     {
      "id": "z-ai/glm-5-turbo",
      "name": "GLM 5 Turbo",
-     "release_date": "2026-03-16",
+     "release_date": "2026-03-15",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 128000,
@@ -325405,7 +326360,7 @@
     {
      "id": "z-ai/glm-5.2",
      "name": "GLM 5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -325522,7 +326477,7 @@
     {
      "id": "z-ai/glm-5v-turbo",
      "name": "GLM 5V Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 128000,
@@ -326155,7 +327110,7 @@
     {
      "id": "glm-5.2",
      "name": "GLM-5.2",
-     "release_date": "2026-06-13",
+     "release_date": "2026-06-16",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -326322,7 +327277,7 @@
     {
      "id": "glm-5v-turbo",
      "name": "GLM-5V-Turbo",
-     "release_date": "2026-04-01",
+     "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 202752,
      "max_output_tokens": 131072,
