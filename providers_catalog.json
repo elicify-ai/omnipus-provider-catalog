@@ -1,32 +1,32 @@
 {
  "schema_version": "2.0.0",
- "version": "v2026.12.11",
- "updated_at": "2026-12-11T22:39:04.868Z",
- "generated_at": "2026-12-11T22:39:04.868Z",
- "source": "models.dev@73051d237d97f5e29aab9baa5356bbd86a6bb8b8 litellm@e3d23d8baefe87adfa165742812fe21aacde1ba9 overrides@e3bf69058453d996e92176f3bd769320ca823d75",
+ "version": "v2026.12.12",
+ "updated_at": "2026-12-12T21:14:26.053Z",
+ "generated_at": "2026-12-12T21:14:26.053Z",
+ "source": "models.dev@47bca0693e957d595bd28feae9bf70edc19d1896 litellm@343ab6a568a4d18fea10dcbc9dceedcc00d31f91 overrides@9f42c0a7ee6871d43cf9e62b0f4f8e4dd3421030",
  "sources": {
   "models_dev": {
    "name": "models.dev",
    "url": "https://models.dev/api.json",
    "license": "MIT",
-   "fetched_at": "2026-12-11T22:39:04.868Z",
-   "commit": "73051d237d97f5e29aab9baa5356bbd86a6bb8b8",
-   "etag": "W/\"45420c4716b2b6b63620f81cfc649c1a\"",
-   "sha256": "45420c4716b2b6b63620f81cfc649c1a99498b70cd3b3f86f946b393d26419c4",
-   "bytes": 6927255
+   "fetched_at": "2026-12-12T21:14:26.053Z",
+   "commit": "47bca0693e957d595bd28feae9bf70edc19d1896",
+   "etag": "W/\"fc101841aeec6f0e2625941fe0ffe655\"",
+   "sha256": "fc101841aeec6f0e2625941fe0ffe655094bd5165d7641dea77c792169cdeea5",
+   "bytes": 6948779
   },
   "litellm": {
    "name": "litellm",
    "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
    "license": "MIT",
-   "fetched_at": "2026-12-11T22:39:04.868Z",
-   "commit": "e3d23d8baefe87adfa165742812fe21aacde1ba9",
-   "etag": "W/\"3d5e0d95c3842562fa2da9606726cfab95d7e9c6e77e27aadb3490eb4db08d93\"",
-   "sha256": "4b0b40fec9538f016cb0c40c4bafe99f85d48085faa9ed3603b5f3e09dd553c0",
-   "bytes": 5590068
+   "fetched_at": "2026-12-12T21:14:26.053Z",
+   "commit": "343ab6a568a4d18fea10dcbc9dceedcc00d31f91",
+   "etag": "W/\"8de9ed8fa7b5377a63874f898874a4782a6a2a53be62b37d13a1764c28e90e29\"",
+   "sha256": "2f9ea8b298344c6878e44f5c3c9bceaaaeb75762986e44d5957002015864be63",
+   "bytes": 5604260
   },
-  "overrides_commit": "e3bf69058453d996e92176f3bd769320ca823d75",
-  "previous_version": "v2026.12.10"
+  "overrides_commit": "9f42c0a7ee6871d43cf9e62b0f4f8e4dd3421030",
+  "previous_version": "v2026.12.11"
  },
  "default_resize_limits": {
   "long_edge_px": 7680,
@@ -16216,7 +16216,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -16353,7 +16353,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -16380,7 +16380,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -16407,7 +16407,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high"
@@ -18098,6 +18098,122 @@
    },
    "models": [
     {
+     "id": "alibaba/qwen3.8-flash",
+     "name": "Qwen3.8 Flash",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "xhigh"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.15,
+      "output": 0.47,
+      "cache_read": 0.016,
+      "cache_write": 0.2
+     }
+    },
+    {
+     "id": "alibaba/qwen3.8-max",
+     "name": "Qwen3.8 Max",
+     "release_date": "2026-08-03",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "xhigh"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 2,
+      "output": 6,
+      "cache_read": 0.25,
+      "cache_write": 2.5
+     }
+    },
+    {
+     "id": "alibaba/qwen4-35b-a3b",
+     "name": "Qwen4 35B-A3B",
+     "release_date": "2026-12-04",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.06,
+      "output": 0.36,
+      "cache_read": 0.003,
+      "cache_write": 0.075
+     }
+    },
+    {
+     "id": "alibaba/qwen4-max",
+     "name": "Qwen4 Max",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.5,
+      "output": 4.5,
+      "cache_read": 0.075,
+      "cache_write": 1.875
+     }
+    },
+    {
      "id": "anthropic/claude-fable-5-1",
      "name": "Claude Fable 5.1",
      "release_date": "2026-09-01",
@@ -18227,6 +18343,59 @@
       "output": 10,
       "cache_read": 0.1,
       "cache_write": 2.5
+     }
+    },
+    {
+     "id": "deepseek/deepseek-flash",
+     "name": "DeepSeek V4.1 Flash",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 393216,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.15,
+      "output": 0.6,
+      "reasoning": 0.6,
+      "cache_read": 0.003
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4-pro",
+     "name": "DeepSeek V4 Pro",
+     "release_date": "2026-08-13",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 393216,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.66,
+      "output": 1.98,
+      "reasoning": 1.98,
+      "cache_read": 0.022
      }
     },
     {
@@ -28050,6 +28219,57 @@
      ]
     },
     {
+     "id": "openai.gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8.8,
+      "output": 44,
+      "cache_read": 0.44,
+      "cache_write": 11,
+      "context_over_200k": {
+       "input": 17.6,
+       "output": 66,
+       "cache_read": 0.88,
+       "cache_write": 22
+      },
+      "tiers": [
+       {
+        "input": 17.6,
+        "output": 66,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.88,
+        "cache_write": 22
+       }
+      ]
+     },
+     "inference_profiles": [
+      "us",
+      "global"
+     ]
+    },
+    {
      "id": "openai.gpt-oss-120b",
      "name": "gpt-oss-120b",
      "release_date": "2025-08-05",
@@ -29175,6 +29395,31 @@
        "low",
        "high",
        "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0
+     }
+    },
+    {
+     "id": "Hy4-flash",
+     "name": "Hy4 flash",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 1048320,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "high"
       ],
       "switch": false
      },
@@ -38149,7 +38394,8 @@
       "input": 3,
       "output": 15,
       "cache_read": 0.3
-     }
+     },
+     "disputed": true
     },
     {
      "id": "moonshotai/Kimi-K3.1-Pro",
@@ -38178,7 +38424,8 @@
       "input": 2,
       "output": 10,
       "cache_read": 0.2
-     }
+     },
+     "disputed": true
     },
     {
      "id": "nvidia/Nemotron-120B-A12B",
@@ -38382,7 +38629,8 @@
       "input": 1.4,
       "output": 4.4,
       "cache_read": 0.14
-     }
+     },
+     "disputed": true
     },
     {
      "id": "zai-org/GLM-5.2-Fast",
@@ -38435,7 +38683,8 @@
       "input": 1.4,
       "output": 4.4,
       "cache_read": 0.14
-     }
+     },
+     "disputed": true
     },
     {
      "id": "zai-org/GLM-5.3-Fast",
@@ -38461,7 +38710,8 @@
       "input": 2.1,
       "output": 6.6,
       "cache_read": 0.21
-     }
+     },
+     "disputed": true
     },
     {
      "id": "zai-org/GLM-5.3-Flash",
@@ -38515,7 +38765,8 @@
       "input": 1.4,
       "output": 4.4,
       "cache_read": 0.18
-     }
+     },
+     "disputed": true
     }
    ]
   },
@@ -46637,6 +46888,55 @@
      }
     },
     {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "openai/o1",
      "name": "o1",
      "release_date": "2024-12-05",
@@ -50706,6 +51006,55 @@
      }
     },
     {
+     "id": "tencent/hy4",
+     "name": "Hy4",
+     "release_date": "2026-11-04",
+     "tool_call": true,
+     "context_window": 1024000,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.834,
+      "output": 2.501,
+      "cache_read": 0.042
+     }
+    },
+    {
+     "id": "tencent/hy4-flash",
+     "name": "Hy4 flash",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 1024000,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.07,
+      "output": 0.281,
+      "cache_read": 0.003
+     }
+    },
+    {
      "id": "tencent/hy4-preview",
      "name": "Hy4 preview",
      "release_date": "2026-08-28",
@@ -53466,6 +53815,54 @@
         },
         "cache_read": 0.2,
         "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
        }
       ]
      }
@@ -63769,6 +64166,34 @@
      }
     },
     {
+     "id": "databricks-deepseek-v4-1-flash-1017-fast",
+     "name": "DeepSeek V4.1 Flash 1017 Fast",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.6,
+      "output": 2.4,
+      "cache_read": 0.014
+     }
+    },
+    {
      "id": "databricks-gemini-2-5-flash",
      "name": "Gemini 2.5 Flash",
      "release_date": "2025-06-17",
@@ -64221,6 +64646,32 @@
      }
     },
     {
+     "id": "databricks-glm-5-4",
+     "name": "GLM-5.4",
+     "release_date": "2026-11-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26
+     }
+    },
+    {
      "id": "databricks-gpt-5",
      "name": "GPT-5",
      "release_date": "2025-08-07",
@@ -64231,7 +64682,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -64658,7 +65109,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -64685,7 +65136,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -65135,6 +65586,33 @@
       "input": 2,
       "output": 10,
       "cache_read": 0.2
+     }
+    },
+    {
+     "id": "databricks-kimi-k3-1-pro-fast",
+     "name": "Kimi K3.1 Pro Fast",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.4
      }
     },
     {
@@ -66056,7 +66534,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -67371,7 +67849,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.04,
       "output": 0.05
@@ -67387,12 +67865,12 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
+     "disputed": true,
      "cost": {
       "input": 0.85,
       "output": 0.85
-     },
-     "disputed": true
+     }
     },
     {
      "id": "stepfun-ai/Step-3.7-Flash",
@@ -70489,6 +70967,50 @@
          "size": 272000
         },
         "cache_read": 0.2
+       }
+      ]
+     }
+    },
+    {
+     "id": "openai-gpt-6.3-astra",
+     "name": "OpenAI GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8
        }
       ]
      }
@@ -79532,7 +80054,7 @@
      "name": "GPT-5 Pro",
      "release_date": "2025-10-06",
      "tool_call": true,
-     "context_window": 400000,
+     "context_window": 272000,
      "max_output_tokens": 272000,
      "input_modalities": [
       "text",
@@ -80321,6 +80843,53 @@
      }
     },
     {
+     "id": "gpt-6-luna-healthcare",
+     "name": "GPT-6 Luna Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": false,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125,
+      "context_over_200k": {
+       "input": 0.2,
+       "output": 0.75,
+       "cache_read": 0.02,
+       "cache_write": 0.25
+      },
+      "tiers": [
+       {
+        "input": 0.2,
+        "output": 0.75,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.02,
+        "cache_write": 0.25
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-6-sol",
      "name": "GPT-6 Sol",
      "release_date": "2026-09-22",
@@ -80473,6 +81042,53 @@
       "text",
       "image",
       "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25,
+      "context_over_200k": {
+       "input": 2,
+       "output": 7.5,
+       "cache_read": 0.1,
+       "cache_write": 2.5
+      },
+      "tiers": [
+       {
+        "input": 2,
+        "output": 7.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.1,
+        "cache_write": 2.5
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.1-terra-healthcare",
+     "name": "GPT-6.1 Terra Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": false,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
      ],
      "status": "active",
      "reasoning": {
@@ -80699,6 +81315,101 @@
         },
         "cache_read": 0.2,
         "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
+     "id": "gpt-6.3-astra-healthcare",
+     "name": "GPT-6.3 Astra Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": false,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
        }
       ]
      }
@@ -82064,10 +82775,10 @@
     {
      "id": "magistral-medium-latest",
      "name": "Magistral Medium (latest)",
-     "release_date": "2025-03-17",
+     "release_date": "2026-04-28",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 262144,
      "input_modalities": [
       "text",
       "image"
@@ -82702,7 +83413,7 @@
     {
      "id": "mistral-large-latest",
      "name": "Mistral Large (latest)",
-     "release_date": "2024-11-01",
+     "release_date": "2026-10-05",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 262144,
@@ -82712,6 +83423,14 @@
       "pdf"
      ],
      "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
      "cost": {
       "input": 0.7,
       "output": 2.1,
@@ -84462,7 +85181,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -84514,7 +85233,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -109207,9 +109926,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.8,
-      "output": 2.5,
-      "cache_read": 0.03
+      "input": 0.78,
+      "output": 2.34,
+      "cache_read": 0.025038
      }
     },
     {
@@ -109483,9 +110202,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.62375,
-      "output": 1.5016,
-      "cache_read": 0.22
+      "input": 0.89,
+      "output": 1.5069,
+      "cache_read": 0.2
      }
     },
     {
@@ -109563,9 +110282,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.026,
-      "output": 0.26,
-      "cache_read": 0.0013
+      "input": 0.08,
+      "output": 0.1,
+      "cache_read": 0.006
      }
     },
     {
@@ -109669,9 +110388,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.06164,
-      "output": 0.2668,
-      "cache_read": 0.03588
+      "input": 0.0675,
+      "output": 0.2025,
+      "cache_read": 0.03375
      }
     },
     {
@@ -110232,9 +110951,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.12,
-      "cache_read": 0.04
+      "input": 0.12,
+      "output": 0.5,
+      "cache_read": 0.03
      }
     },
     {
@@ -111879,7 +112598,7 @@
      "cost": {
       "input": 0.3,
       "output": 0.27,
-      "cache_read": 0.02
+      "cache_read": 0.04
      }
     },
     {
@@ -123526,6 +124245,37 @@
      }
     },
     {
+     "id": "gpt-6-3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 7.78,
+      "output": 38.89,
+      "cache_read": 0.3889,
+      "cache_write": 7.78
+     }
+    },
+    {
      "id": "gpt-6-astra",
      "name": "GPT-6 Astra",
      "release_date": "2026-09-04",
@@ -125565,6 +126315,7 @@
      "input_modalities": [
       "text",
       "image",
+      "audio",
       "pdf"
      ],
      "status": "active",
@@ -127734,9 +128485,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.61361,
-      "output": 1.5016,
-      "cache_read": 0.22
+      "input": 0.89,
+      "output": 1.5069,
+      "cache_read": 0.2
      }
     },
     {
@@ -127771,7 +128522,7 @@
      "release_date": "2026-09-10",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 384000,
+     "max_output_tokens": 393216,
      "input_modalities": [
       "text",
       "image"
@@ -127787,9 +128538,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.48,
-      "cache_read": 0.018
+      "input": 0.14,
+      "output": 0.42,
+      "cache_read": 0.0042
      }
     },
     {
@@ -127798,7 +128549,7 @@
      "release_date": "2026-10-17",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 384000,
+     "max_output_tokens": 393216,
      "input_modalities": [
       "text",
       "image"
@@ -130268,8 +131019,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.144,
-      "output": 0.144
+      "input": 0.18,
+      "output": 0.18
      }
     },
     {
@@ -130930,9 +131681,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.12,
-      "cache_read": 0.04
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.015
      }
     },
     {
@@ -132212,7 +132963,7 @@
      "name": "Nemotron 3.5 Lightning 30B A3B",
      "release_date": "2026-08-11",
      "tool_call": true,
-     "context_window": 262144,
+     "context_window": 1048576,
      "max_output_tokens": 262144,
      "input_modalities": [
       "text"
@@ -134540,6 +135291,68 @@
      }
     },
     {
+     "id": "openai/gpt-6.3-astra",
+     "name": "OpenAI: GPT-6.3 Astra (new)",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
+     }
+    },
+    {
+     "id": "openai/gpt-6.3-astra-fast",
+     "name": "OpenAI: GPT-6.3 Astra (Fast) ($$$$)",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 16,
+      "output": 80,
+      "reasoning": 0,
+      "cache_read": 0.8,
+      "cache_write": 20
+     }
+    },
+    {
      "id": "openai/gpt-audio",
      "name": "GPT-Audio",
      "release_date": "2025-08-28",
@@ -135082,8 +135895,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.25,
-      "output": 1,
+      "input": 0.07,
+      "output": 0.5,
       "reasoning": 0,
       "cache_read": 0.03
      }
@@ -136112,9 +136925,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.041,
-      "output": 0.06,
-      "cache_read": 0.037
+      "input": 0.039,
+      "output": 0.058,
+      "cache_read": 0.035
      }
     },
     {
@@ -138013,8 +138826,8 @@
      "name": "Inkling",
      "release_date": "2026-07-15",
      "tool_call": true,
-     "context_window": 524288,
-     "max_output_tokens": 524288,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
      "input_modalities": [
       "text",
       "image",
@@ -146405,6 +147218,37 @@
      }
     },
     {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
+     }
+    },
+    {
      "id": "gpt-oss-120b",
      "name": "GPT OSS 120B",
      "release_date": "2025-08-05",
@@ -148245,7 +149089,7 @@
     {
      "id": "mistral-large-latest",
      "name": "Mistral Large (latest)",
-     "release_date": "2024-11-01",
+     "release_date": "2026-10-05",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -148254,6 +149098,14 @@
       "image"
      ],
      "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
      "cost": {
       "input": 0.7,
       "output": 2.1
@@ -156311,9 +157163,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.285,
-      "output": 1.14,
-      "cache_read": 0.0057
+      "input": 0.1425,
+      "output": 0.57,
+      "cache_read": 0.00285
      }
     },
     {
@@ -156341,9 +157193,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.285,
-      "output": 1.14,
-      "cache_read": 0.0057
+      "input": 0.1425,
+      "output": 0.57,
+      "cache_read": 0.00285
      }
     },
     {
@@ -160548,6 +161400,34 @@
      }
     },
     {
+     "id": "mistral/glm-5.4",
+     "name": "GLM-5.4 (Mistral AI)",
+     "release_date": "2026-11-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.14
+     }
+    },
+    {
      "id": "mistral/ministral-14b-2512",
      "name": "Ministral 14B (Mistral AI)",
      "release_date": "2025-12-02",
@@ -160636,7 +161516,7 @@
     {
      "id": "mistral/mistral-large-latest",
      "name": "Mistral Large Latest (Mistral AI)",
-     "release_date": "2024-11-01",
+     "release_date": "2026-10-05",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 128000,
@@ -163756,6 +164636,37 @@
       "output": 10,
       "cache_read": 0.1,
       "cache_write": 2.5
+     }
+    },
+    {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra (OpenAI)",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
      }
     },
     {
@@ -174019,12 +174930,14 @@
     {
      "id": "mistral/magistral-medium-latest",
      "name": "Magistral Medium (latest)",
-     "release_date": "2025-03-17",
+     "release_date": "2026-04-28",
      "tool_call": true,
-     "context_window": 128000,
-     "max_output_tokens": 16384,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
      "input_modalities": [
-      "text"
+      "text",
+      "image",
+      "pdf"
      ],
      "status": "active",
      "reasoning": {
@@ -174069,15 +174982,19 @@
     {
      "id": "mistral/mistral-large-latest",
      "name": "Mistral Large (latest)",
-     "release_date": "2024-11-01",
+     "release_date": "2026-10-05",
      "tool_call": true,
-     "context_window": 262144,
+     "context_window": 1048576,
      "max_output_tokens": 262144,
      "input_modalities": [
       "text",
       "image"
      ],
      "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
      "cost": {
       "input": 0.5,
       "output": 1.5
@@ -175440,6 +176357,54 @@
         },
         "cache_read": 0.2,
         "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
        }
       ]
      }
@@ -178988,7 +179953,7 @@
     {
      "id": "magistral-medium-latest",
      "name": "Magistral Medium (latest)",
-     "release_date": "2025-03-17",
+     "release_date": "2026-04-28",
      "tool_call": true,
      "context_window": 262144,
      "max_output_tokens": 262144,
@@ -189998,9 +190963,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.07,
-      "output": 0.24,
-      "cache_read": 0.046
+      "input": 0.0675,
+      "output": 0.2025,
+      "cache_read": 0.03375
      }
     },
     {
@@ -190869,7 +191834,7 @@
      "name": "Ling 3.2 Flash",
      "release_date": "2026-11-05",
      "tool_call": true,
-     "context_window": 1048576,
+     "context_window": 262144,
      "max_output_tokens": 262144,
      "input_modalities": [
       "text",
@@ -192227,7 +193192,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -192668,7 +193633,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 2.006,
       "output": 6.001,
@@ -192724,7 +193689,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.44,
       "output": 2.2,
@@ -192837,7 +193802,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.1989,
       "output": 0.595,
@@ -192952,7 +193917,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 2,
       "output": 6,
@@ -192987,7 +193952,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -193009,7 +193974,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -193570,7 +194535,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "medium",
@@ -194129,7 +195094,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -194197,7 +195162,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -194224,7 +195189,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high"
@@ -195182,6 +196147,36 @@
      }
     },
     {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT 6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 922000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
+     }
+    },
+    {
      "id": "openai/gpt-astra-latest",
      "name": "GPT Astra Latest",
      "release_date": "2026-09-11",
@@ -195503,7 +196498,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -196857,7 +197852,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.3,
       "output": 0.5,
@@ -205254,7 +206249,23 @@
      "cost": {
       "input": 8,
       "output": 40,
-      "cache_read": 0.4
+      "cache_read": 0.4,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8
+       }
+      ]
      }
     },
     {
@@ -205283,6 +206294,50 @@
       "input": 2,
       "output": 10,
       "cache_read": 0.1
+     }
+    },
+    {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8
+       }
+      ]
      }
     },
     {
@@ -214713,6 +215768,31 @@
       "output": 9,
       "cache_read": 0.45
      }
+    },
+    {
+     "id": "oathbreaker-qwen4-35b-a3b",
+     "name": "Oathbreaker Qwen4 35B-A3B Abliterated",
+     "release_date": "2026-12-05",
+     "tool_call": true,
+     "context_window": 65536,
+     "max_output_tokens": 24576,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.16,
+      "output": 0.48,
+      "cache_read": 0.02
+     }
     }
    ]
   },
@@ -214790,10 +215870,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.34,
-      "output": 11.7,
-      "cache_read": 0.117,
-      "cache_write": 2.925
+      "input": 2.6,
+      "output": 13,
+      "cache_read": 0.13,
+      "cache_write": 3.25
      }
     },
     {
@@ -214916,7 +215996,7 @@
      "cost": {
       "input": 0.1755,
       "output": 0.702,
-      "cache_read": 0.052
+      "cache_read": 0.039
      }
     },
     {
@@ -215114,8 +216194,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.0975,
-      "output": 0.325
+      "input": 0.07605,
+      "output": 0.3055
      }
     }
    ]
@@ -217498,7 +218578,7 @@
      },
      "cost": {
       "input": 2,
-      "output": 11,
+      "output": 10,
       "cache_read": 0.2
      }
     },
@@ -218483,6 +219563,54 @@
         },
         "cache_read": 0.17,
         "cache_write": 4.25
+       }
+      ]
+     }
+    },
+    {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8.4,
+      "output": 42,
+      "cache_read": 0.42,
+      "cache_write": 10.5,
+      "context_over_200k": {
+       "input": 16.8,
+       "output": 63,
+       "cache_read": 0.84,
+       "cache_write": 21
+      },
+      "tiers": [
+       {
+        "input": 16.8,
+        "output": 63,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.84,
+        "cache_write": 21
        }
       ]
      }
@@ -220867,7 +221995,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -220877,12 +222005,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 1.25,
       "output": 10,
       "cache_read": 0.125
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5-mini",
@@ -220895,7 +222023,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -220905,12 +222033,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 0.25,
       "output": 2,
       "cache_read": 0.025
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5-nano",
@@ -220923,7 +222051,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -220933,12 +222061,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 0.05,
       "output": 0.4,
       "cache_read": 0.005
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5-pro",
@@ -220951,18 +222079,18 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high"
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 15,
       "output": 120
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5.1",
@@ -221708,6 +222836,55 @@
      "disputed": true
     },
     {
+     "id": "gpt-6-luna-healthcare",
+     "name": "GPT-6 Luna Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125,
+      "context_over_200k": {
+       "input": 0.2,
+       "output": 0.75,
+       "cache_read": 0.02,
+       "cache_write": 0.25
+      },
+      "tiers": [
+       {
+        "input": 0.2,
+        "output": 0.75,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.02,
+        "cache_write": 0.25
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-6-sol",
      "name": "GPT-6 Sol",
      "release_date": "2026-09-22",
@@ -221901,6 +223078,55 @@
       ]
      },
      "disputed": true
+    },
+    {
+     "id": "gpt-6.1-terra-healthcare",
+     "name": "GPT-6.1 Terra Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25,
+      "context_over_200k": {
+       "input": 2,
+       "output": 7.5,
+       "cache_read": 0.1,
+       "cache_write": 2.5
+      },
+      "tiers": [
+       {
+        "input": 2,
+        "output": 7.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.1,
+        "cache_write": 2.5
+       }
+      ]
+     }
     },
     {
      "id": "gpt-6.2-astra",
@@ -222149,6 +223375,55 @@
      "disputed": true
     },
     {
+     "id": "gpt-6.3-astra-healthcare",
+     "name": "GPT-6.3 Astra Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-daybreak-blue-latest",
      "name": "Daybreak Blue",
      "release_date": "2026-08-07",
@@ -222323,7 +223598,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -222374,7 +223649,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -222383,11 +223658,11 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 20,
       "output": 80
-     },
-     "disputed": true
+     }
     },
     {
      "id": "o4-mini",
@@ -222701,7 +223976,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -222711,12 +223986,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 1.25,
       "output": 10,
       "cache_read": 0.125
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5-mini",
@@ -222729,7 +224004,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -222739,12 +224014,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 0.25,
       "output": 2,
       "cache_read": 0.025
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5-nano",
@@ -222757,7 +224032,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -222767,12 +224042,12 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 0.05,
       "output": 0.4,
       "cache_read": 0.005
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5-pro",
@@ -222785,18 +224060,18 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high"
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 15,
       "output": 120
-     },
-     "disputed": true
+     }
     },
     {
      "id": "gpt-5.1",
@@ -223542,6 +224817,55 @@
      "disputed": true
     },
     {
+     "id": "gpt-6-luna-healthcare",
+     "name": "GPT-6 Luna Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.1,
+      "output": 0.5,
+      "cache_read": 0.01,
+      "cache_write": 0.125,
+      "context_over_200k": {
+       "input": 0.2,
+       "output": 0.75,
+       "cache_read": 0.02,
+       "cache_write": 0.25
+      },
+      "tiers": [
+       {
+        "input": 0.2,
+        "output": 0.75,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.02,
+        "cache_write": 0.25
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-6-sol",
      "name": "GPT-6 Sol",
      "release_date": "2026-09-22",
@@ -223735,6 +225059,55 @@
       ]
      },
      "disputed": true
+    },
+    {
+     "id": "gpt-6.1-terra-healthcare",
+     "name": "GPT-6.1 Terra Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 5,
+      "cache_read": 0.05,
+      "cache_write": 1.25,
+      "context_over_200k": {
+       "input": 2,
+       "output": 7.5,
+       "cache_read": 0.1,
+       "cache_write": 2.5
+      },
+      "tiers": [
+       {
+        "input": 2,
+        "output": 7.5,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.1,
+        "cache_write": 2.5
+       }
+      ]
+     }
     },
     {
      "id": "gpt-6.2-astra",
@@ -223983,6 +225356,55 @@
      "disputed": true
     },
     {
+     "id": "gpt-6.3-astra-healthcare",
+     "name": "GPT-6.3 Astra Healthcare",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-daybreak-blue-latest",
      "name": "Daybreak Blue",
      "release_date": "2026-08-07",
@@ -224157,7 +225579,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -224208,7 +225630,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -224217,11 +225639,11 @@
       ],
       "switch": false
      },
+     "disputed": true,
      "cost": {
       "input": 20,
       "output": 80
-     },
-     "disputed": true
+     }
     },
     {
      "id": "o4-mini",
@@ -231063,6 +232485,7 @@
      "input_modalities": [
       "text",
       "image",
+      "audio",
       "pdf"
      ],
      "status": "active",
@@ -231626,9 +233049,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.765,
-      "output": 2.385,
-      "cache_read": 0.025628
+      "input": 0.6375,
+      "output": 1.9875,
+      "cache_read": 0.021356
      }
     },
     {
@@ -233105,8 +234528,7 @@
       "input": 0.89,
       "output": 1.5,
       "cache_read": 0.2
-     },
-     "disputed": true
+     }
     },
     {
      "id": "deepseek/deepseek-v4-pro-0813",
@@ -233140,7 +234562,7 @@
      "release_date": "2026-09-10",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 384000,
+     "max_output_tokens": 393216,
      "input_modalities": [
       "text",
       "image"
@@ -233156,9 +234578,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.05,
-      "output": 0.48,
-      "cache_read": 0.018
+      "input": 0.14,
+      "output": 0.42,
+      "cache_read": 0.0042
      }
     },
     {
@@ -233167,7 +234589,7 @@
      "release_date": "2026-10-17",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 384000,
+     "max_output_tokens": 393216,
      "input_modalities": [
       "text",
       "image"
@@ -233183,9 +234605,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.045,
-      "output": 0.25,
-      "cache_read": 0.0025
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.003
      }
     },
     {
@@ -234258,9 +235680,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.09,
-      "output": 0.27,
-      "cache_read": 0.045
+      "input": 0.0675,
+      "output": 0.2025,
+      "cache_read": 0.03375
      }
     },
     {
@@ -236333,9 +237755,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.192,
-      "output": 15.9,
-      "cache_read": 0.182
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.15
      }
     },
     {
@@ -236796,9 +238218,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.025,
-      "output": 0.1,
-      "cache_read": 0.005
+      "input": 0.05,
+      "output": 0.16,
+      "cache_read": 0.01
      }
     },
     {
@@ -238774,6 +240196,55 @@
      }
     },
     {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "openai/gpt-audio",
      "name": "GPT-Audio",
      "release_date": "2025-08-28",
@@ -240478,7 +241949,7 @@
      "release_date": "2026-08-14",
      "tool_call": true,
      "context_window": 1024000,
-     "max_output_tokens": 65536,
+     "max_output_tokens": 131072,
      "input_modalities": [
       "text",
       "image",
@@ -240495,9 +241966,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.04,
-      "output": 1.35,
-      "cache_read": 0.018
+      "input": 0.06,
+      "output": 1.96,
+      "cache_read": 0.059
      }
     },
     {
@@ -240560,10 +242031,10 @@
       "switch": true
      },
      "cost": {
-      "input": 0.113,
-      "output": 0.382,
-      "cache_read": 0.014,
-      "cache_write": 0.177
+      "input": 0.15,
+      "output": 0.47,
+      "cache_read": 0.016,
+      "cache_write": 0.2
      }
     },
     {
@@ -240606,7 +242077,8 @@
      "cost": {
       "input": 2,
       "output": 6,
-      "cache_read": 0.25
+      "cache_read": 0.25,
+      "cache_write": 2.5
      }
     },
     {
@@ -241626,7 +243098,7 @@
      "release_date": "2026-07-15",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 524288,
+     "max_output_tokens": 262144,
      "input_modalities": [
       "text",
       "image",
@@ -241645,9 +243117,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.25,
-      "output": 5.0625,
-      "cache_read": 0.2125
+      "input": 1.2,
+      "output": 5,
+      "cache_read": 0.27
      }
     },
     {
@@ -241731,8 +243203,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.5,
+      "input": 0.3,
+      "output": 1,
       "cache_read": 0.03
      }
     },
@@ -242845,8 +244317,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.105,
-      "output": 0.34,
+      "input": 0.074,
+      "output": 0.24,
       "cache_read": 0.02
      }
     },
@@ -268789,6 +270261,55 @@
      }
     },
     {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272001
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "grok-4.2-beta",
      "name": "Grok 4.20 (Reasoning)",
      "release_date": "2026-03-09",
@@ -271525,8 +273046,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.61361,
-      "output": 1.5016
+      "input": 0.89,
+      "output": 1.5069
      }
     },
     {
@@ -271955,8 +273476,8 @@
       "switch": false
      },
      "cost": {
-      "input": 1.85,
-      "output": 9.5
+      "input": 1.5,
+      "output": 7.5
      }
     },
     {
@@ -275657,10 +277178,10 @@
       "switch": false
      },
      "cost": {
-      "input": 7.725,
-      "output": 38.625,
-      "cache_read": 0.7725,
-      "cache_write": 9.65625
+      "input": 8.755,
+      "output": 43.775,
+      "cache_read": 0.8755,
+      "cache_write": 10.94375
      }
     },
     {
@@ -275687,10 +277208,10 @@
       "switch": false
      },
      "cost": {
-      "input": 7.725,
-      "output": 38.625,
-      "cache_read": 0.193125,
-      "cache_write": 9.65625
+      "input": 8.755,
+      "output": 43.775,
+      "cache_read": 0.218875,
+      "cache_write": 10.94375
      }
     },
     {
@@ -275717,10 +277238,10 @@
       "switch": false
      },
      "cost": {
-      "input": 6.18,
-      "output": 30.9,
-      "cache_read": 0.1545,
-      "cache_write": 7.725
+      "input": 7.004,
+      "output": 35.02,
+      "cache_read": 0.1751,
+      "cache_write": 8.755
      }
     },
     {
@@ -275741,10 +277262,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.7725,
-      "output": 3.8625,
-      "cache_read": 0.07725,
-      "cache_write": 0.965625
+      "input": 0.8755,
+      "output": 4.3775,
+      "cache_read": 0.08755,
+      "cache_write": 1.094375
      }
     },
     {
@@ -275771,20 +277292,20 @@
       "switch": true
      },
      "cost": {
-      "input": 0.07725,
-      "output": 0.38625,
-      "cache_read": 0.007725,
-      "cache_write": 0.0965625,
+      "input": 0.08755,
+      "output": 0.43775,
+      "cache_read": 0.008755,
+      "cache_write": 0.1094375,
       "tiers": [
        {
-        "input": 0.38625,
-        "output": 1.93125,
+        "input": 0.43775,
+        "output": 2.18875,
         "tier": {
          "type": "context",
          "size": 100000
         },
-        "cache_read": 0.038625,
-        "cache_write": 0.4828125
+        "cache_read": 0.043775,
+        "cache_write": 0.5471875
        }
       ]
      }
@@ -275813,10 +277334,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.8625,
-      "output": 19.3125,
-      "cache_read": 0.38625,
-      "cache_write": 4.828125
+      "input": 4.3775,
+      "output": 21.8875,
+      "cache_read": 0.43775,
+      "cache_write": 5.471875
      }
     },
     {
@@ -275843,10 +277364,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.8625,
-      "output": 19.3125,
-      "cache_read": 0.38625,
-      "cache_write": 4.828125
+      "input": 4.3775,
+      "output": 21.8875,
+      "cache_read": 0.43775,
+      "cache_write": 5.471875
      }
     },
     {
@@ -275873,10 +277394,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.8625,
-      "output": 19.3125,
-      "cache_read": 0.38625,
-      "cache_write": 4.828125
+      "input": 4.3775,
+      "output": 21.8875,
+      "cache_read": 0.43775,
+      "cache_write": 5.471875
      }
     },
     {
@@ -275903,10 +277424,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.09,
-      "output": 15.45,
-      "cache_read": 0.1545,
-      "cache_write": 3.8625
+      "input": 3.502,
+      "output": 17.51,
+      "cache_read": 0.1751,
+      "cache_write": 4.3775
      }
     },
     {
@@ -275932,10 +277453,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.3175,
-      "output": 11.5875,
-      "cache_read": 0.23175,
-      "cache_write": 2.896875
+      "input": 2.6265,
+      "output": 13.1325,
+      "cache_read": 0.26265,
+      "cache_write": 3.283125
      }
     },
     {
@@ -275962,10 +277483,10 @@
       "switch": true
      },
      "cost": {
-      "input": 1.545,
-      "output": 7.725,
-      "cache_read": 0.1545,
-      "cache_write": 1.93125
+      "input": 1.751,
+      "output": 8.755,
+      "cache_read": 0.1751,
+      "cache_write": 2.18875
      }
     },
     {
@@ -275992,10 +277513,10 @@
       "switch": false
      },
      "cost": {
-      "input": 1.545,
-      "output": 7.725,
-      "cache_read": 0.07725,
-      "cache_write": 1.93125
+      "input": 1.751,
+      "output": 8.755,
+      "cache_read": 0.08755,
+      "cache_write": 2.18875
      }
     },
     {
@@ -276139,9 +277660,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.9476,
-      "output": 2.8428,
-      "cache_read": 0.028428
+      "input": 0.9785,
+      "output": 2.9355,
+      "cache_read": 0.029355
      }
     },
     {
@@ -284426,6 +285947,30 @@
      }
     },
     {
+     "id": "claude-fable-5-2",
+     "name": "Claude Fable 5.2",
+     "release_date": "2026-11-09",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     }
+    },
+    {
      "id": "claude-haiku-5-5",
      "name": "Claude Haiku 5.5",
      "release_date": "2026-10-07",
@@ -284559,6 +286104,70 @@
      }
     },
     {
+     "id": "gemini-3-pro-image",
+     "name": "Nano Banana Pro",
+     "release_date": "2026-05-28",
+     "tool_call": false,
+     "context_window": 65536,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "gemini-3.1-flash-image",
+     "name": "Nano Banana 2",
+     "release_date": "2026-05-28",
+     "tool_call": false,
+     "context_window": 131072,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "high"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "gemini-3.1-flash-lite-image",
+     "name": "Nano Banana 2 Lite",
+     "release_date": "2026-06-30",
+     "tool_call": true,
+     "context_window": 65536,
+     "max_output_tokens": 4096,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "high"
+      ],
+      "switch": false
+     }
+    },
+    {
      "id": "gemini-3.8-flash",
      "name": "Gemini 3.8 Flash",
      "release_date": "2026-09-02",
@@ -284607,9 +286216,100 @@
      }
     },
     {
+     "id": "gemini-4-carbon",
+     "name": "Gemini 4 Carbon",
+     "release_date": "2026-11-10",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "gemini-4-hydrogen",
+     "name": "Gemini 4 Hydrogen",
+     "release_date": "2026-11-12",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "glm-5.2",
+     "name": "GLM-5.2",
+     "release_date": "2026-06-16",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "high",
+       "max"
+      ],
+      "switch": true
+     }
+    },
+    {
      "id": "glm-5.3-flash",
      "name": "GLM-5.3-Flash",
      "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "glm-5.4",
+     "name": "GLM-5.4",
+     "release_date": "2026-11-23",
      "tool_call": true,
      "context_window": 1000000,
      "max_output_tokens": 131072,
@@ -284725,6 +286425,54 @@
      }
     },
     {
+     "id": "gpt-6.2-astra",
+     "name": "GPT-6.2 Astra",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "gpt-6.2-sol",
+     "name": "GPT-6.2 Sol",
+     "release_date": "2026-11-17",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     }
+    },
+    {
      "id": "grok-4.7",
      "name": "Grok 4.7",
      "release_date": "2026-09-21",
@@ -284768,6 +286516,28 @@
      "id": "kimi-k3",
      "name": "Kimi K3",
      "release_date": "2026-07-16",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     }
+    },
+    {
+     "id": "kimi-k3.1-pro",
+     "name": "Kimi K3.1 Pro",
+     "release_date": "2026-10-23",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 1048576,
@@ -284847,6 +286617,30 @@
        "xhigh"
       ],
       "switch": true
+     }
+    },
+    {
+     "id": "qwen4-max",
+     "name": "Qwen4 Max",
+     "release_date": "2026-11-16",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
      }
     }
    ]
@@ -290154,7 +291948,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -290411,7 +292205,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -291470,7 +293264,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -293992,6 +295786,40 @@
       ],
       "switch": false
      },
+     "cost": {
+      "input": 0.15,
+      "output": 0.5,
+      "cache_read": 0.015
+     }
+    },
+    {
+     "id": "thinkingmachines/Inkling-2-Mini-Base",
+     "name": "Inkling 2 Mini Base",
+     "release_date": "2026-12-11",
+     "tool_call": false,
+     "context_window": 524288,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.15,
+      "output": 0.5,
+      "cache_read": 0.015
+     }
+    },
+    {
+     "id": "thinkingmachines/Inkling-2-Mini-Base:peft:262144",
+     "name": "Inkling 2 Mini Base",
+     "release_date": "2026-12-11",
+     "tool_call": false,
+     "context_window": 524288,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
      "cost": {
       "input": 0.15,
       "output": 0.5,
@@ -299974,6 +301802,28 @@
      }
     },
     {
+     "id": "umans-ergo",
+     "name": "Ergo 1.0",
+     "release_date": "2026-12-01",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131071,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 3,
+      "cache_read": 0.03,
+      "cache_write": 1.25
+     }
+    },
+    {
      "id": "umans-flash",
      "name": "Umans Flash",
      "release_date": "2026-10-17",
@@ -300263,6 +302113,28 @@
        "max"
       ],
       "switch": true
+     },
+     "cost": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0,
+      "cache_write": 0
+     }
+    },
+    {
+     "id": "umans-ergo",
+     "name": "Ergo 1.0",
+     "release_date": "2026-12-01",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131071,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
      },
      "cost": {
       "input": 0,
@@ -305626,6 +307498,53 @@
         },
         "cache_read": 0.2,
         "cache_write": 5
+       }
+      ]
+     }
+    },
+    {
+     "id": "openai-gpt-63-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
        }
       ]
      }
@@ -313632,6 +315551,102 @@
      }
     },
     {
+     "id": "openai/gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272001
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
+     "id": "openai/gpt-6.3-astra-fast",
+     "name": "GPT-6.3 Astra (Fast)",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 16,
+      "output": 80,
+      "cache_read": 0.8,
+      "cache_write": 20,
+      "context_over_200k": {
+       "input": 32,
+       "output": 120,
+       "cache_read": 1.6,
+       "cache_write": 40
+      },
+      "tiers": [
+       {
+        "input": 32,
+        "output": 120,
+        "tier": {
+         "type": "context",
+         "size": 272001
+        },
+        "cache_read": 1.6,
+        "cache_write": 40
+       }
+      ]
+     }
+    },
+    {
      "id": "openai/gpt-oss-120b",
      "name": "GPT OSS 120B",
      "release_date": "2025-08-05",
@@ -314081,9 +316096,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.125,
+      "input": 0.07,
       "output": 0.5,
-      "cache_read": 0.015
+      "cache_read": 0.03
      }
     },
     {
@@ -323660,7 +325675,7 @@
      "release_date": "2026-11-23",
      "tool_call": true,
      "context_window": 1000000,
-     "max_output_tokens": 131072,
+     "max_output_tokens": 128000,
      "input_modalities": [
       "text",
       "image",
@@ -323741,7 +325756,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": true
@@ -323763,7 +325778,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": true
@@ -323785,7 +325800,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high",
@@ -323810,7 +325825,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "high",
@@ -323890,7 +325905,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
