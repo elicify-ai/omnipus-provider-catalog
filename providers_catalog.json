@@ -1,32 +1,32 @@
 {
  "schema_version": "2.0.0",
- "version": "v2026.12.16.1",
- "updated_at": "2026-12-16T16:29:13.064Z",
- "generated_at": "2026-12-16T16:29:13.064Z",
- "source": "models.dev@d059a3e7e7640925a043fc78286cc14c3f314a32 litellm@69f3fa761bf62506b828414bbb4dac1e7f07e377 overrides@30fd500bd7e4cb72506584cad8b138eff4cddd2d",
+ "version": "v2026.12.17",
+ "updated_at": "2026-12-17T12:04:11.704Z",
+ "generated_at": "2026-12-17T12:04:11.704Z",
+ "source": "models.dev@31ae65c3032e54d9378ddd7dcaa13c6a62bed1de litellm@533ae6b095701d91d17b96f4724728146e4f5756 overrides@b4954baab081b64a0581a019865d0a313166cca6",
  "sources": {
   "models_dev": {
    "name": "models.dev",
    "url": "https://models.dev/api.json",
    "license": "MIT",
-   "fetched_at": "2026-12-16T16:29:13.064Z",
-   "commit": "d059a3e7e7640925a043fc78286cc14c3f314a32",
-   "etag": "W/\"de6d2eedc9fa949f270a1e652008907f\"",
-   "sha256": "de6d2eedc9fa949f270a1e652008907f9b9f0a36a5e874ffd7fe5a17c7a00614",
-   "bytes": 7007756
+   "fetched_at": "2026-12-17T12:04:11.704Z",
+   "commit": "31ae65c3032e54d9378ddd7dcaa13c6a62bed1de",
+   "etag": "W/\"88dd4820df5dafec2a874648772a34a0\"",
+   "sha256": "88dd4820df5dafec2a874648772a34a09a42aceca689a6b9b8eafebfb6903237",
+   "bytes": 7023833
   },
   "litellm": {
    "name": "litellm",
    "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
    "license": "MIT",
-   "fetched_at": "2026-12-16T16:29:13.064Z",
-   "commit": "69f3fa761bf62506b828414bbb4dac1e7f07e377",
-   "etag": "W/\"a897a1bc733d3ce9549202c7efba3cd82ca38825b831a365ae05ae14d11d853f\"",
-   "sha256": "c7b02735b17828b63fcd3fe69f328afb96e06ef59ce76f5fe4dc7d29b49574d4",
-   "bytes": 5666975
+   "fetched_at": "2026-12-17T12:04:11.704Z",
+   "commit": "533ae6b095701d91d17b96f4724728146e4f5756",
+   "etag": "W/\"a8cef9402fb3db3ec67862725db15fb4dcbfde11daaf3842c913fa81457c4e2d\"",
+   "sha256": "fb7f9893ee2017dc348ea95b316f0b148481d374e141aedb407bdeb0ebecba87",
+   "bytes": 5741218
   },
-  "overrides_commit": "30fd500bd7e4cb72506584cad8b138eff4cddd2d",
-  "previous_version": "v2026.12.16"
+  "overrides_commit": "b4954baab081b64a0581a019865d0a313166cca6",
+  "previous_version": "v2026.12.16.1"
  },
  "default_resize_limits": {
   "long_edge_px": 7680,
@@ -4114,7 +4114,7 @@
      "release_date": "2026-02-17",
      "tool_call": true,
      "context_window": 1000000,
-     "max_output_tokens": 128000,
+     "max_output_tokens": 64000,
      "input_modalities": [
       "text",
       "image"
@@ -4615,7 +4615,7 @@
      "release_date": "2026-04-02",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 131072,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text",
       "image"
@@ -5163,9 +5163,9 @@
       "switch": false
      },
      "cost": {
-      "input": 4,
-      "output": 20,
-      "cache_read": 0.4
+      "input": 5,
+      "output": 30,
+      "cache_read": 0.5
      }
     },
     {
@@ -5251,7 +5251,7 @@
      "release_date": "2026-04-17",
      "tool_call": true,
      "context_window": 1000000,
-     "max_output_tokens": 32768,
+     "max_output_tokens": 30000,
      "input_modalities": [
       "text",
       "image"
@@ -5561,7 +5561,7 @@
      "release_date": "2026-07-16",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 1048576,
+     "max_output_tokens": 131072,
      "input_modalities": [
       "text",
       "image",
@@ -5899,7 +5899,7 @@
      "name": "Qwen3.8 Max",
      "release_date": "2026-08-03",
      "tool_call": true,
-     "context_window": 1000000,
+     "context_window": 262144,
      "max_output_tokens": 131072,
      "input_modalities": [
       "text",
@@ -18444,6 +18444,34 @@
      }
     },
     {
+     "id": "gemini/gemini-3.5-flash-lite",
+     "name": "Gemini 3.5 Flash Lite",
+     "release_date": "2026-07-21",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.3,
+      "output": 2.5,
+      "cache_read": 0.03
+     }
+    },
+    {
      "id": "gemini/gemini-3.8-flash",
      "name": "Gemini 3.8 Flash",
      "release_date": "2026-09-02",
@@ -18495,6 +18523,89 @@
       "input": 4,
       "output": 20,
       "cache_read": 0.2
+     }
+    },
+    {
+     "id": "gemini/gemini-4-carbon",
+     "name": "Gemini 4 Carbon",
+     "release_date": "2026-11-10",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 32768,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 4,
+      "output": 20,
+      "cache_read": 0.2
+     }
+    },
+    {
+     "id": "gemini/gemini-4-hydrogen",
+     "name": "Gemini 4 Hydrogen",
+     "release_date": "2026-11-12",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.075
+     }
+    },
+    {
+     "id": "gemini/gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "release_date": "2026-11-18",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 65536,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 3,
+      "output": 15,
+      "cache_read": 0.15
      }
     },
     {
@@ -22333,7 +22444,7 @@
      "name": "Qwen Plus Character",
      "tool_call": false,
      "context_window": 32768,
-     "max_output_tokens": 4096,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text"
      ],
@@ -23886,6 +23997,32 @@
      "id": "vanchin/deepseek-v4.1-flash",
      "name": "vanchin/deepseek-v4.1-flash",
      "release_date": "2026-09-10",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 393216,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.299373,
+      "output": 1.197492,
+      "cache_read": 0.005987
+     }
+    },
+    {
+     "id": "vanchin/deepseek-v4.1-flash-1214",
+     "name": "vanchin/deepseek-v4.1-flash-1214",
+     "release_date": "2026-12-14",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 393216,
@@ -29753,6 +29890,36 @@
       "output": 0,
       "cache_read": 0
      }
+    },
+    {
+     "id": "Qwen4-35B-A3B",
+     "name": "Qwen4 35B-A3B",
+     "release_date": "2026-12-04",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0,
+      "output": 0,
+      "cache_read": 0
+     }
     }
    ]
   },
@@ -34676,6 +34843,54 @@
      }
     },
     {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-15",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-chat-latest",
      "name": "GPT Chat Latest",
      "release_date": "2026-05-05",
@@ -37661,6 +37876,54 @@
      }
     },
     {
+     "id": "gpt-6.3-astra",
+     "name": "GPT-6.3 Astra",
+     "release_date": "2026-12-15",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10,
+      "context_over_200k": {
+       "input": 16,
+       "output": 60,
+       "cache_read": 0.8,
+       "cache_write": 20
+      },
+      "tiers": [
+       {
+        "input": 16,
+        "output": 60,
+        "tier": {
+         "type": "context",
+         "size": 272000
+        },
+        "cache_read": 0.8,
+        "cache_write": 20
+       }
+      ]
+     }
+    },
+    {
      "id": "gpt-chat-latest",
      "name": "GPT Chat Latest",
      "release_date": "2026-05-05",
@@ -38805,9 +39068,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.3,
-      "output": 1.2,
-      "cache_read": 0.007
+      "input": 0.25,
+      "output": 1,
+      "cache_read": 0.005
      }
     },
     {
@@ -38832,9 +39095,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.6,
-      "output": 2.4,
-      "cache_read": 0.014
+      "input": 0.5,
+      "output": 2,
+      "cache_read": 0.01
      }
     },
     {
@@ -39313,7 +39576,8 @@
       "input": 0.15,
       "output": 0.5,
       "cache_read": 0.03
-     }
+     },
+     "disputed": true
     },
     {
      "id": "zai-org/GLM-5.4",
@@ -39566,7 +39830,7 @@
      "name": "Gemma 4 31B Instruct",
      "release_date": "2026-04-02",
      "tool_call": true,
-     "context_window": 128000,
+     "context_window": 262144,
      "max_output_tokens": 8192,
      "input_modalities": [
       "text",
@@ -39614,8 +39878,8 @@
      "name": "Mistral Small 3.2 24B Instruct 2506",
      "release_date": "2025-06-20",
      "tool_call": true,
-     "context_window": 32000,
-     "max_output_tokens": 8192,
+     "context_window": 32768,
+     "max_output_tokens": 16384,
      "input_modalities": [
       "text"
      ],
@@ -39786,7 +40050,7 @@
      "release_date": "2026-08-26",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text",
       "image",
@@ -44978,7 +45242,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": false
@@ -48370,9 +48634,38 @@
       "switch": false
      },
      "cost": {
-      "input": 1.4,
-      "output": 4.4,
-      "cache_read": 0.26
+      "input": 1.68,
+      "output": 5.28,
+      "cache_read": 0.312,
+      "cache_write": 2.1
+     }
+    },
+    {
+     "id": "z-ai/glm-5.3-flash",
+     "name": "GLM-5.3-Flash",
+     "release_date": "2026-08-26",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 4,
+      "cache_read": 0.1
      }
     }
    ]
@@ -58159,8 +58452,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.203,
-      "output": 0.609,
+      "input": 0.204,
+      "output": 0.613,
       "cache_read": 0.006
      }
     },
@@ -58185,9 +58478,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.306,
-      "output": 1.225,
-      "cache_read": 0.077
+      "input": 0.204,
+      "output": 0.613,
+      "cache_read": 0.006
      }
     },
     {
@@ -58761,9 +59054,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.511,
-      "output": 2.045,
-      "cache_read": 0.154
+      "input": 0.51,
+      "output": 2.042,
+      "cache_read": 0.153
      }
     },
     {
@@ -58787,8 +59080,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1,
-      "output": 0.35,
+      "input": 0.102,
+      "output": 0.358,
       "cache_read": 0.018
      }
     },
@@ -59525,7 +59818,7 @@
       "switch": true
      },
      "cost": {
-      "input": 0.844,
+      "input": 0.814,
       "output": 3.705,
       "cache_read": 0.169
      }
@@ -60632,9 +60925,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1,
-      "output": 0.4,
-      "cache_read": 0.04
+      "input": 0.102,
+      "output": 0.409,
+      "cache_read": 0.041
      }
     },
     {
@@ -66599,6 +66892,41 @@
      }
     },
     {
+     "id": "databricks-qwen3-next-80b-a3b-instruct",
+     "name": "Qwen3-Next 80B-A3B Instruct",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 10000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.15,
+      "output": 1.2
+     }
+    },
+    {
+     "id": "databricks-qwen35-122b-a10b",
+     "name": "Qwen3.5 122B-A10B",
+     "release_date": "2026-02-23",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 25000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.22,
+      "output": 2.2
+     }
+    },
+    {
      "id": "system.ai.claude-fable-5-2",
      "name": "Claude Fable 5.2",
      "release_date": "2026-11-09",
@@ -69056,9 +69384,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.24,
-      "output": 0.8,
-      "cache_read": 0.024
+      "input": 0.27,
+      "output": 0.9,
+      "cache_read": 0.027
      }
     },
     {
@@ -79907,8 +80235,7 @@
      },
      "cost": {
       "input": 0.17,
-      "output": 0.54,
-      "cache_read": 0.0153
+      "output": 0.54
      }
     },
     {
@@ -79946,7 +80273,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -83374,9 +83701,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.24,
-      "output": 0.8,
-      "cache_read": 0.024
+      "input": 0.27,
+      "output": 0.9,
+      "cache_read": 0.027
      }
     },
     {
@@ -83541,8 +83868,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.64398,
-      "output": 3.2199
+      "input": 0.64224,
+      "output": 3.211201
      }
     },
     {
@@ -83629,7 +83956,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -84190,7 +84517,7 @@
      "name": "MiniMax-M4",
      "release_date": "2026-12-03",
      "tool_call": true,
-     "context_window": 1000000,
+     "context_window": 1048576,
      "max_output_tokens": 262144,
      "input_modalities": [
       "text",
@@ -84425,8 +84752,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.32199,
-      "output": 0.42932
+      "input": 0.32112,
+      "output": 0.42816
      }
     },
     {
@@ -88685,8 +89012,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.160995,
-      "output": 0.85864
+      "input": 0.16056,
+      "output": 0.85632
      }
     },
     {
@@ -92223,6 +92550,32 @@
       "input": 2,
       "output": 6,
       "cache_read": 0.25
+     }
+    },
+    {
+     "id": "fugu-max-v2-0",
+     "name": "Fugu Max v2.0",
+     "release_date": "2026-12-15",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1,
+      "output": 4.5,
+      "cache_read": 0.1
      }
     },
     {
@@ -97720,6 +98073,35 @@
       "input": 0.15,
       "output": 0.6,
       "cache_read": 0.015
+     },
+     "disputed": true
+    },
+    {
+     "id": "accounts/fireworks/models/minimax-m4",
+     "name": "MiniMax-M4",
+     "release_date": "2026-12-03",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.8,
+      "output": 3.1,
+      "cache_read": 0.05
      },
      "disputed": true
     },
@@ -106761,7 +107143,9 @@
        "minimal",
        "low",
        "medium",
-       "high"
+       "high",
+       "xhigh",
+       "max"
       ],
       "switch": false
      },
@@ -106769,6 +107153,36 @@
       "input": 0.402192,
       "output": 1.61994,
       "cache_read": 0.044688
+     }
+    },
+    {
+     "id": "deepseek-v4.1-flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.364922,
+      "output": 1.438222,
+      "cache_read": 0.075131
      }
     },
     {
@@ -111251,9 +111665,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.78,
-      "output": 2.34,
-      "cache_read": 0.02574
+      "input": 0.67,
+      "output": 2.2,
+      "cache_read": 0.02
      }
     },
     {
@@ -111671,9 +112085,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.08,
-      "output": 0.1,
-      "cache_read": 0.006
+      "input": 0.051,
+      "output": 0.25,
+      "cache_read": 0.0021
      }
     },
     {
@@ -111698,9 +112112,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.08,
-      "output": 0.1,
-      "cache_read": 0.006
+      "input": 0.035,
+      "output": 0.22,
+      "cache_read": 0.001
      }
     },
     {
@@ -112491,7 +112905,8 @@
      },
      "cost": {
       "input": 0.6,
-      "output": 3
+      "output": 3,
+      "cache_read": 0.1
      }
     },
     {
@@ -112511,9 +112926,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.65,
-      "output": 3.41,
-      "cache_read": 0.15
+      "input": 0.57,
+      "output": 2.4,
+      "cache_read": 0.114
      }
     },
     {
@@ -112559,9 +112974,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.45,
-      "output": 3.5,
-      "cache_read": 0.3
+      "input": 1.5,
+      "output": 7.5,
+      "cache_read": 0.15
      }
     },
     {
@@ -113338,9 +113753,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.085,
-      "output": 0.125,
-      "cache_read": 0.0765
+      "input": 0.071,
+      "output": 0.105,
+      "cache_read": 0.064
      }
     },
     {
@@ -113511,9 +113926,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.048,
-      "output": 0.288,
-      "cache_read": 0.0024
+      "input": 0.045,
+      "output": 0.268,
+      "cache_read": 0.0023
      }
     },
     {
@@ -114013,9 +114428,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.3,
+      "input": 0.35,
       "output": 0.28,
-      "cache_read": 0.05
+      "cache_read": 0.06
      }
     },
     {
@@ -114628,9 +115043,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1.1,
-      "output": 3.25,
-      "cache_read": 0.035
+      "input": 1.2,
+      "output": 3.6,
+      "cache_read": 0.06
      }
     },
     {
@@ -114645,7 +115060,11 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high"
+      ],
       "switch": false
      },
      "cost": {
@@ -114806,9 +115225,13 @@
      "status": "active",
      "reasoning": {
       "levels": [
+       "none",
+       "minimal",
        "low",
        "medium",
-       "high"
+       "high",
+       "xhigh",
+       "max"
       ],
       "switch": false
      },
@@ -117942,7 +118365,7 @@
       "switch": false
      },
      "cost": {
-      "input": 0.175,
+      "input": 0.15,
       "output": 0.8,
       "cache_read": 0.006,
       "cache_write": 0
@@ -117965,7 +118388,7 @@
       "switch": false
      },
      "cost": {
-      "input": 0.84,
+      "input": 0.7695,
       "output": 3.5,
       "cache_read": 0.16,
       "cache_write": 0
@@ -126444,6 +126867,31 @@
      }
     },
     {
+     "id": "kimi-k3-1-pro-abliterated",
+     "name": "Kimi K3.1 Pro Abliterated",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 1.67,
+      "output": 5.56,
+      "cache_read": 0.1667
+     }
+    },
+    {
      "id": "longcat-2-5:free",
      "name": "LongCat-2.5",
      "release_date": "2026-11-02",
@@ -127765,9 +128213,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.003
+      "input": 0.034,
+      "output": 0.46,
+      "cache_read": 0.009
      }
     },
     {
@@ -127818,9 +128266,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.66,
-      "output": 1.98,
-      "cache_read": 0.022
+      "input": 1.32,
+      "output": 3.96,
+      "cache_read": 0.044
      }
     },
     {
@@ -130296,9 +130744,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.66,
-      "output": 1.98,
-      "cache_read": 0.022
+      "input": 1.32,
+      "output": 3.96,
+      "cache_read": 0.044
      }
     },
     {
@@ -130460,9 +130908,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.003
+      "input": 0.034,
+      "output": 0.46,
+      "cache_read": 0.009
      }
     },
     {
@@ -133512,9 +133960,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.09,
-      "output": 0.45,
-      "cache_read": 0.0075
+      "input": 0.15,
+      "output": 0.6,
+      "cache_read": 0.015
      }
     },
     {
@@ -133863,9 +134311,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.023,
-      "output": 0.03,
-      "cache_read": 0.015
+      "input": 0.029,
+      "output": 0.03
      }
     },
     {
@@ -134709,7 +135156,7 @@
      "release_date": "2026-06-04",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 128000,
      "input_modalities": [
       "text"
      ],
@@ -138517,7 +138964,7 @@
      "name": "Qwen3-Next 80B-A3B Instruct",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text"
      ],
@@ -138554,8 +139001,8 @@
      "name": "Qwen3 VL 235B A22B Instruct",
      "release_date": "2025-09-23",
      "tool_call": true,
-     "context_window": 262144,
-     "max_output_tokens": 16384,
+     "context_window": 131072,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text",
       "image"
@@ -138772,8 +139219,8 @@
      "name": "Qwen3.5 397B-A17B",
      "release_date": "2026-02-15",
      "tool_call": true,
-     "context_window": 256000,
-     "max_output_tokens": 64000,
+     "context_window": 262144,
+     "max_output_tokens": 81920,
      "input_modalities": [
       "text",
       "image",
@@ -138814,9 +139261,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.04,
-      "output": 0.059,
-      "cache_read": 0.036
+      "input": 0.0425,
+      "output": 0.0625,
+      "cache_read": 0.03825
      }
     },
     {
@@ -139316,7 +139763,7 @@
       "image",
       "video"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -139451,7 +139898,7 @@
      "name": "Qwen: Qwen4 35B A3B",
      "release_date": "2026-12-04",
      "tool_call": true,
-     "context_window": 1048576,
+     "context_window": 500000,
      "max_output_tokens": 65536,
      "input_modalities": [
       "text",
@@ -139469,9 +139916,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.024,
-      "output": 0.144,
-      "cache_read": 0.0012
+      "input": 0.04,
+      "output": 0.3
      }
     },
     {
@@ -144516,7 +144962,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -144540,7 +144992,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -144564,7 +145022,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -144589,7 +145053,7 @@
      "status": "active",
      "reasoning": {
       "levels": [],
-      "switch": false
+      "switch": true
      },
      "cost": {
       "input": 0.7,
@@ -144612,8 +145076,14 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 0.07,
@@ -144648,8 +145118,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 3.5,
@@ -144672,8 +145147,14 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 3.5,
@@ -144696,8 +145177,14 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 3.5,
@@ -144720,8 +145207,14 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 3.5,
@@ -144744,7 +145237,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -144768,8 +145267,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 2.1,
@@ -144792,8 +145296,14 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
-      "switch": false
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": true
      },
      "cost": {
       "input": 1.4,
@@ -144816,7 +145326,13 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
@@ -151239,6 +151755,38 @@
      }
     },
     {
+     "id": "muse-ember-1.1",
+     "name": "Muse Ember 1.1",
+     "release_date": "2026-12-08",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 524288,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.07,
+      "output": 0.35,
+      "cache_read": 0.002
+     }
+    },
+    {
      "id": "muse-glimmer-30b",
      "name": "Muse Glimmer 30B",
      "release_date": "2026-08-10",
@@ -151340,7 +151888,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -151400,7 +151948,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -158336,16 +158884,17 @@
      }
     },
     {
-     "id": "canopywave/deepseek-v4.1-flash-latest",
-     "name": "DeepSeek V4.1 Flash Latest (CanopyWave)",
-     "release_date": "2026-10-17",
+     "id": "canopywave/deepseek-v4.1-flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214 (CanopyWave)",
+     "release_date": "2026-12-14",
      "tool_call": true,
      "context_window": 1000000,
-     "max_output_tokens": 393216,
+     "max_output_tokens": 943718,
      "input_modalities": [
-      "text"
+      "text",
+      "image"
      ],
-     "status": "retired",
+     "status": "active",
      "reasoning": {
       "levels": [
        "none",
@@ -158359,9 +158908,39 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.003
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.006
+     }
+    },
+    {
+     "id": "canopywave/deepseek-v4.1-flash-latest",
+     "name": "DeepSeek V4.1 Flash Latest (CanopyWave)",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 943718,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.006
      }
     },
     {
@@ -159024,7 +159603,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "cost": {
       "input": 0.1,
       "output": 0.3,
@@ -159042,7 +159621,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -159072,7 +159651,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -163052,7 +163631,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -163080,7 +163659,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -163127,6 +163706,38 @@
       "input": 0.1,
       "output": 0.5,
       "cache_read": 0.004
+     }
+    },
+    {
+     "id": "meta/muse-ember-1.1",
+     "name": "Muse Ember 1.1 (Meta)",
+     "release_date": "2026-12-08",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 524288,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.07,
+      "output": 0.35,
+      "cache_read": 0.002
      }
     },
     {
@@ -169480,9 +170091,9 @@
      }
     },
     {
-     "id": "together-ai/deepseek-v4.1-flash-latest",
-     "name": "deepseek-v4.1-flash-latest (Together AI)",
-     "release_date": "2026-10-17",
+     "id": "together-ai/deepseek-v4.1-flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214 (Together AI)",
+     "release_date": "2026-12-14",
      "tool_call": true,
      "context_window": 1048576,
      "max_output_tokens": 393216,
@@ -169490,11 +170101,13 @@
       "text",
       "image"
      ],
-     "status": "retired",
+     "status": "active",
      "reasoning": {
       "levels": [
        "none",
+       "minimal",
        "low",
+       "medium",
        "high",
        "xhigh",
        "max"
@@ -169502,9 +170115,39 @@
       "switch": false
      },
      "cost": {
-      "input": 0.3,
-      "output": 1.2,
-      "cache_read": 0.006
+      "input": 0.24,
+      "output": 0.96,
+      "cache_read": 0.0048
+     }
+    },
+    {
+     "id": "together-ai/deepseek-v4.1-flash-latest",
+     "name": "DeepSeek V4.1 Flash Latest (Together AI)",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 393216,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "minimal",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.24,
+      "output": 0.96,
+      "cache_read": 0.0048
      }
     },
     {
@@ -174241,6 +174884,60 @@
      }
     },
     {
+     "id": "deepseek/deepseek-v4.1-flash-1017",
+     "name": "DeepSeek V4.1 Flash 1017",
+     "release_date": "2026-10-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.33,
+      "output": 1.3,
+      "cache_read": 0.033
+     }
+    },
+    {
+     "id": "deepseek/deepseek-v4.1-flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.33,
+      "output": 1.3,
+      "cache_read": 0.033
+     }
+    },
+    {
      "id": "minimax/minimax-m3.1-flash",
      "name": "MiniMax-M3.1-Flash",
      "release_date": "2026-10-19",
@@ -174905,6 +175602,34 @@
    },
    "models": [
     {
+     "id": "amazon-ergo",
+     "name": "Ergo 1.0",
+     "release_date": "2026-12-01",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.008902,
+      "output": 3.00524,
+      "cache_read": 0.032199
+     }
+    },
+    {
      "id": "deepseek-r1-0528",
      "name": "DeepSeek-R1",
      "release_date": "2025-01-20",
@@ -175231,6 +175956,33 @@
       "input": 3.17775,
       "output": 15.88875,
       "cache_read": 0.79165
+     }
+    },
+    {
+     "id": "kimi-k3.1-pro",
+     "name": "Kimi K3.1 Pro",
+     "release_date": "2026-10-23",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 1048576,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.93194,
+      "output": 9.6597,
+      "cache_read": 0.193194
      }
     }
    ]
@@ -185012,6 +185764,22 @@
    },
    "models": [
     {
+     "id": "bytedance-seed-2-0-code",
+     "name": "Seed 2.0 Code",
+     "release_date": "2026-02-14",
+     "tool_call": true,
+     "context_window": 128000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 1.42,
+      "output": 2.83
+     }
+    },
+    {
      "id": "Claude Haiku 5.5",
      "name": "Claude Haiku 5.5",
      "release_date": "2026-10-07",
@@ -185101,6 +185869,49 @@
      "cost": {
       "input": 0.15,
       "output": 0.4
+     }
+    },
+    {
+     "id": "glm-5.2:web",
+     "name": "GLM-5.2 (Web)",
+     "release_date": "2026-06-16",
+     "tool_call": true,
+     "context_window": 200000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 1.25,
+      "output": 4.4
+     }
+    },
+    {
+     "id": "gpt-5-4-mini",
+     "name": "GPT-5.4 mini",
+     "release_date": "2026-03-17",
+     "tool_call": true,
+     "context_window": 128000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "xhigh"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.75,
+      "output": 4.5
      }
     },
     {
@@ -185242,6 +186053,22 @@
      "cost": {
       "input": 0.7,
       "output": 2.8
+     }
+    },
+    {
+     "id": "venice-uncensored",
+     "name": "Venice Uncensored",
+     "release_date": "2025-07-09",
+     "tool_call": false,
+     "context_window": 32000,
+     "max_output_tokens": 8192,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 0.2,
+      "output": 0.9
      }
     },
     {
@@ -190794,10 +191621,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.01,
-      "cache_write": 0.15
+      "input": 0.165,
+      "output": 0.66,
+      "cache_read": 0.011,
+      "cache_write": 0.165
      }
     },
     {
@@ -190825,10 +191652,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.01,
-      "cache_write": 0.15
+      "input": 0.165,
+      "output": 0.66,
+      "cache_read": 0.011,
+      "cache_write": 0.165
      }
     },
     {
@@ -193969,9 +194796,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.07,
-      "output": 0.24,
-      "cache_read": 0.046
+      "input": 0.0765,
+      "output": 0.2295,
+      "cache_read": 0.03825
      }
     },
     {
@@ -195549,7 +196376,7 @@
      "input_modalities": [
       "text"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -195574,7 +196401,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "none",
@@ -196018,7 +196845,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -196080,7 +196907,7 @@
       "video",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -199297,7 +200124,7 @@
      "name": "GPT Astra Latest",
      "release_date": "2026-09-11",
      "tool_call": true,
-     "context_window": 1050000,
+     "context_window": 922000,
      "max_output_tokens": 128000,
      "input_modalities": [
       "text",
@@ -199316,10 +200143,10 @@
       "switch": false
      },
      "cost": {
-      "input": 10,
-      "output": 50,
-      "cache_read": 1,
-      "cache_write": 12.5
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
      }
     },
     {
@@ -199327,12 +200154,11 @@
      "name": "GPT Chat Latest",
      "release_date": "2026-05-03",
      "tool_call": true,
-     "context_window": 1050000,
+     "context_window": 922000,
      "max_output_tokens": 128000,
      "input_modalities": [
       "text",
-      "image",
-      "pdf"
+      "image"
      ],
      "status": "active",
      "reasoning": {
@@ -199357,7 +200183,7 @@
      "name": "GPT Latest",
      "release_date": "2026-03-29",
      "tool_call": true,
-     "context_window": 1050000,
+     "context_window": 922000,
      "max_output_tokens": 128000,
      "input_modalities": [
       "text",
@@ -199376,10 +200202,10 @@
       "switch": false
      },
      "cost": {
-      "input": 10,
-      "output": 50,
-      "cache_read": 1,
-      "cache_write": 12.5
+      "input": 8,
+      "output": 40,
+      "cache_read": 0.4,
+      "cache_write": 10
      }
     },
     {
@@ -199492,12 +200318,11 @@
      "name": "GPT Sol Latest",
      "release_date": "2026-09-11",
      "tool_call": true,
-     "context_window": 1050000,
+     "context_window": 922000,
      "max_output_tokens": 128000,
      "input_modalities": [
       "text",
-      "image",
-      "pdf"
+      "image"
      ],
      "status": "active",
      "reasoning": {
@@ -205859,9 +206684,9 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.01,
-      "output": 0.04,
-      "cache_read": 0.001
+      "input": 0.03,
+      "output": 0.12,
+      "cache_read": 0.003
      }
     },
     {
@@ -205885,9 +206710,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.01,
-      "output": 0.04,
-      "cache_read": 0.001
+      "input": 0.03,
+      "output": 0.12,
+      "cache_read": 0.003
      }
     },
     {
@@ -207713,17 +208538,22 @@
      "context_window": 1048576,
      "max_output_tokens": 131072,
      "input_modalities": [
-      "text"
+      "text",
+      "image",
+      "video"
      ],
      "status": "active",
      "reasoning": {
-      "levels": [],
+      "levels": [
+       "high",
+       "max"
+      ],
       "switch": false
      },
      "cost": {
-      "input": 0.6,
-      "output": 1.1,
-      "cache_read": 0.2
+      "input": 1.4,
+      "output": 4.4,
+      "cache_read": 0.26
      }
     },
     {
@@ -208501,6 +209331,56 @@
      }
     },
     {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.12,
+      "output": 0.48,
+      "cache_read": 0.002
+     }
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+     "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+     "release_date": "2026-12-17",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.12,
+      "output": 0.48,
+      "cache_read": 0.002
+     }
+    },
+    {
      "id": "deepseek/deepseek-v3.2",
      "name": "DeepSeek V3.2",
      "release_date": "2025-12-01",
@@ -208883,7 +209763,7 @@
       "text",
       "image"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "low",
@@ -219095,7 +219975,7 @@
      },
      "cost": {
       "input": 4.5,
-      "output": 9,
+      "output": 7,
       "cache_read": 0.45
      }
     },
@@ -219324,9 +220204,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.156,
-      "output": 0.676,
-      "cache_read": 0.039
+      "input": 0.143,
+      "output": 0.624,
+      "cache_read": 0.0143
      }
     },
     {
@@ -235634,9 +236514,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.003
+      "input": 0.034,
+      "output": 0.46,
+      "cache_read": 0.009
      }
     },
     {
@@ -238059,9 +238939,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.15,
-      "output": 0.6,
-      "cache_read": 0.003
+      "input": 0.034,
+      "output": 0.46,
+      "cache_read": 0.009
      }
     },
     {
@@ -239721,6 +240601,23 @@
       "input": 0.03,
       "output": 0.15,
       "cache_read": 0.03
+     }
+    },
+    {
+     "id": "juice/juice-1",
+     "name": "Juice 1",
+     "release_date": "2026-12-04",
+     "tool_call": false,
+     "context_window": 32000,
+     "max_output_tokens": 32000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 3.2,
+      "output": 17.6
      }
     },
     {
@@ -241600,7 +242497,7 @@
      "release_date": "2026-06-04",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 128000,
      "input_modalities": [
       "text"
      ],
@@ -241614,9 +242511,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.5,
-      "output": 2.2,
-      "cache_read": 0.1
+      "input": 0.3,
+      "output": 1.2,
+      "cache_read": 0.06
      }
     },
     {
@@ -244758,14 +245655,15 @@
      "name": "Qwen3-Next 80B-A3B Instruct",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text"
      ],
      "status": "active",
      "cost": {
-      "input": 0.09,
-      "output": 1.1
+      "input": 0.1,
+      "output": 1.1,
+      "cache_read": 0.07
      }
     },
     {
@@ -244785,16 +245683,16 @@
      "release_date": "2025-09-23",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 16384,
+     "max_output_tokens": 32768,
      "input_modalities": [
       "text",
       "image"
      ],
      "status": "active",
      "cost": {
-      "input": 0.2,
-      "output": 0.88,
-      "cache_read": 0.11
+      "input": 0.21,
+      "output": 1.9,
+      "cache_read": 0.1
      }
     },
     {
@@ -244988,7 +245886,7 @@
      "release_date": "2026-02-15",
      "tool_call": true,
      "context_window": 262144,
-     "max_output_tokens": 64000,
+     "max_output_tokens": 81920,
      "input_modalities": [
       "text",
       "image",
@@ -245000,9 +245898,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.6,
-      "output": 3.6,
-      "cache_read": 0.12
+      "input": 0.45,
+      "output": 3,
+      "cache_read": 0.22
      }
     },
     {
@@ -245023,9 +245921,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.078,
-      "output": 0.114,
-      "cache_read": 0.07
+      "input": 0.085,
+      "output": 0.125,
+      "cache_read": 0.0765
      }
     },
     {
@@ -245523,7 +246421,7 @@
       "image",
       "video"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [],
       "switch": true
@@ -245654,9 +246552,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.024,
-      "output": 0.144,
-      "cache_read": 0.0012
+      "input": 0.02,
+      "output": 0.15
      }
     },
     {
@@ -245805,7 +246702,7 @@
       "switch": false
      },
      "cost": {
-      "input": 0.3,
+      "input": 0.26,
       "output": 1,
       "cache_read": 0.04
      }
@@ -265374,6 +266271,33 @@
      }
     },
     {
+     "id": "deepseek-v4.1-flash",
+     "name": "DeepSeek V4.1 Flash",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.2311,
+      "output": 0.9244,
+      "cache_read": 0.0116
+     }
+    },
+    {
      "id": "glm-5.3",
      "name": "GLM-5.3",
      "release_date": "2026-08-14",
@@ -274013,6 +274937,55 @@
      }
     },
     {
+     "id": "gpt-6.3-astra@eu",
+     "name": "GPT-6.3 Astra (EU)",
+     "release_date": "2026-12-11",
+     "tool_call": true,
+     "context_window": 1050000,
+     "max_output_tokens": 128000,
+     "input_modalities": [
+      "text",
+      "image",
+      "audio",
+      "pdf"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "medium",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 8.8,
+      "output": 44,
+      "cache_read": 0.44,
+      "cache_write": 11,
+      "context_over_200k": {
+       "input": 17.6,
+       "output": 66,
+       "cache_read": 0.88,
+       "cache_write": 22
+      },
+      "tiers": [
+       {
+        "input": 17.6,
+        "output": 66,
+        "tier": {
+         "type": "context",
+         "size": 272001
+        },
+        "cache_read": 0.88,
+        "cache_write": 22
+       }
+      ]
+     }
+    },
+    {
      "id": "grok-4.2-beta",
      "name": "Grok 4.20 (Reasoning)",
      "release_date": "2026-03-09",
@@ -276775,8 +277748,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.06,
-      "output": 0.24
+      "input": 0.12,
+      "output": 0.48
      }
     },
     {
@@ -276878,8 +277851,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.375,
-      "output": 1.875
+      "input": 0.75,
+      "output": 3.75
      }
     },
     {
@@ -280747,6 +281720,33 @@
      }
     },
     {
+     "id": "deepseekv4.1-flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 384000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.14893617,
+      "output": 0.58510638,
+      "cache_read": 0.00265957
+     }
+    },
+    {
      "id": "gemma4",
      "name": "Gemma 4 31B IT",
      "release_date": "2026-04-02",
@@ -280822,6 +281822,28 @@
       "input": 0.14361702,
       "output": 0.4787234,
       "cache_read": 0.02659574
+     }
+    },
+    {
+     "id": "qwen38-27b",
+     "name": "Qwen3.8 27B",
+     "release_date": "2026-08-14",
+     "tool_call": true,
+     "context_window": 262144,
+     "max_output_tokens": 262144,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": true
+     },
+     "cost": {
+      "input": 0.19148936,
+      "output": 2.44680851,
+      "cache_read": 0.05319149
      }
     },
     {
@@ -280932,10 +281954,10 @@
       "switch": false
      },
      "cost": {
-      "input": 9.27,
-      "output": 46.35,
-      "cache_read": 0.927,
-      "cache_write": 11.5875
+      "input": 9.785,
+      "output": 48.925,
+      "cache_read": 0.9785,
+      "cache_write": 12.23125
      }
     },
     {
@@ -280962,10 +281984,10 @@
       "switch": false
      },
      "cost": {
-      "input": 9.27,
-      "output": 46.35,
-      "cache_read": 0.23175,
-      "cache_write": 11.5875
+      "input": 9.785,
+      "output": 48.925,
+      "cache_read": 0.244625,
+      "cache_write": 12.23125
      }
     },
     {
@@ -280992,10 +282014,10 @@
       "switch": false
      },
      "cost": {
-      "input": 7.416,
-      "output": 37.08,
-      "cache_read": 0.1854,
-      "cache_write": 9.27
+      "input": 7.828,
+      "output": 39.14,
+      "cache_read": 0.1957,
+      "cache_write": 9.785
      }
     },
     {
@@ -281016,10 +282038,10 @@
       "switch": false
      },
      "cost": {
-      "input": 0.824,
-      "output": 4.12,
-      "cache_read": 0.0824,
-      "cache_write": 1.03
+      "input": 0.9785,
+      "output": 4.8925,
+      "cache_read": 0.09785,
+      "cache_write": 1.223125
      }
     },
     {
@@ -281046,20 +282068,20 @@
       "switch": true
      },
      "cost": {
-      "input": 0.0824,
-      "output": 0.412,
-      "cache_read": 0.00824,
-      "cache_write": 0.103,
+      "input": 0.09785,
+      "output": 0.48925,
+      "cache_read": 0.009785,
+      "cache_write": 0.1223125,
       "tiers": [
        {
-        "input": 0.412,
-        "output": 2.06,
+        "input": 0.48925,
+        "output": 2.44625,
         "tier": {
          "type": "context",
          "size": 100000
         },
-        "cache_read": 0.0412,
-        "cache_write": 0.515
+        "cache_read": 0.048925,
+        "cache_write": 0.6115625
        }
       ]
      }
@@ -281088,10 +282110,10 @@
       "switch": false
      },
      "cost": {
-      "input": 4.3775,
-      "output": 21.8875,
-      "cache_read": 0.43775,
-      "cache_write": 5.471875
+      "input": 4.8925,
+      "output": 24.4625,
+      "cache_read": 0.48925,
+      "cache_write": 6.115625
      }
     },
     {
@@ -281118,10 +282140,10 @@
       "switch": false
      },
      "cost": {
-      "input": 4.3775,
-      "output": 21.8875,
-      "cache_read": 0.43775,
-      "cache_write": 5.471875
+      "input": 4.8925,
+      "output": 24.4625,
+      "cache_read": 0.48925,
+      "cache_write": 6.115625
      }
     },
     {
@@ -281148,10 +282170,10 @@
       "switch": false
      },
      "cost": {
-      "input": 4.3775,
-      "output": 21.8875,
-      "cache_read": 0.43775,
-      "cache_write": 5.471875
+      "input": 4.8925,
+      "output": 24.4625,
+      "cache_read": 0.48925,
+      "cache_write": 6.115625
      }
     },
     {
@@ -281178,10 +282200,10 @@
       "switch": false
      },
      "cost": {
-      "input": 3.502,
-      "output": 17.51,
-      "cache_read": 0.1751,
-      "cache_write": 4.3775
+      "input": 3.914,
+      "output": 19.57,
+      "cache_read": 0.1957,
+      "cache_write": 4.8925
      }
     },
     {
@@ -281207,10 +282229,10 @@
       "switch": false
      },
      "cost": {
-      "input": 2.472,
-      "output": 12.36,
-      "cache_read": 0.2472,
-      "cache_write": 3.09
+      "input": 2.9355,
+      "output": 14.6775,
+      "cache_read": 0.29355,
+      "cache_write": 3.669375
      }
     },
     {
@@ -281237,10 +282259,10 @@
       "switch": true
      },
      "cost": {
-      "input": 1.648,
-      "output": 8.24,
-      "cache_read": 0.1648,
-      "cache_write": 2.06
+      "input": 1.957,
+      "output": 9.785,
+      "cache_read": 0.1957,
+      "cache_write": 2.44625
      }
     },
     {
@@ -281267,10 +282289,10 @@
       "switch": false
      },
      "cost": {
-      "input": 1.751,
-      "output": 8.755,
-      "cache_read": 0.08755,
-      "cache_write": 2.18875
+      "input": 1.957,
+      "output": 9.785,
+      "cache_read": 0.09785,
+      "cache_write": 2.44625
      }
     },
     {
@@ -281314,9 +282336,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.40788,
-      "output": 1.22364,
-      "cache_read": 0.012978
+      "input": 0.29458,
+      "output": 0.88374,
+      "cache_read": 0.009373
      }
     },
     {
@@ -281465,8 +282487,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.2575,
-      "output": 1.545
+      "input": 0.412,
+      "output": 2.472
      }
     },
     {
@@ -281494,9 +282516,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.193125,
-      "output": 1.15875,
-      "cache_read": 0.0193125
+      "input": 0.206,
+      "output": 1.236,
+      "cache_read": 0.0206
      }
     },
     {
@@ -281521,8 +282543,8 @@
       "switch": false
      },
      "cost": {
-      "input": 0.12875,
-      "output": 0.7725
+      "input": 0.206,
+      "output": 1.236
      }
     },
     {
@@ -281823,7 +282845,7 @@
      "cost": {
       "input": 0.11742,
       "output": 0.362045,
-      "cache_read": 0.011742
+      "cache_read": 0.0692778
      }
     },
     {
@@ -281889,7 +282911,7 @@
      "cost": {
       "input": 1.3699,
       "output": 4.3054,
-      "cache_read": 0.29355
+      "cache_read": 0.25441
      }
     },
     {
@@ -282862,9 +283884,9 @@
       "switch": true
      },
      "cost": {
-      "input": 0.29355,
-      "output": 1.957,
-      "cache_read": 0.029355
+      "input": 0.5871,
+      "output": 3.5226,
+      "cache_read": 0.5871
      }
     },
     {
@@ -297906,6 +298928,33 @@
      }
     },
     {
+     "id": "deepseek/deepseek-v4.1-flash-1214",
+     "name": "DeepSeek V4.1 Flash 1214",
+     "release_date": "2026-12-14",
+     "tool_call": true,
+     "context_window": 1048576,
+     "max_output_tokens": 64000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [
+       "none",
+       "low",
+       "high",
+       "max"
+      ],
+      "switch": false
+     },
+     "cost": {
+      "input": 0.33,
+      "output": 1.32,
+      "cache_read": 0.066
+     }
+    },
+    {
      "id": "minimax/minimax-m2.5",
      "name": "MiniMax-M2.5",
      "release_date": "2026-02-12",
@@ -299015,6 +300064,24 @@
    },
    "models": [
     {
+     "id": "anthropic/claude-haiku-4.5",
+     "name": "Claude Haiku 4.5",
+     "release_date": "2025-10-15",
+     "tool_call": true,
+     "context_window": 200000,
+     "max_output_tokens": 8192,
+     "input_modalities": [
+      "text",
+      "image",
+      "pdf"
+     ],
+     "status": "active",
+     "cost": {
+      "input": 1.15,
+      "output": 5.75
+     }
+    },
+    {
      "id": "openai/gpt-4o-mini",
      "name": "GPT-4o mini",
      "release_date": "2024-07-18",
@@ -299027,8 +300094,8 @@
      ],
      "status": "active",
      "cost": {
-      "input": 0.162,
-      "output": 0.648
+      "input": 0.1725,
+      "output": 0.69
      }
     }
    ]
@@ -307823,9 +308890,9 @@
       "switch": false
      },
      "cost": {
-      "input": 0.1,
-      "output": 0.4,
-      "cache_read": 0.01
+      "input": 0.03,
+      "output": 0.12,
+      "cache_read": 0.003
      }
     },
     {
@@ -308316,6 +309383,28 @@
      }
     },
     {
+     "id": "abliteration-abliterated-model-large-flash-v2",
+     "name": "Abliterated Large Flash v2",
+     "release_date": "2026-12-16",
+     "tool_call": true,
+     "context_window": 1000000,
+     "max_output_tokens": 131072,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 1.25,
+      "output": 2.5,
+      "cache_read": 0.125
+     }
+    },
+    {
      "id": "abliteration-abliterated-model-large-v2",
      "name": "Abliterated Large V2",
      "release_date": "2026-10-01",
@@ -308432,13 +309521,7 @@
      ],
      "status": "active",
      "reasoning": {
-      "levels": [
-       "low",
-       "medium",
-       "high",
-       "xhigh",
-       "max"
-      ],
+      "levels": [],
       "switch": false
      },
      "cost": {
@@ -310708,9 +311791,9 @@
       "switch": false
      },
      "cost": {
-      "input": 1,
-      "output": 5,
-      "cache_read": 0.1
+      "input": 2,
+      "output": 10,
+      "cache_read": 0.2
      }
     },
     {
@@ -315964,7 +317047,7 @@
      "name": "Gemma 4 31B IT",
      "release_date": "2026-04-02",
      "tool_call": true,
-     "context_window": 262144,
+     "context_window": 256000,
      "max_output_tokens": 131072,
      "input_modalities": [
       "text",
@@ -316356,6 +317439,27 @@
      }
     },
     {
+     "id": "juice/juice-1",
+     "name": "Juice 1",
+     "release_date": "2026-12-04",
+     "tool_call": false,
+     "context_window": 32000,
+     "max_output_tokens": 32000,
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "status": "active",
+     "reasoning": {
+      "levels": [],
+      "switch": false
+     },
+     "cost": {
+      "input": 4,
+      "output": 22
+     }
+    },
+    {
      "id": "kwaipilot/kat-coder-air-v2.5",
      "name": "Kat Coder Air V2.5",
      "release_date": "2026-07-10",
@@ -316736,7 +317840,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -316795,7 +317899,7 @@
       "image",
       "pdf"
      ],
-     "status": "active",
+     "status": "retired",
      "reasoning": {
       "levels": [
        "minimal",
@@ -321911,7 +323015,7 @@
      "release_date": "2026-11-05",
      "tool_call": true,
      "context_window": 1048576,
-     "max_output_tokens": 262144,
+     "max_output_tokens": 131072,
      "input_modalities": [
       "text",
       "image"
@@ -321919,7 +323023,6 @@
      "status": "active",
      "reasoning": {
       "levels": [
-       "none",
        "minimal",
        "low",
        "medium",
@@ -327032,7 +328135,8 @@
       "input": 0.3,
       "output": 1,
       "cache_read": 0.04
-     }
+     },
+     "disputed": true
     },
     {
      "id": "zai-org/GLM-5.1",
